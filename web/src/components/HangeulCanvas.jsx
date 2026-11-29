@@ -64,11 +64,10 @@ export default function HangeulCanvas({ chars }) {
       <div
         style={{
           display: 'flex',
-          gap: 6,
-          overflowX: 'auto',
-          paddingBottom: 8,
-          marginBottom: 10,
-          scrollbarWidth: 'none',
+          flexWrap: 'wrap',
+          justifyContent: 'center',
+          gap: 5,
+          marginBottom: 12,
         }}
       >
         {chars.map((c, i) => (
@@ -76,7 +75,7 @@ export default function HangeulCanvas({ chars }) {
             key={`${c.char}-${i}`}
             type="button"
             className={`btn kr ${i === index ? 'btn-primary' : 'btn-soft'}`}
-            style={{ minWidth: 42, minHeight: 38, padding: '4px 8px', flexShrink: 0 }}
+            style={{ minWidth: 36, minHeight: 34, padding: '2px 6px', fontSize: '0.95rem' }}
             onClick={() => setIndex(i)}
           >
             {c.char}
