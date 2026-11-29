@@ -23,6 +23,31 @@ export default function App() {
   const [activeLessonId, setActiveLessonId] = useState(null);
   const [lessonDataMap, setLessonDataMap] = useState({});
 
+  const navigateTo = (nextNav, nextLessonId = null) => {
+    setNav(nextNav);
+    setActiveLessonId(nextLessonId);
+    window.history.pushState({ nav: nextNav, activeLessonId: nextLessonId }, '');
+  };
+
+  // Handle mobile hardware/gesture Back button inside the app
+  useEffect(() => {
+    if (!window.history.state) {
+      window.history.replaceState({ nav: 'lessons', activeLessonId: null }, '');
+    }
+    const onPopState = (e) => {
+      const state = e.state;
+      if (state && state.nav) {
+        setNav(state.nav);
+        setActiveLessonId(state.activeLessonId ?? null);
+      } else {
+        setNav('lessons');
+        setActiveLessonId(null);
+      }
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
+
   // Load all 6 JSON files once so lessons, Chapter 5 review, and PracticeHub work seamlessly
   useEffect(() => {
     Promise.all(
@@ -221,7 +246,7 @@ export default function App() {
                   type="button"
                   className="card"
                   style={{ textAlign: 'left', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10 }}
-                  onClick={() => setActiveLessonId(lesson.id)}
+                  onClick={() => navigateTo('lessons', lesson.id)}
                 >
                   <div>
                     <div style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--primary)' }}>
@@ -258,7 +283,7 @@ export default function App() {
               type="button"
               className="btn btn-soft"
               style={{ marginBottom: 12 }}
-              onClick={() => setActiveLessonId(null)}
+              onClick={() => navigateTo('lessons', null)}
             >
               <ArrowLeft size={18} /> Danh sách bài học
             </button>
@@ -270,7 +295,7 @@ export default function App() {
                 data={activeData}
                 reviewSet={reviewSet}
                 onToggleReview={toggleReviewWord}
-                onOpenPractice={() => setNav('practice')}
+                onOpenPractice={() => navigateTo('practice', activeLessonId)}
               />
             ) : activeMeta?.type === 'review' ? (
               <ReviewChapterPage
@@ -278,14 +303,14 @@ export default function App() {
                 combinedVocab={combinedReviewVocab}
                 reviewSet={reviewSet}
                 onToggleReview={toggleReviewWord}
-                onOpenPractice={() => setNav('practice')}
+                onOpenPractice={() => navigateTo('practice', activeLessonId)}
               />
             ) : (
               <ChapterPage
                 data={activeData}
                 reviewSet={reviewSet}
                 onToggleReview={toggleReviewWord}
-                onOpenPractice={() => setNav('practice')}
+                onOpenPractice={() => navigateTo('practice', activeLessonId)}
               />
             )}
           </div>
@@ -343,7 +368,7 @@ export default function App() {
             <button
               key={item.id}
               type="button"
-              onClick={() => setNav(item.id)}
+              onClick={() => navigateTo(item.id, item.id === 'lessons' ? null : activeLessonId)}
               style={{
                 display: 'flex',
                 flexDirection: 'column',

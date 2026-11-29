@@ -91,8 +91,8 @@ def collect_items() -> dict[str, tuple[str, str]]:
         for v in data.get("vocabulary", []):
             add(v.get("korean"))
 
-        # Grammar examples
-        for g in data.get("grammar", []):
+        # Grammar & grammar_summary examples
+        for g in data.get("grammar", []) + data.get("grammar_summary", []):
             for ex in g.get("examples", []):
                 add(ex.get("korean"))
 
@@ -102,8 +102,22 @@ def collect_items() -> dict[str, tuple[str, str]]:
 
         # Review pairs (Chapter 5)
         for p in data.get("review_pairs", []):
-            add(p.get("question"), voice=VOICE_FEMALE)
-            add(p.get("answer"), voice=VOICE_MALE)
+            if p.get("word_1"):
+                add(clean_korean_example(p.get("word_1")))
+            if p.get("word_2"):
+                add(clean_korean_example(p.get("word_2")))
+            if p.get("question"):
+                add(p.get("question"), voice=VOICE_FEMALE)
+            if p.get("answer"):
+                add(p.get("answer"), voice=VOICE_MALE)
+
+    # Generate all 19x10 basic Hangul combiner syllables for HangeulPage combiner tab
+    consonants = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"
+    basic_vowels_idx = [0, 2, 4, 6, 8, 12, 13, 17, 18, 20]
+    for ci, _ in enumerate(consonants):
+        for vi in basic_vowels_idx:
+            syll = chr(0xAC00 + ci * 21 * 28 + vi * 28)
+            add(syll)
 
     return items
 

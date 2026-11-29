@@ -61,6 +61,29 @@ export default function HangeulCanvas({ chars }) {
 
   return (
     <div className="card" style={{ textAlign: 'center' }}>
+      <div
+        style={{
+          display: 'flex',
+          gap: 6,
+          overflowX: 'auto',
+          paddingBottom: 8,
+          marginBottom: 10,
+          scrollbarWidth: 'none',
+        }}
+      >
+        {chars.map((c, i) => (
+          <button
+            key={`${c.char}-${i}`}
+            type="button"
+            className={`btn kr ${i === index ? 'btn-primary' : 'btn-soft'}`}
+            style={{ minWidth: 42, minHeight: 38, padding: '4px 8px', flexShrink: 0 }}
+            onClick={() => setIndex(i)}
+          >
+            {c.char}
+          </button>
+        ))}
+      </div>
+
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
         <button
           type="button"

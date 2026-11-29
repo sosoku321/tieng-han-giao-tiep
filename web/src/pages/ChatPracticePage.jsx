@@ -143,6 +143,19 @@ export default function ChatPracticePage({ aiEnabled }) {
     setMessages(nextMsgs);
 
     if (mode === 'script') {
+      const hasHangul = /[가-힣]/.test(text);
+      if (!hasHangul) {
+        setMessages((prev) => [
+          ...prev,
+          {
+            role: 'bot',
+            text: '한국어로 대답해 보십시오!',
+            vi: 'Hãy trả lời bằng tiếng Hàn (hoặc chạm vào gợi ý bên dưới) nhé!',
+          },
+        ]);
+        return;
+      }
+
       const nextIdx = stepIdx + 1;
       if (nextIdx < scenario.steps.length) {
         const nextStep = scenario.steps[nextIdx];
@@ -153,13 +166,11 @@ export default function ChatPracticePage({ aiEnabled }) {
         }, 350);
       } else {
         setTimeout(() => {
-          const doneMsg = '잘했습니다! Bạn đã hoàn thành kịch bản này.';
           setMessages((prev) => [
             ...prev,
             { role: 'bot', text: '잘했습니다!', vi: 'Bạn làm tốt lắm! Hãy chọn chủ đề khác để luyện tiếp nhé.' },
           ]);
           playKorean('잘했습니다!');
-          void doneMsg;
         }, 350);
       }
       return;
@@ -184,7 +195,7 @@ export default function ChatPracticePage({ aiEnabled }) {
         ]);
       } else {
         setMessages((prev) => [...prev, { role: 'bot', text: res.reply }]);
-        const koreanOnly = res.reply.split('(')[0].trim();
+        const koreanOnly = res.reply.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
         playKorean(koreanOnly || res.reply);
       }
     } catch (err) {

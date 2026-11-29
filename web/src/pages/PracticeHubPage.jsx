@@ -46,11 +46,10 @@ export default function PracticeHubPage({
     (data.grammar || []).forEach((g) => {
       (g.examples || []).forEach((ex) => list.push(ex));
     });
-    (data.dialogue || []).forEach((d) => list.push({ korean: d.korean, vietnamese: d.vietnamese }));
-    (data.review_pairs || []).forEach((p) => {
-      list.push({ korean: p.question, vietnamese: p.meaning || 'Câu hỏi ôn tập' });
-      list.push({ korean: p.answer, vietnamese: p.meaning || 'Câu trả lời ôn tập' });
+    (data.grammar_summary || []).forEach((g) => {
+      (g.examples || []).forEach((ex) => list.push(ex));
     });
+    (data.dialogue || []).forEach((d) => list.push({ korean: d.korean, vietnamese: d.vietnamese }));
     return list;
   }, [data]);
 
