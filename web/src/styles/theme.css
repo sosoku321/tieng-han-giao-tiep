@@ -1,0 +1,99 @@
+:root {
+  /* Warm, eye-friendly palette aligned with SLIDE_RULES.md */
+  --bg-page: #faf8f5;
+  --bg-surface: #ffffff;
+  --bg-soft: #f4efe6;
+  --bg-mint: #eaf2f4;
+
+  --primary: #2b5b6c;
+  --primary-dark: #1f4e5f;
+  --accent-warm: #e09f3e;
+  --accent-alert: #c84b31;
+  --success: #2e7d5b;
+
+  --text-main: #2d3142;
+  --text-muted: #5c6378;
+  --border-light: #e2dcd3;
+
+  --font-vi: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  --font-kr: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+
+  /* Adjustable accessibility scale (A- / A+) */
+  --font-scale: 1;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --shadow-sm: 0 2px 10px rgba(45, 49, 66, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: var(--font-vi);
+  font-size: calc(16px * var(--font-scale));
+  line-height: 1.55;
+}
+
+.kr {
+  font-family: var(--font-kr);
+  letter-spacing: -0.01em;
+}
+
+.container {
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 16px 16px 88px;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 10px 18px;
+  border-radius: var(--radius-md);
+  font-size: calc(1rem * var(--font-scale));
+  font-weight: 600;
+  transition: transform 0.12s ease, background-color 0.15s ease;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: #faf8f5;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+
+.btn-soft {
+  background-color: var(--bg-soft);
+  color: var(--text-main);
+  border: 1px solid var(--border-light);
+}
+
+.card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: var(--shadow-sm);
+}

@@ -1,0 +1,186 @@
+{
+  "lesson_id": "chapter_4",
+  "title": "Chương 4: 이분이 누구입니까? (Gia đình & Hành động)",
+  "sessions": [10, 11],
+  "vocabulary": [
+    { "korean": "나", "meaning": "Tôi", "category": "family" },
+    { "korean": "할아버지", "meaning": "Ông (ông nội)", "category": "family" },
+    { "korean": "할머니", "meaning": "Bà (bà nội)", "category": "family" },
+    { "korean": "외할아버지", "meaning": "Ông ngoại", "category": "family" },
+    { "korean": "외할머니", "meaning": "Bà ngoại", "category": "family" },
+    { "korean": "아버지", "meaning": "Cha, bố", "category": "family" },
+    { "korean": "어머니", "meaning": "Mẹ", "category": "family" },
+    { "korean": "형", "meaning": "Anh trai (của người nam)", "category": "family" },
+    { "korean": "누나", "meaning": "Chị gái (của người nam)", "category": "family" },
+    { "korean": "오빠", "meaning": "Anh trai (của người nữ)", "category": "family" },
+    { "korean": "언니", "meaning": "Chị gái (của người nữ)", "category": "family" },
+    { "korean": "남동생", "meaning": "Em trai", "category": "family" },
+    { "korean": "여동생", "meaning": "Em gái", "category": "family" },
+    { "korean": "삼촌", "meaning": "Chú / bác (bên nội, chưa lập gia đình)", "category": "family" },
+    { "korean": "큰아버지", "meaning": "Bác trai (anh của cha, đã lập gia đình)", "category": "family" },
+    { "korean": "작은아버지", "meaning": "Chú (em trai của cha, đã lập gia đình)", "category": "family" },
+    { "korean": "고모", "meaning": "Cô (chị/em gái của cha)", "category": "family" },
+    { "korean": "외삼촌", "meaning": "Cậu (anh/em trai của mẹ)", "category": "family" },
+    { "korean": "이모", "meaning": "Dì (chị/em gái của mẹ)", "category": "family" },
+    { "korean": "남편", "meaning": "Chồng", "category": "family", "extra": true },
+    { "korean": "아내", "meaning": "Vợ", "category": "family", "extra": true },
+    { "korean": "아들", "meaning": "Con trai", "category": "family", "extra": true },
+    { "korean": "딸", "meaning": "Con gái", "category": "family", "extra": true },
+    { "korean": "조카", "meaning": "Cháu (con của anh/chị/em)", "category": "family", "extra": true },
+    { "korean": "형수", "meaning": "Chị dâu (vợ của anh trai)", "category": "family", "extra": true },
+    { "korean": "매형", "meaning": "Anh rể (chồng của chị gái)", "category": "family", "extra": true },
+    { "korean": "이", "meaning": "Này (đứng trước danh từ)", "category": "demonstrative" },
+    { "korean": "그", "meaning": "Đó (đứng trước danh từ)", "category": "demonstrative" },
+    { "korean": "저", "meaning": "Kia (đứng trước danh từ)", "category": "demonstrative" },
+    { "korean": "분", "meaning": "Vị, người (thể tôn trọng)", "category": "noun" },
+    { "korean": "대사관", "meaning": "Đại sứ quán", "category": "noun" },
+    { "korean": "박물관", "meaning": "Viện bảo tàng", "category": "noun" },
+    { "korean": "백화점", "meaning": "Trung tâm thương mại", "category": "noun" },
+    { "korean": "영화관", "meaning": "Rạp chiếu phim", "category": "noun" },
+    { "korean": "수영장", "meaning": "Hồ bơi", "category": "noun" },
+    { "korean": "대학교", "meaning": "Trường đại học", "category": "noun" },
+    { "korean": "대학생", "meaning": "Sinh viên đại học", "category": "noun", "extra": true },
+    { "korean": "밥", "meaning": "Cơm", "category": "noun" },
+    { "korean": "점심", "meaning": "Bữa trưa", "category": "noun" },
+    { "korean": "주스", "meaning": "Nước ép trái cây", "category": "noun", "extra": true },
+    { "korean": "영화", "meaning": "Phim", "category": "noun" },
+    { "korean": "신문", "meaning": "Báo", "category": "noun" },
+    { "korean": "음악", "meaning": "Âm nhạc", "category": "noun", "extra": true },
+    { "korean": "노래", "meaning": "Bài hát", "category": "noun", "extra": true },
+    { "korean": "옷", "meaning": "Quần áo", "category": "noun" },
+    { "korean": "취미", "meaning": "Sở thích", "category": "noun" },
+    { "korean": "외국인", "meaning": "Người nước ngoài", "category": "noun" },
+    { "korean": "지금", "meaning": "Bây giờ", "category": "noun" },
+    { "korean": "뭐", "meaning": "Cái gì (dạng nói tắt của 무엇)", "category": "noun", "extra": true },
+    { "korean": "가다", "meaning": "Đi", "category": "verb" },
+    { "korean": "오다", "meaning": "Đến", "category": "verb" },
+    { "korean": "앉다", "meaning": "Ngồi", "category": "verb" },
+    { "korean": "서다", "meaning": "Đứng", "category": "verb" },
+    { "korean": "보다", "meaning": "Xem, nhìn", "category": "verb" },
+    { "korean": "먹다", "meaning": "Ăn", "category": "verb" },
+    { "korean": "자다", "meaning": "Ngủ", "category": "verb" },
+    { "korean": "배우다", "meaning": "Học", "category": "verb" },
+    { "korean": "일하다", "meaning": "Làm việc", "category": "verb" },
+    { "korean": "공부하다", "meaning": "Học bài, nghiên cứu", "category": "verb" },
+    { "korean": "가르치다", "meaning": "Giảng dạy", "category": "verb" },
+    { "korean": "쓰다", "meaning": "Viết", "category": "verb" },
+    { "korean": "운동하다", "meaning": "Tập thể dục", "category": "verb" },
+    { "korean": "좋아하다", "meaning": "Thích", "category": "verb" },
+    { "korean": "사다", "meaning": "Mua", "category": "verb" },
+    { "korean": "빌리다", "meaning": "Mượn (sách, đồ vật)", "category": "verb", "extra": true },
+    { "korean": "맞다", "meaning": "Đúng, chính xác", "category": "verb", "extra": true },
+    { "korean": "부모님", "meaning": "Bố mẹ", "category": "family", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "가족", "meaning": "Gia đình", "category": "family", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "형제", "meaning": "Anh chị em", "category": "family", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "남자 친구", "meaning": "Bạn trai", "category": "family", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "여자 친구", "meaning": "Bạn gái", "category": "family", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "아기", "meaning": "Em bé", "category": "family", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "친척", "meaning": "Họ hàng", "category": "family", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "마시다", "meaning": "Uống", "category": "verb", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "씻다", "meaning": "Rửa, tắm rửa", "category": "verb", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "말하다", "meaning": "Nói", "category": "verb", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "만나다", "meaning": "Gặp gỡ", "category": "verb", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "쉬다", "meaning": "Nghỉ ngơi", "category": "verb", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "요리하다", "meaning": "Nấu ăn", "category": "verb", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "청소하다", "meaning": "Dọn dẹp, lau dọn", "category": "verb", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "전화하다", "meaning": "Gọi điện thoại", "category": "verb", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "일어나다", "meaning": "Thức dậy", "category": "verb", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "찍다", "meaning": "Chụp (ảnh)", "category": "verb", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "주다", "meaning": "Cho, tặng", "category": "verb", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" }
+  ],
+  "grammar": [
+    {
+      "pattern": "N + 을/를",
+      "meaning": "Trợ từ biểu thị tân ngữ (đối tượng chịu tác động của hành động)",
+      "rule": "Có batchim gắn 을, không có batchim gắn 를",
+      "examples": [
+        { "korean": "민수가 책을 읽습니다.", "vietnamese": "Min-su đọc sách." },
+        { "korean": "텔레비전을 봅니다.", "vietnamese": "Tôi xem tivi." }
+      ]
+    },
+    {
+      "pattern": "N(nơi chốn) + 에서",
+      "meaning": "Tại, ở (chỉ nơi diễn ra hành động)",
+      "rule": "Gắn 에서 sau danh từ chỉ địa điểm có hoạt động xảy ra (khác với 에 chỉ sự tồn tại đứng yên)",
+      "examples": [
+        { "korean": "식당에서 점심을 먹습니다.", "vietnamese": "Tôi ăn trưa ở nhà hàng." },
+        { "korean": "대사관에서 일합니다.", "vietnamese": "Anh ấy làm việc ở đại sứ quán." }
+      ]
+    },
+    {
+      "pattern": "누구, 어디, 무엇",
+      "meaning": "Từ để hỏi: Ai (누구), Ở đâu (어디), Cái gì (무엇 / 뭐)",
+      "rule": "Khi 누구 kết hợp với trợ từ chủ ngữ 가 thì viết gọn thành 누가",
+      "examples": [
+        { "korean": "이분은 누구입니까?", "vietnamese": "Vị này là ai?" },
+        { "korean": "교실에 누가 있습니까?", "vietnamese": "Trong phòng học có ai vậy?" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "노민", "korean": "사토루 씨, 이분이 누구입니까?", "vietnamese": "Vị này là ai vậy Satoru?" },
+    { "speaker": "사토루", "korean": "제 형입니다. 지금 중국에 있습니다.", "vietnamese": "Anh ấy là anh trai tôi. Anh ấy đang ở Trung Quốc." },
+    { "speaker": "노민", "korean": "중국에서 무엇을 합니까?", "vietnamese": "Anh ấy làm gì ở Trung Quốc?" },
+    { "speaker": "사토루", "korean": "대사관에서 일합니다.", "vietnamese": "Anh ấy làm việc ở đại sứ quán." }
+  ],
+  "quizzes": [
+    {
+      "question": "Một người con gái gọi anh trai ruột của mình bằng từ nào trong tiếng Hàn?",
+      "options": ["형", "오빠", "누나", "언니"],
+      "answer": "오빠",
+      "explanation": "Người nữ gọi anh trai là '오빠', còn người nam gọi anh trai là '형'."
+    },
+    {
+      "question": "Điền trợ từ thích hợp vào chỗ trống: 도서관___ 한국어를 공부합니다.",
+      "options": ["에", "에서", "을", "를"],
+      "answer": "에서",
+      "explanation": "Vì có hành động '공부합니다' (học bài) diễn ra tại thư viện nên dùng '에서'."
+    },
+    {
+      "question": "Điền trợ từ tân ngữ thích hợp: 마이클이 밥___ 먹습니다.",
+      "options": ["을", "를", "이", "가"],
+      "answer": "을",
+      "explanation": "Danh từ '밥' kết thúc bằng phụ âm cuối ㅂ nên đi với '을'."
+    },
+    {
+      "question": "Từ để hỏi '누구' (ai) khi đi với trợ từ chủ ngữ '가' sẽ biến đổi thành từ nào?",
+      "options": ["누구가", "누가", "누구이", "누이"],
+      "answer": "누가",
+      "explanation": "'누구 + 가' luôn viết rút gọn thành '누가'."
+    },
+    {
+      "question": "Trong tiếng Hàn, từ nào dùng để gọi 'dì' (chị hoặc em gái của mẹ)?",
+      "options": ["고모", "이모", "외삼촌", "외할머니"],
+      "answer": "이모",
+      "explanation": "'이모' là dì (bên ngoại), còn '고모' là cô (bên nội)."
+    },
+    {
+      "question": "Sắp xếp các từ sau thành câu chuẩn: '배웁니다, 수영장에서, 마이클 씨가, 수영을'",
+      "options": [
+        "마이클 씨가 수영장에서 수영을 배웁니다.",
+        "수영장에서 수영을 배웁니다 마이클 씨가.",
+        "마이클 씨가 수영을 배웁니다 수영장에서.",
+        "수영을 마이클 씨가 수영장에서 배웁니다."
+      ],
+      "answer": "마이클 씨가 수영장에서 수영을 배웁니다.",
+      "explanation": "Trật tự chuẩn: Chủ ngữ (마이클 씨가) + Nơi chốn (수영장에서) + Tân ngữ (수영을) + Động từ (배웁니다)."
+    },
+    {
+      "question": "Đọc đoạn văn sau và chọn câu KHÔNG ĐÚNG: '제 이름은 노민입니다. 저는 몽골 사람입니다. 저는 할머니, 아버지, 어머니, 오빠, 언니, 여동생이 있습니다. 아버지와 어머니는 프랑스에 계십니다. 오빠는 변호사입니다. 언니는 대학생입니다.'",
+      "options": [
+        "노민 씨 오빠는 변호사입니다.",
+        "노민 씨는 할아버지가 계십니다.",
+        "노민 씨 언니는 대학생입니다.",
+        "노민 씨 부모님은 프랑스에 계십니다."
+      ],
+      "answer": "노민 씨는 할아버지가 계십니다.",
+      "explanation": "Trong đoạn văn Nomin chỉ nhắc đến bà (할머니), không nhắc đến ông (할아버지)."
+    },
+    {
+      "question": "Trong giao tiếp thường ngày, từ '무엇' (cái gì) thường được nói rút gọn thành từ nào?",
+      "options": ["뭐", "누가", "어디", "왜"],
+      "answer": "뭐",
+      "explanation": "'무엇' rút gọn thành '뭐', và '무엇을' rút gọn thành '뭘'."
+    }
+  ]
+}

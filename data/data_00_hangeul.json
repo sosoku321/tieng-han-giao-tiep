@@ -1,0 +1,144 @@
+{
+  "lesson_id": "hangeul",
+  "title": "Hệ thống chữ viết Hangeul (Buổi 1 – 3)",
+  "sessions": [1, 2, 3],
+  "alphabet": {
+    "basic_vowels": [
+      { "char": "ㅏ", "syllable": "아", "roman": "a", "type": "vertical" },
+      { "char": "ㅑ", "syllable": "야", "roman": "ya", "type": "vertical" },
+      { "char": "ㅓ", "syllable": "어", "roman": "eo (ơ)", "type": "vertical" },
+      { "char": "ㅕ", "syllable": "여", "roman": "yeo (yơ)", "type": "vertical" },
+      { "char": "ㅣ", "syllable": "이", "roman": "i", "type": "vertical" },
+      { "char": "ㅗ", "syllable": "오", "roman": "o (ô)", "type": "horizontal" },
+      { "char": "ㅛ", "syllable": "요", "roman": "yo (yô)", "type": "horizontal" },
+      { "char": "ㅜ", "syllable": "우", "roman": "u", "type": "horizontal" },
+      { "char": "ㅠ", "syllable": "유", "roman": "yu", "type": "horizontal" },
+      { "char": "ㅡ", "syllable": "으", "roman": "eu (ư)", "type": "horizontal" }
+    ],
+    "compound_vowels": [
+      { "char": "ㅐ", "syllable": "애", "roman": "ae (e)" },
+      { "char": "ㅒ", "syllable": "얘", "roman": "yae (ye)" },
+      { "char": "ㅔ", "syllable": "에", "roman": "e (ê)" },
+      { "char": "ㅖ", "syllable": "예", "roman": "ye (yê)" },
+      { "char": "ㅘ", "syllable": "와", "roman": "wa (oa)" },
+      { "char": "ㅙ", "syllable": "왜", "roman": "wae (oe)" },
+      { "char": "ㅚ", "syllable": "외", "roman": "oe (uê)" },
+      { "char": "ㅝ", "syllable": "워", "roman": "wo (uơ)" },
+      { "char": "ㅞ", "syllable": "웨", "roman": "we (uê)" },
+      { "char": "ㅟ", "syllable": "위", "roman": "wi (uy)" },
+      { "char": "ㅢ", "syllable": "의", "roman": "ui (ưi)" }
+    ],
+    "consonant_triplets": [
+      { "plain": "ㄱ", "aspirated": "ㅋ", "tense": "ㄲ", "sound": "g/k – kh – c căng" },
+      { "plain": "ㄷ", "aspirated": "ㅌ", "tense": "ㄸ", "sound": "d/t – th – t căng" },
+      { "plain": "ㅂ", "aspirated": "ㅍ", "tense": "ㅃ", "sound": "b/p – ph – p căng" },
+      { "plain": "ㅈ", "aspirated": "ㅊ", "tense": "ㅉ", "sound": "j/ch – ch bật – ch căng" }
+    ],
+    "other_consonants": [
+      { "char": "ㄴ", "sound": "n" },
+      { "char": "ㄹ", "sound": "r / l" },
+      { "char": "ㅁ", "sound": "m" },
+      { "char": "ㅅ", "sound": "s / x nhẹ" },
+      { "char": "ㅆ", "sound": "ss / x căng" },
+      { "char": "ㅇ", "sound": "câm (đầu) / ng (cuối)" },
+      { "char": "ㅎ", "sound": "h" }
+    ]
+  },
+  "batchim_rules": [
+    { "letters": ["ㄱ", "ㅋ", "ㄲ"], "pronunciation": "[k]", "example": "부엌 (nhà bếp)" },
+    { "letters": ["ㄴ"], "pronunciation": "[n]", "example": "눈 (con mắt)" },
+    { "letters": ["ㄷ", "ㅅ", "ㅆ", "ㅈ", "ㅊ", "ㅌ", "ㅎ"], "pronunciation": "[t]", "example": "꽃 (hoa)" },
+    { "letters": ["ㄹ"], "pronunciation": "[l]", "example": "물 (nước)" },
+    { "letters": ["ㅁ"], "pronunciation": "[m]", "example": "낮잠 (ngủ trưa)" },
+    { "letters": ["ㅂ", "ㅍ"], "pronunciation": "[p]", "example": "밥 (cơm)" },
+    { "letters": ["ㅇ"], "pronunciation": "[ng]", "example": "공 (quả bóng)" }
+  ],
+  "vocabulary": [
+    { "korean": "아우", "meaning": "em trai", "group": "basic_vowel" },
+    { "korean": "아이", "meaning": "đứa trẻ", "group": "basic_vowel" },
+    { "korean": "여우", "meaning": "con cáo", "group": "basic_vowel" },
+    { "korean": "오이", "meaning": "quả dưa chuột", "group": "basic_vowel" },
+    { "korean": "오", "meaning": "số năm", "group": "basic_vowel" },
+    { "korean": "우유", "meaning": "sữa", "group": "basic_vowel" },
+    { "korean": "이", "meaning": "số hai", "group": "basic_vowel" },
+    { "korean": "가구", "meaning": "đồ gỗ", "group": "consonant" },
+    { "korean": "나라", "meaning": "đất nước", "group": "consonant" },
+    { "korean": "다리", "meaning": "đôi chân", "group": "consonant" },
+    { "korean": "라디오", "meaning": "radio", "group": "consonant" },
+    { "korean": "어머니", "meaning": "mẹ", "group": "consonant" },
+    { "korean": "바나나", "meaning": "quả chuối", "group": "consonant" },
+    { "korean": "사과", "meaning": "quả táo", "group": "consonant" },
+    { "korean": "아버지", "meaning": "cha, bố", "group": "consonant" },
+    { "korean": "자두", "meaning": "quả mận", "group": "consonant" },
+    { "korean": "차", "meaning": "xe hơi", "group": "consonant" },
+    { "korean": "카메라", "meaning": "máy ảnh", "group": "consonant" },
+    { "korean": "타조", "meaning": "con đà điểu", "group": "consonant" },
+    { "korean": "파도", "meaning": "sóng", "group": "consonant" },
+    { "korean": "하마", "meaning": "con hà mã", "group": "consonant" },
+    { "korean": "새", "meaning": "con chim", "group": "compound_vowel" },
+    { "korean": "얘기하다", "meaning": "nói chuyện", "group": "compound_vowel" },
+    { "korean": "예의", "meaning": "lễ nghĩa", "group": "compound_vowel" },
+    { "korean": "과자", "meaning": "bánh quy", "group": "compound_vowel" },
+    { "korean": "돼지", "meaning": "con lợn", "group": "compound_vowel" },
+    { "korean": "더워요", "meaning": "nóng", "group": "compound_vowel" },
+    { "korean": "웨이터", "meaning": "người phục vụ", "group": "compound_vowel" },
+    { "korean": "가위", "meaning": "cây kéo", "group": "compound_vowel" },
+    { "korean": "의사", "meaning": "bác sĩ", "group": "compound_vowel" },
+    { "korean": "까치", "meaning": "chim ác là", "group": "tense_consonant" },
+    { "korean": "머리띠", "meaning": "cài tóc", "group": "tense_consonant" },
+    { "korean": "아빠", "meaning": "bố", "group": "tense_consonant" },
+    { "korean": "싸다", "meaning": "rẻ", "group": "tense_consonant" },
+    { "korean": "짜다", "meaning": "mặn", "group": "tense_consonant" },
+    { "korean": "눈", "meaning": "con mắt", "group": "batchim" },
+    { "korean": "숟가락", "meaning": "cái thìa", "group": "batchim" },
+    { "korean": "젓가락", "meaning": "đôi đũa", "group": "batchim" },
+    { "korean": "물", "meaning": "nước", "group": "batchim" },
+    { "korean": "부엌", "meaning": "nhà bếp", "group": "batchim" },
+    { "korean": "밥", "meaning": "cơm", "group": "batchim" },
+    { "korean": "낮잠", "meaning": "ngủ trưa", "group": "batchim" },
+    { "korean": "꽃", "meaning": "hoa", "group": "batchim" },
+    { "korean": "낚시", "meaning": "câu cá", "group": "batchim" },
+    { "korean": "많다", "meaning": "nhiều", "group": "double_batchim" },
+    { "korean": "앉다", "meaning": "ngồi", "group": "double_batchim" },
+    { "korean": "값", "meaning": "giá", "group": "double_batchim" },
+    { "korean": "닭", "meaning": "con gà", "group": "double_batchim" },
+    { "korean": "여덟", "meaning": "số tám", "group": "double_batchim" }
+  ],
+  "quizzes": [
+    {
+      "question": "Phụ âm cuối của chữ '꽃' (hoa) được phát âm giống phụ âm nào?",
+      "options": ["[k]", "[t]", "[p]", "[l]"],
+      "answer": "[t]",
+      "explanation": "Nhóm batchim ㄷ, ㅅ, ㅆ, ㅈ, ㅊ, ㅌ, ㅎ đều quy về âm đọc [t]."
+    },
+    {
+      "question": "Từ '부엌에' (ở nhà bếp) khi đọc nối âm sẽ phát âm như thế nào?",
+      "options": ["[부어게]", "[부어케]", "[부억에]", "[부어헤]"],
+      "answer": "[부어케]",
+      "explanation": "Phụ âm cuối ㅋ nối thẳng lên vị trí âm câm ㅇ phía sau thành 케."
+    },
+    {
+      "question": "Từ '값이' (giá cả) khi đọc nối âm sẽ phát âm như thế nào?",
+      "options": ["[가비]", "[갑시]", "[가피]", "[갑이]"],
+      "answer": "[갑시]",
+      "explanation": "Batchim kép ㅄ giữ lại ㅂ ở âm trước và đá ㅅ sang thay chỗ cho ㅇ thành [갑시]."
+    },
+    {
+      "question": "Từ '여덟' (số tám) được đọc là gì?",
+      "options": ["[여덥]", "[여덜]", "[여덟]", "[여떨]"],
+      "answer": "[여덜]",
+      "explanation": "Trong từ 여덟, batchim kép ㄼ chỉ phát âm âm ㄹ nên đọc là [여덜]."
+    },
+    {
+      "question": "Trật tự câu chuẩn trong tiếng Hàn là gì?",
+      "options": [
+        "Chủ ngữ + Động từ + Tân ngữ",
+        "Chủ ngữ + Tân ngữ + Động từ",
+        "Động từ + Chủ ngữ + Tân ngữ",
+        "Tân ngữ + Động từ + Chủ ngữ"
+      ],
+      "answer": "Chủ ngữ + Tân ngữ + Động từ",
+      "explanation": "Ví dụ: 메이가 (Chủ ngữ) 밥을 (Tân ngữ) 먹습니다 (Động từ)."
+    }
+  ]
+}
