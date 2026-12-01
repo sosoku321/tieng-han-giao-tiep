@@ -67,6 +67,6 @@ export async function submitQuizToSheet({
   });
 }
 
-export async function sendAiChat({ message, history, topic }) {
-  return postAction({ action: 'aiChat', message, history, topic });
+export async function sendAiChat({ message, history, topic, curriculumContext }) {
+  return postAction({ action: 'aiChat', message, history, topic, curriculumContext });
 }

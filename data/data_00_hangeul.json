@@ -6,40 +6,40 @@
     "basic_vowels": [
       { "char": "ㅏ", "syllable": "아", "roman": "a", "type": "vertical" },
       { "char": "ㅑ", "syllable": "야", "roman": "ya", "type": "vertical" },
-      { "char": "ㅓ", "syllable": "어", "roman": "eo (ơ)", "type": "vertical" },
-      { "char": "ㅕ", "syllable": "여", "roman": "yeo (yơ)", "type": "vertical" },
+      { "char": "ㅓ", "syllable": "어", "roman": "o", "type": "vertical" },
+      { "char": "ㅕ", "syllable": "여", "roman": "yo", "type": "vertical" }, 
       { "char": "ㅣ", "syllable": "이", "roman": "i", "type": "vertical" },
-      { "char": "ㅗ", "syllable": "오", "roman": "o (ô)", "type": "horizontal" },
-      { "char": "ㅛ", "syllable": "요", "roman": "yo (yô)", "type": "horizontal" },
+      { "char": "ㅗ", "syllable": "오", "roman": "ô", "type": "horizontal" },
+      { "char": "ㅛ", "syllable": "요", "roman": "yô", "type": "horizontal" },
       { "char": "ㅜ", "syllable": "우", "roman": "u", "type": "horizontal" },
       { "char": "ㅠ", "syllable": "유", "roman": "yu", "type": "horizontal" },
-      { "char": "ㅡ", "syllable": "으", "roman": "eu (ư)", "type": "horizontal" }
+      { "char": "ㅡ", "syllable": "으", "roman": "ư", "type": "horizontal" }
     ],
     "compound_vowels": [
-      { "char": "ㅐ", "syllable": "애", "roman": "ae (e)" },
-      { "char": "ㅒ", "syllable": "얘", "roman": "yae (ye)" },
-      { "char": "ㅔ", "syllable": "에", "roman": "e (ê)" },
-      { "char": "ㅖ", "syllable": "예", "roman": "ye (yê)" },
-      { "char": "ㅘ", "syllable": "와", "roman": "wa (oa)" },
-      { "char": "ㅙ", "syllable": "왜", "roman": "wae (oe)" },
-      { "char": "ㅚ", "syllable": "외", "roman": "oe (uê)" },
-      { "char": "ㅝ", "syllable": "워", "roman": "wo (uơ)" },
-      { "char": "ㅞ", "syllable": "웨", "roman": "we (uê)" },
-      { "char": "ㅟ", "syllable": "위", "roman": "wi (uy)" },
-      { "char": "ㅢ", "syllable": "의", "roman": "ui (ưi)" }
+      { "char": "ㅐ", "syllable": "애", "roman": "ae" },
+      { "char": "ㅒ", "syllable": "얘", "roman": "yae" },
+      { "char": "ㅔ", "syllable": "에", "roman": "ê" },
+      { "char": "ㅖ", "syllable": "예", "roman": "yê" },
+      { "char": "ㅘ", "syllable": "와", "roman": "ua" },
+      { "char": "ㅙ", "syllable": "왜", "roman": "uae" },
+      { "char": "ㅚ", "syllable": "외", "roman": "uê" },
+      { "char": "ㅝ", "syllable": "워", "roman": "uo" },
+      { "char": "ㅞ", "syllable": "웨", "roman": "uê" },
+      { "char": "ㅟ", "syllable": "위", "roman": "uy" },
+      { "char": "ㅢ", "syllable": "의", "roman": "ưi" }
     ],
     "consonant_triplets": [
-      { "plain": "ㄱ", "aspirated": "ㅋ", "tense": "ㄲ", "sound": "g/k – kh – c căng" },
-      { "plain": "ㄷ", "aspirated": "ㅌ", "tense": "ㄸ", "sound": "d/t – th – t căng" },
-      { "plain": "ㅂ", "aspirated": "ㅍ", "tense": "ㅃ", "sound": "b/p – ph – p căng" },
-      { "plain": "ㅈ", "aspirated": "ㅊ", "tense": "ㅉ", "sound": "j/ch – ch bật – ch căng" }
+      { "plain": "ㄱ", "aspirated": "ㅋ", "tense": "ㄲ", "sound": "k – kh – kk" },
+      { "plain": "ㄷ", "aspirated": "ㅌ", "tense": "ㄸ", "sound": "t – th – tt" },
+      { "plain": "ㅂ", "aspirated": "ㅍ", "tense": "ㅃ", "sound": "p – ph – pp" },
+      { "plain": "ㅈ", "aspirated": "ㅊ", "tense": "ㅉ", "sound": "ch – chh – chch" }
     ],
     "other_consonants": [
       { "char": "ㄴ", "sound": "n" },
       { "char": "ㄹ", "sound": "r / l" },
       { "char": "ㅁ", "sound": "m" },
-      { "char": "ㅅ", "sound": "s / x nhẹ" },
-      { "char": "ㅆ", "sound": "ss / x căng" },
+      { "char": "ㅅ", "sound": "s" },
+      { "char": "ㅆ", "sound": "ss" },
       { "char": "ㅇ", "sound": "câm (đầu) / ng (cuối)" },
       { "char": "ㅎ", "sound": "h" }
     ]
@@ -61,7 +61,7 @@
     { "korean": "오", "meaning": "số năm", "group": "basic_vowel" },
     { "korean": "우유", "meaning": "sữa", "group": "basic_vowel" },
     { "korean": "이", "meaning": "số hai", "group": "basic_vowel" },
-    { "korean": "가구", "meaning": "đồ gỗ", "group": "consonant" },
+    { "korean": "가구", "meaning": "đồ nội thất", "group": "consonant" },
     { "korean": "나라", "meaning": "đất nước", "group": "consonant" },
     { "korean": "다리", "meaning": "đôi chân", "group": "consonant" },
     { "korean": "라디오", "meaning": "radio", "group": "consonant" },

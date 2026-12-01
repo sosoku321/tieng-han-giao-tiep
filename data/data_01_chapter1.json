@@ -16,7 +16,7 @@
     { "korean": "어서 오십시오", "meaning": "Xin mời vào / Chào mừng", "category": "greeting" },
     { "korean": "네", "meaning": "Vâng, phải", "category": "noun_pronoun" },
     { "korean": "아니요", "meaning": "Không", "category": "noun_pronoun" },
-    { "korean": "저", "meaning": "Tôi (khiêm nhường)", "category": "noun_pronoun" },
+    { "korean": "저", "meaning": "Tôi (trang trọng)", "category": "noun_pronoun" },
     { "korean": "학생", "meaning": "Học sinh, sinh viên", "category": "noun_pronoun" },
     { "korean": "선생님", "meaning": "Giáo viên", "category": "noun_pronoun" },
     { "korean": "친구", "meaning": "Bạn bè", "category": "noun_pronoun" },

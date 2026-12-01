@@ -49,7 +49,7 @@
     { "korean": "농부", "meaning": "Nông dân", "category": "job", "extra": true },
     { "korean": "병원", "meaning": "Bệnh viện", "category": "workplace", "extra": true },
     { "korean": "회사", "meaning": "Công ty", "category": "workplace", "extra": true },
-    { "korean": "제", "meaning": "Của tôi (khiêm nhường)", "category": "other" },
+    { "korean": "제", "meaning": "Của tôi (trang trọng)", "category": "other" },
     { "korean": "이름", "meaning": "Tên", "category": "other" },
     { "korean": "국적", "meaning": "Quốc tịch", "category": "other" },
     { "korean": "사람", "meaning": "Người", "category": "other" },

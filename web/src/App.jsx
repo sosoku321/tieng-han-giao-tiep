@@ -330,7 +330,9 @@ export default function App() {
           />
         )}
 
-        {nav === 'chat' && <ChatPracticePage aiEnabled={session.aiEnabled} />}
+        {nav === 'chat' && (
+          <ChatPracticePage aiEnabled={session.aiEnabled} lessonDataMap={lessonDataMap} />
+        )}
 
         {nav === 'notebook' && (
           <NotebookPage

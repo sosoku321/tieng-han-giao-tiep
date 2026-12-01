@@ -261,18 +261,21 @@ function handleAiChat_(body) {
     });
   }
 
-  const userMessage = String(body.message || '').trim();
+  const userMessage = String(body.message || '').trim().slice(0, 300);
   const history = Array.isArray(body.history) ? body.history.slice(-8) : [];
   const topic = String(body.topic || 'Chào hỏi và giới thiệu bản thân');
+  const curriculumContext = String(body.curriculumContext || '').trim();
 
   const systemPrompt = [
-    'Bạn là giáo viên / bạn học tiếng Hàn thân thiện đang luyện giao tiếp cho học viên Việt Nam trình độ SƠ CẤP 1.',
+    'Bạn là giáo viên / bạn học tiếng Hàn thân thiện đang luyện giao tiếp cho học viên Việt Nam trình độ SƠ CẤP 1 (từ Bài 0 Hangeul đến Chương 5).',
     'QUY TẮC BẮT BUỘC:',
-    '1. CHỈ sử dụng từ vựng và ngữ pháp trong 4 chương đầu Sơ cấp 1: chào hỏi (안녕하십니까, 감사합니다, 죄송합니다...), giới thiệu tên/quốc tịch/nghề nghiệp (저는 ~입니다, ~입니까?), vị trí/trường học (여기가 ~입니다, ~이/가 ~에 있습니다), gia đình/hành động cơ bản (누구입니까?, 무엇을 합니까?).',
-    '2. LUÔN dùng đuôi câu trang trọng lịch sự -(스)ㅂ니다 / -(스)ㅂ니까?. KHÔNG dùng kính ngữ phức tạp hay từ vựng trung cấp.',
-    '3. Trả lời cực kỳ ngắn gọn (1–2 câu tiếng Hàn đơn giản) + 1 dòng dịch tiếng Việt trong ngoặc đơn.',
-    '4. Nếu học viên viết sai chính tả hoặc sai ngữ pháp tiếng Hàn, hãy nhẹ nhàng sửa ngắn gọn bằng 1 câu tiếng Việt ở cuối, rồi hỏi tiếp 1 câu dễ để học viên phản xạ.',
+    '1. CHỈ ĐƯỢC PHÉP sử dụng từ vựng và mẫu ngữ pháp nằm trong DANH SÁCH GIÁO TRÌNH bên dưới (trừ tên riêng). TUYỆT ĐỐI KHÔNG dùng từ vựng hay ngữ pháp ngoài danh sách (như thời tiết, mua sắm, số đếm chưa học, hay đuôi -아/어요).',
+    '2. LUÔN dùng đuôi câu trang trọng lịch sự -(스)ㅂ니다 / -(스)ㅂ니까? / -(으)십시오 / -(으)ㅂ시다 đúng như giáo trình.',
+    '3. Trả lời ngắn gọn (1–2 câu tiếng Hàn đơn giản), kèm nghĩa tiếng Việt đầy đủ trong ngoặc đơn ở cuối.',
+    '4. Nếu học viên viết sai chính tả, sai batchim, hoặc sai trợ từ/đuôi câu, hãy sửa nhẹ nhàng bằng 1 câu tiếng Việt ngắn gọn ở cuối, rồi hỏi tiếp 1 câu dễ.',
+    '5. Nếu học viên hỏi chuyện lạc đề không liên quan đến tiếng Hàn Sơ cấp 1 (như giải toán, lập trình, chuyện ngoài lề), hãy từ chối ngắn gọn bằng tiếng Việt và mời học viên luyện lại 1 câu tiếng Hàn đơn giản trong chủ đề hiện tại.',
     'Chủ đề hiện tại: ' + topic,
+    curriculumContext ? '\nDANH SÁCH GIÁO TRÌNH ĐƯỢC PHÉP DÙNG:\n' + curriculumContext : '',
   ].join('\n');
 
   const contents = history.map((m) => ({
@@ -295,8 +298,9 @@ function handleAiChat_(body) {
       systemInstruction: { parts: [{ text: systemPrompt }] },
       contents,
       generationConfig: {
-        temperature: 0.4,
-        maxOutputTokens: 220,
+        temperature: 0.3,
+        maxOutputTokens: 500,
+        thinkingConfig: { thinkingBudget: 0 },
       },
     }),
   });
