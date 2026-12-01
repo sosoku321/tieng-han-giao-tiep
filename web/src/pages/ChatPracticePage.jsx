@@ -321,7 +321,7 @@ export default function ChatPracticePage({ aiEnabled, lessonDataMap = {} }) {
       const res = await sendAiChat({
         message: text,
         history: nextMsgs.map((m) => ({ role: m.role === 'user' ? 'user' : 'model', text: m.text })),
-        topic: scenario.title,
+        topic: 'Giao tiếp tổng hợp Sơ cấp 1 (Bài 0 – Chương 5)',
         curriculumContext,
       });
       if (res.fallback) {
@@ -364,23 +364,25 @@ export default function ChatPracticePage({ aiEnabled, lessonDataMap = {} }) {
         </button>
       </div>
 
-      <select
-        value={scenarioId}
-        onChange={(e) => switchScenario(e.target.value)}
-        style={{
-          width: '100%',
-          minHeight: 42,
-          padding: '8px 12px',
-          borderRadius: 12,
-          border: '1.5px solid var(--border-light)',
-          fontFamily: 'inherit',
-          background: '#fff',
-        }}
-      >
-        {scenarios.map((s) => (
-          <option key={s.id} value={s.id}>{s.title}</option>
-        ))}
-      </select>
+      {mode === 'script' && (
+        <select
+          value={scenarioId}
+          onChange={(e) => switchScenario(e.target.value)}
+          style={{
+            width: '100%',
+            minHeight: 42,
+            padding: '8px 12px',
+            borderRadius: 12,
+            border: '1.5px solid var(--border-light)',
+            fontFamily: 'inherit',
+            background: '#fff',
+          }}
+        >
+          {scenarios.map((s) => (
+            <option key={s.id} value={s.id}>{s.title}</option>
+          ))}
+        </select>
+      )}
 
       <div className="card" style={{ display: 'grid', gap: 10, minHeight: 280, maxHeight: 420, overflowY: 'auto' }}>
         {messages.map((m, i) => {
