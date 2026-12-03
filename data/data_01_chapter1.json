@@ -56,14 +56,14 @@
     { "korean": "잘 부탁드립니다", "meaning": "Rất mong được giúp đỡ", "category": "greeting", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
     { "korean": "볼펜", "meaning": "Bút bi", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
     { "korean": "지우개", "meaning": "Cục tẩy, gôm", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "공책", "meaning": "Vở ghi chép", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "공책", "meaning": "Quyển vở", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
     { "korean": "핸드폰", "meaning": "Điện thoại di động", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
     { "korean": "지갑", "meaning": "Ví tiền", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
     { "korean": "열쇠", "meaning": "Chìa khóa", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
     { "korean": "우산", "meaning": "Cái ô, cái dù", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "안경", "meaning": "Kính mắt", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
+    { "korean": "안경", "meaning": "Mắt kính", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
     { "korean": "휴지", "meaning": "Giấy ăn, khăn giấy", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "물", "meaning": "Nước uống", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" }
+    { "korean": "물", "meaning": "Nước", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" }
   ],
   "grammar": [
     {

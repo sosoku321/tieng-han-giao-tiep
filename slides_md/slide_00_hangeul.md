@@ -119,7 +119,7 @@ Giáo trình: Tiếng Hàn thực hành 1 (Trang 13 – 55)
 - **Tiêu đề:** Luyện đọc từ ghép Nguyên âm kết hợp
 - **Danh sách từ trên TV:**
   - `새` (con chim) | `얘기하다` (nói chuyện) | `예의` (lễ nghĩa)
-  - `과자` (bánh quy) | `돼지` (con lợn) | `더워요` (nóng)
+  - `과자` (bánh quy) | `돼지` (con lợn) | `덥다` (nóng)
   - `웨이터` (người phục vụ) | `가위` (cây kéo) | `의사` (bác sĩ)
 - **Ghi chú giảng viên:** Nhắc học sinh lưu ý chữ `의사` đọc là `[ưi-sa]`.
 

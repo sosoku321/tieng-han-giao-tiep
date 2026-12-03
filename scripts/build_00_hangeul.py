@@ -1020,7 +1020,7 @@ def build_slide_12(prs):
     words = [
         [("새", "con chim"), ("과자", "bánh quy"), ("웨이터", "người phục vụ")],
         [("얘기하다", "nói chuyện"), ("돼지", "con lợn"), ("가위", "cây kéo")],
-        [("예의", "lễ nghĩa"), ("더워요", "nóng"), ("의사", "bác sĩ")]
+        [("예의", "lễ nghĩa"), ("덥다", "nóng"), ("의사", "bác sĩ")]
     ]
 
     col_width = Inches(3.8)

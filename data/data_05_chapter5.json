@@ -7,7 +7,7 @@
     { "korean": "잡지", "meaning": "Tạp chí", "category": "noun", "extra": true },
     { "korean": "달력", "meaning": "Lịch", "category": "noun", "extra": true },
     { "korean": "달리다", "meaning": "Chạy", "category": "verb", "extra": true },
-    { "korean": "다니다", "meaning": "Đi lại, theo học (ở trường)", "category": "verb", "extra": true }
+    { "korean": "다니다", "meaning": "Đi lại, đi đi lại lại", "category": "verb", "extra": true }
   ],
   "review_pairs": [
     { "word_1": "많다 (nhiều)", "word_2": "적다 (ít)", "type": "antonym" },
