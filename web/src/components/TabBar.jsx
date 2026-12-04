@@ -1,4 +1,6 @@
-export default function TabBar({ tabs, activeId, onChange }) {
+import { isPlainLeftClick } from '../services/router';
+
+export default function TabBar({ tabs, activeId, onChange, getHref }) {
   return (
     <div
       style={{
@@ -12,18 +14,40 @@ export default function TabBar({ tabs, activeId, onChange }) {
     >
       {tabs.map((tab) => {
         const active = tab.id === activeId;
+        const style = {
+          whiteSpace: 'nowrap',
+          minHeight: 42,
+          padding: '8px 14px',
+          fontSize: '0.92rem',
+        };
+        const className = `btn ${active ? 'btn-primary' : 'btn-soft'}`;
+
+        if (getHref) {
+          return (
+            <a
+              key={tab.id}
+              href={getHref(tab.id)}
+              className={className}
+              style={style}
+              onClick={(e) => {
+                if (isPlainLeftClick(e)) {
+                  e.preventDefault();
+                  onChange(tab.id);
+                }
+              }}
+            >
+              {tab.label}
+            </a>
+          );
+        }
+
         return (
           <button
             key={tab.id}
             type="button"
-            className={`btn ${active ? 'btn-primary' : 'btn-soft'}`}
+            className={className}
             onClick={() => onChange(tab.id)}
-            style={{
-              whiteSpace: 'nowrap',
-              minHeight: 42,
-              padding: '8px 14px',
-              fontSize: '0.92rem',
-            }}
+            style={style}
           >
             {tab.label}
           </button>

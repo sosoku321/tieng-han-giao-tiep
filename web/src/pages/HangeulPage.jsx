@@ -21,8 +21,19 @@ function combineHangul(c, v) {
   return String.fromCharCode(0xac00 + ci * 21 * 28 + vi * 28);
 }
 
-export default function HangeulPage({ data, reviewSet, onToggleReview, onOpenPractice }) {
-  const [tab, setTab] = useState('alphabet');
+export default function HangeulPage({
+  data,
+  reviewSet,
+  onToggleReview,
+  onOpenPractice,
+  practiceHref,
+  activeTab,
+  onTabChange,
+  getTabHref,
+}) {
+  const [localTab, setLocalTab] = useState('alphabet');
+  const tab = activeTab || localTab;
+  const setTab = onTabChange || setLocalTab;
   const [selectedC, setSelectedC] = useState('ㄱ');
   const [selectedV, setSelectedV] = useState('ㅏ');
 
@@ -63,12 +74,21 @@ export default function HangeulPage({ data, reviewSet, onToggleReview, onOpenPra
     <div>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12, gap: 8, flexWrap: 'wrap' }}>
         <h2 style={{ margin: 0, fontSize: '1.25rem', color: 'var(--primary-dark)' }}>{data.title}</h2>
-        <button type="button" className="btn btn-primary" onClick={onOpenPractice}>
+        <a
+          href={practiceHref || '#/practice'}
+          className="btn btn-primary"
+          onClick={(e) => {
+            if (!e.ctrlKey && !e.metaKey && !e.shiftKey && e.button === 0) {
+              e.preventDefault();
+              onOpenPractice();
+            }
+          }}
+        >
           Luyện tập & Quiz
-        </button>
+        </a>
       </div>
 
-      <TabBar tabs={tabs} activeId={tab} onChange={setTab} />
+      <TabBar tabs={tabs} activeId={tab} onChange={setTab} getHref={getTabHref} />
 
       {tab === 'alphabet' && (
         <div style={{ display: 'grid', gap: 14 }}>

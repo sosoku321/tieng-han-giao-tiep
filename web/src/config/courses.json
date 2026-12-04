@@ -57,6 +57,15 @@
         "sessions": "Buổi 12",
         "dataFile": "data/data_05_chapter5.json",
         "type": "review"
+      },
+      {
+        "id": "extension",
+        "order": 6,
+        "shortTitle": "Mở rộng",
+        "title": "Công cụ đặt câu & Phân biệt nhanh",
+        "sessions": "Tra cứu khi học",
+        "dataFile": "data/data_06_extension.json",
+        "type": "extension"
       }
     ]
   }

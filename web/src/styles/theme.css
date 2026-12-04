@@ -62,6 +62,11 @@ button {
   background: none;
 }
 
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;

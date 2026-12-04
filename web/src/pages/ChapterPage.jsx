@@ -3,8 +3,19 @@ import TabBar from '../components/TabBar';
 import VocabCard from '../components/VocabCard';
 import AudioButton from '../components/AudioButton';
 
-export default function ChapterPage({ data, reviewSet, onToggleReview, onOpenPractice }) {
-  const [tab, setTab] = useState('vocab');
+export default function ChapterPage({
+  data,
+  reviewSet,
+  onToggleReview,
+  onOpenPractice,
+  practiceHref,
+  activeTab,
+  onTabChange,
+  getTabHref,
+}) {
+  const [localTab, setLocalTab] = useState('vocab');
+  const tab = activeTab || localTab;
+  const setTab = onTabChange || setLocalTab;
   const [showExtra, setShowExtra] = useState(false);
   const [showTrans, setShowTrans] = useState(true);
 
@@ -27,12 +38,21 @@ export default function ChapterPage({ data, reviewSet, onToggleReview, onOpenPra
         <h2 className="kr" style={{ margin: 0, fontSize: '1.25rem', color: 'var(--primary-dark)' }}>
           {data.title}
         </h2>
-        <button type="button" className="btn btn-primary" onClick={onOpenPractice}>
+        <a
+          href={practiceHref || '#/practice'}
+          className="btn btn-primary"
+          onClick={(e) => {
+            if (!e.ctrlKey && !e.metaKey && !e.shiftKey && e.button === 0) {
+              e.preventDefault();
+              onOpenPractice();
+            }
+          }}
+        >
           Luyện tập & Quiz
-        </button>
+        </a>
       </div>
 
-      <TabBar tabs={tabs} activeId={tab} onChange={setTab} />
+      <TabBar tabs={tabs} activeId={tab} onChange={setTab} getHref={getTabHref} />
 
       {tab === 'vocab' && (
         <div style={{ display: 'grid', gap: 10 }}>

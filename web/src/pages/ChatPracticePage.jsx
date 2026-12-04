@@ -3,6 +3,7 @@ import { Bot, Mic, MicOff, Send, Sparkles } from 'lucide-react';
 import AudioButton from '../components/AudioButton';
 import { playKorean } from '../services/audioPlayer';
 import { sendAiChat } from '../services/sheetApi';
+import { isPlainLeftClick } from '../services/router';
 
 const BASE_SCENARIOS = [
   {
@@ -170,7 +171,13 @@ function buildTextbookDialogueScenarios(lessonDataMap) {
   return list;
 }
 
-export default function ChatPracticePage({ aiEnabled, lessonDataMap = {} }) {
+export default function ChatPracticePage({
+  aiEnabled,
+  lessonDataMap = {},
+  activeTab,
+  onTabChange,
+  getTabHref,
+}) {
   const scenarios = useMemo(
     () => [...BASE_SCENARIOS, ...buildTextbookDialogueScenarios(lessonDataMap)],
     [lessonDataMap]
@@ -180,7 +187,8 @@ export default function ChatPracticePage({ aiEnabled, lessonDataMap = {} }) {
     [lessonDataMap]
   );
 
-  const [mode, setMode] = useState('script'); // 'script' | 'ai'
+  const [localMode, setLocalMode] = useState('script'); // 'script' | 'ai'
+  const mode = activeTab || localMode;
   const [scenarioId, setScenarioId] = useState(BASE_SCENARIOS[0].id);
   const [stepIdx, setStepIdx] = useState(0);
   const [finished, setFinished] = useState(false);
@@ -210,7 +218,8 @@ export default function ChatPracticePage({ aiEnabled, lessonDataMap = {} }) {
   };
 
   const switchMode = (newMode) => {
-    setMode(newMode);
+    setLocalMode(newMode);
+    if (onTabChange) onTabChange(newMode);
     if (newMode === 'script') {
       switchScenario(scenarioId);
     } else {
@@ -348,20 +357,30 @@ export default function ChatPracticePage({ aiEnabled, lessonDataMap = {} }) {
   return (
     <div style={{ display: 'grid', gap: 12 }}>
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
-        <button
-          type="button"
+        <a
+          href={getTabHref ? getTabHref('script') : '#/chat?tab=script'}
           className={`btn ${mode === 'script' ? 'btn-primary' : 'btn-soft'}`}
-          onClick={() => switchMode('script')}
+          onClick={(e) => {
+            if (isPlainLeftClick(e)) {
+              e.preventDefault();
+              switchMode('script');
+            }
+          }}
         >
           <Bot size={18} /> Kịch bản chuẩn
-        </button>
-        <button
-          type="button"
+        </a>
+        <a
+          href={getTabHref ? getTabHref('ai') : '#/chat?tab=ai'}
           className={`btn ${mode === 'ai' ? 'btn-primary' : 'btn-soft'}`}
-          onClick={() => switchMode('ai')}
+          onClick={(e) => {
+            if (isPlainLeftClick(e)) {
+              e.preventDefault();
+              switchMode('ai');
+            }
+          }}
         >
           <Sparkles size={18} /> AI Tự do {aiEnabled ? '' : '(Cần Key)'}
-        </button>
+        </a>
       </div>
 
       {mode === 'script' && (

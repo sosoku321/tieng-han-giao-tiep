@@ -1,0 +1,186 @@
+{
+  "lesson_id": "extension",
+  "title": "Mở rộng: Công cụ đặt câu & Phân biệt nhanh",
+  "sessions": [13],
+  "vocabulary": [
+    { "korean": "집", "meaning": "Nhà", "category": "place" },
+    { "korean": "커피", "meaning": "Cà phê", "category": "food_drink" },
+    { "korean": "빵", "meaning": "Bánh mì", "category": "food_drink" },
+    { "korean": "주스", "meaning": "Nước ép trái cây", "category": "food_drink" },
+    { "korean": "물", "meaning": "Nước uống", "category": "food_drink" },
+    { "korean": "과일", "meaning": "Trái cây", "category": "food_drink" },
+    { "korean": "한국어", "meaning": "Tiếng Hàn", "category": "language" },
+    { "korean": "베트남어", "meaning": "Tiếng Việt", "category": "language" },
+    { "korean": "영어", "meaning": "Tiếng Anh", "category": "language" },
+    { "korean": "핸드폰", "meaning": "Điện thoại di động", "category": "object" },
+    { "korean": "볼펜", "meaning": "Bút bi", "category": "object" },
+    { "korean": "마시다", "meaning": "Uống", "category": "verb" },
+    { "korean": "만나다", "meaning": "Gặp gỡ", "category": "verb" }
+  ],
+  "grammar": [
+    {
+      "pattern": "N + 이/가 아닙니다",
+      "meaning": "Không phải là...",
+      "rule": "Có batchim gắn -이 아닙니다, không có batchim gắn -가 아닙니다",
+      "examples": [
+        { "korean": "저는 학생이 아닙니다.", "vietnamese": "Tôi không phải là học sinh." },
+        { "korean": "이것은 사과가 아닙니다.", "vietnamese": "Cái này không phải là quả táo." }
+      ]
+    },
+    {
+      "pattern": "안 + V/A",
+      "meaning": "Không làm gì / Không thế nào (Phủ định)",
+      "rule": "Đặt 안 trước V/A. Riêng động từ dạng N + 하다 (공부하다, 운동하다...) phải tách thành N(을/를) 안 하다",
+      "examples": [
+        { "korean": "저는 커피를 안 마십니다.", "vietnamese": "Tôi không uống cà phê." },
+        { "korean": "오늘 운동을 안 합니다.", "vietnamese": "Hôm nay tôi không tập thể dục." }
+      ]
+    },
+    {
+      "pattern": "N + 와/과",
+      "meaning": "Và / Cùng với",
+      "rule": "Có batchim gắn 과, không có batchim gắn 와 (trong văn nói hay dùng 하고)",
+      "examples": [
+        { "korean": "빵과 우유를 먹습니다.", "vietnamese": "Tôi ăn bánh mì và sữa." },
+        { "korean": "친구와 영화를 봅니다.", "vietnamese": "Tôi xem phim cùng với bạn." }
+      ]
+    },
+    {
+      "pattern": "N + 도",
+      "meaning": "Cũng...",
+      "rule": "Gắn trực tiếp vào sau danh từ, thay thế cho 은/는, 이/가, 을/를",
+      "examples": [
+        { "korean": "저도 베트남 사람입니다.", "vietnamese": "Tôi cũng là người Việt Nam." },
+        { "korean": "민수도 한국어를 공부합니다.", "vietnamese": "Min-su cũng học tiếng Hàn." }
+      ]
+    },
+    {
+      "pattern": "N + 의",
+      "meaning": "Của... (Sở hữu)",
+      "rule": "Đặt giữa chủ sở hữu và danh từ (Lưu ý: 저의 rút gọn thành 제, khi đọc hay đọc nhẹ là [에])",
+      "examples": [
+        { "korean": "친구의 책입니다.", "vietnamese": "Là sách của bạn tôi." },
+        { "korean": "선생님의 이름이 무엇입니까?", "vietnamese": "Tên của thầy/cô giáo là gì ạ?" }
+      ]
+    },
+    {
+      "pattern": "그리고 / 하지만",
+      "meaning": "Và (그리고) / Nhưng (하지만)",
+      "rule": "Đặt ở đầu câu thứ 2 để nối hai câu đơn ngắn gọn",
+      "examples": [
+        { "korean": "저는 학생입니다. 그리고 동생도 학생입니다.", "vietnamese": "Tôi là học sinh. Và em tôi cũng là học sinh." },
+        { "korean": "사과를 좋아합니다. 하지만 바나나를 안 좋아합니다.", "vietnamese": "Tôi thích táo. Nhưng tôi không thích chuối." }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Phân biệt 에 (tồn tại / hướng đi) và 에서 (hành động)",
+      "points": [
+        {
+          "label": "에 + 있다 / 없다 / 계시다",
+          "desc": "Chỉ nơi chốn tồn tại (đang ở đâu)",
+          "example": "집에 있습니다. (Tôi đang ở nhà.)"
+        },
+        {
+          "label": "에 + 가다 / 오다",
+          "desc": "Chỉ đích đến (đi đến đâu)",
+          "example": "학교에 갑니다. (Tôi đi đến trường.)"
+        },
+        {
+          "label": "에서 + Động từ hành động",
+          "desc": "Chỉ nơi diễn ra hoạt động (làm gì ở đâu)",
+          "example": "도서관에서 공부합니다. (Tôi học bài ở thư viện.)"
+        }
+      ]
+    },
+    {
+      "title": "Phân biệt 이것/그것/저것 và 이/그/저 + Danh từ",
+      "points": [
+        {
+          "label": "이것 / 그것 / 저것",
+          "desc": "Đứng một mình thay cho danh từ (Cái này / Cái đó / Cái kia)",
+          "example": "이것은 책입니다. (Cái này là sách.)"
+        },
+        {
+          "label": "이 / 그 / 저 + Danh từ",
+          "desc": "Phải có danh từ đi kèm ngay phía sau",
+          "example": "이 책은 재미있습니다. (Quyển sách này hay.)"
+        }
+      ]
+    },
+    {
+      "title": "Lưu ý dùng kính ngữ -(으)시-",
+      "points": [
+        {
+          "label": "Dùng cho người lớn tuổi / cấp trên / người khác",
+          "desc": "Không batchim gắn -시-, có batchim gắn -으시-",
+          "example": "선생님이 가십니다. (Thầy/Cô giáo đi.)"
+        },
+        {
+          "label": "KHÔNG dùng cho bản thân (저 / 나)",
+          "desc": "Tự nói về mình chỉ dùng -(스)ㅂ니다",
+          "example": "저는 집에 갑니다. (Đúng) | 저는 가십니다. (Sai)"
+        }
+      ]
+    }
+  ],
+  "quizzes": [
+    {
+      "question": "Câu nào sau đây nói 'Tôi không phải là bác sĩ' đúng ngữ pháp?",
+      "options": [
+        "저는 의사가 아닙니다.",
+        "저는 의사를 아닙니다.",
+        "저는 안 의사입니다.",
+        "저는 의사 없습니다."
+      ],
+      "answer": "저는 의사가 아닙니다.",
+      "explanation": "'의사' không có batchim nên gắn '-가 아닙니다'."
+    },
+    {
+      "question": "Động từ '공부하다' (học bài) khi chuyển sang phủ định 'không học bài' viết thế nào?",
+      "options": [
+        "안 공부합니다.",
+        "공부를 안 합니다.",
+        "공부 아닙니다.",
+        "공부하다 안 합니다."
+      ],
+      "answer": "공부를 안 합니다.",
+      "explanation": "Động từ dạng N + 하다 phải tách ra và đặt '안' vào giữa: 공부를 안 합니다."
+    },
+    {
+      "question": "Điền tiểu từ thích hợp: 저는 커피___ 주스를 마십니다. (Tôi uống cà phê và nước ép)",
+      "options": ["와", "과", "의", "에서"],
+      "answer": "와",
+      "explanation": "'커피' không có batchim nên đi với '와'."
+    },
+    {
+      "question": "Dịch sang tiếng Hàn: 'Tôi cũng là người Việt Nam.'",
+      "options": [
+        "저는 베트남 사람입니다.",
+        "저도 베트남 사람입니다.",
+        "저의 베트남 사람입니다.",
+        "저와 베트남 사람입니다."
+      ],
+      "answer": "저도 베트남 사람입니다.",
+      "explanation": "Tiểu từ '도' (cũng) thay thế cho '는' để thành '저도'."
+    },
+    {
+      "question": "Điền tiểu từ đúng: 저는 집___ 밥을 먹습니다.",
+      "options": ["에", "에서", "의", "와"],
+      "answer": "에서",
+      "explanation": "Vì có hành động '밥을 먹습니다' (ăn cơm) diễn ra tại nhà nên dùng '에서'."
+    },
+    {
+      "question": "Câu nào dùng ĐÚNG kính ngữ?",
+      "options": [
+        "저는 학교에 가십니다.",
+        "아버지가 신문을 읽으십니다.",
+        "내가 밥을 드십니다.",
+        "친구가 저에게 주십니다."
+      ],
+      "answer": "아버지가 신문을 읽으십니다.",
+      "explanation": "Không dùng -(으)시- cho bản thân (저/나); '아버지' là người lớn tuổi nên dùng 읽으십니다."
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import AuthPage from './pages/AuthPage';
 import HangeulPage from './pages/HangeulPage';
 import ChapterPage from './pages/ChapterPage';
 import ReviewChapterPage from './pages/ReviewChapterPage';
+import ExtensionPage from './pages/ExtensionPage';
 import PracticeHubPage from './pages/PracticeHubPage';
 import NotebookPage from './pages/NotebookPage';
 import ChatPracticePage from './pages/ChatPracticePage';
@@ -14,38 +15,38 @@ import {
   saveSession,
   syncProgressToSheet,
 } from './services/sheetApi';
+import { buildHash, isPlainLeftClick, parseHash } from './services/router';
 
 export default function App() {
   const course = courses[0];
   const [session, setSession] = useState(() => getSavedSession());
   const [fontScale, setFontScale] = useState(1);
-  const [nav, setNav] = useState('lessons'); // 'lessons' | 'practice' | 'chat' | 'notebook'
-  const [activeLessonId, setActiveLessonId] = useState(null);
+  const [route, setRoute] = useState(() => parseHash());
   const [lessonDataMap, setLessonDataMap] = useState({});
 
-  const navigateTo = (nextNav, nextLessonId = null) => {
-    setNav(nextNav);
-    setActiveLessonId(nextLessonId);
-    window.history.pushState({ nav: nextNav, activeLessonId: nextLessonId }, '');
+  const nav = route.nav;
+  const activeLessonId = route.lessonId;
+  const activeTab = route.tab;
+
+  const navigateTo = (nextNav, nextLessonId = null, nextTab = null) => {
+    const targetHash = buildHash({ nav: nextNav, lessonId: nextLessonId, tab: nextTab });
+    if (window.location.hash !== targetHash) {
+      window.location.hash = targetHash;
+    } else {
+      setRoute({ nav: nextNav, lessonId: nextLessonId, tab: nextTab });
+    }
   };
 
-  // Handle mobile hardware/gesture Back button inside the app
+  // Sync with browser hash for both mobile Back button and middle-click new tab
   useEffect(() => {
-    if (!window.history.state) {
-      window.history.replaceState({ nav: 'lessons', activeLessonId: null }, '');
+    if (!window.location.hash) {
+      window.history.replaceState(null, '', '#/lessons');
     }
-    const onPopState = (e) => {
-      const state = e.state;
-      if (state && state.nav) {
-        setNav(state.nav);
-        setActiveLessonId(state.activeLessonId ?? null);
-      } else {
-        setNav('lessons');
-        setActiveLessonId(null);
-      }
+    const onHashChange = () => {
+      setRoute(parseHash());
     };
-    window.addEventListener('popstate', onPopState);
-    return () => window.removeEventListener('popstate', onPopState);
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
   }, []);
 
   // Load all 6 JSON files once so lessons, Chapter 5 review, and PracticeHub work seamlessly
@@ -240,16 +241,36 @@ export default function App() {
 
             {course.lessons.map((lesson) => {
               const quizScore = progress.quizScores?.[lesson.id];
+              const lessonHref = buildHash({ nav: 'lessons', lessonId: lesson.id });
               return (
-                <button
+                <a
                   key={lesson.id}
-                  type="button"
+                  href={lessonHref}
                   className="card"
-                  style={{ textAlign: 'left', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10 }}
-                  onClick={() => navigateTo('lessons', lesson.id)}
+                  style={{
+                    textAlign: 'left',
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
+                    gap: 10,
+                    background: lesson.type === 'extension' ? '#FFF9EE' : undefined,
+                    borderColor: lesson.type === 'extension' ? 'var(--accent-warm)' : undefined,
+                  }}
+                  onClick={(e) => {
+                    if (isPlainLeftClick(e)) {
+                      e.preventDefault();
+                      navigateTo('lessons', lesson.id);
+                    }
+                  }}
                 >
                   <div>
-                    <div style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--primary)' }}>
+                    <div
+                      style={{
+                        fontSize: '0.82rem',
+                        fontWeight: 700,
+                        color: lesson.type === 'extension' ? '#B57414' : 'var(--primary)',
+                      }}
+                    >
                       {lesson.shortTitle} · {lesson.sessions}
                     </div>
                     <div className="kr" style={{ fontSize: '1.08rem', fontWeight: 700, marginTop: 2 }}>
@@ -271,7 +292,7 @@ export default function App() {
                       {quizScore}
                     </span>
                   )}
-                </button>
+                </a>
               );
             })}
           </div>
@@ -279,14 +300,19 @@ export default function App() {
 
         {nav === 'lessons' && activeLessonId && (
           <div>
-            <button
-              type="button"
+            <a
+              href={buildHash({ nav: 'lessons' })}
               className="btn btn-soft"
               style={{ marginBottom: 12 }}
-              onClick={() => navigateTo('lessons', null)}
+              onClick={(e) => {
+                if (isPlainLeftClick(e)) {
+                  e.preventDefault();
+                  navigateTo('lessons', null);
+                }
+              }}
             >
               <ArrowLeft size={18} /> Danh sách bài học
-            </button>
+            </a>
 
             {!activeData ? (
               <div className="card">Đang tải bài học...</div>
@@ -295,7 +321,11 @@ export default function App() {
                 data={activeData}
                 reviewSet={reviewSet}
                 onToggleReview={toggleReviewWord}
+                practiceHref={buildHash({ nav: 'practice', lessonId: activeLessonId })}
                 onOpenPractice={() => navigateTo('practice', activeLessonId)}
+                activeTab={activeTab}
+                onTabChange={(t) => navigateTo('lessons', activeLessonId, t)}
+                getTabHref={(t) => buildHash({ nav: 'lessons', lessonId: activeLessonId, tab: t })}
               />
             ) : activeMeta?.type === 'review' ? (
               <ReviewChapterPage
@@ -303,14 +333,33 @@ export default function App() {
                 combinedVocab={combinedReviewVocab}
                 reviewSet={reviewSet}
                 onToggleReview={toggleReviewWord}
+                practiceHref={buildHash({ nav: 'practice', lessonId: activeLessonId })}
                 onOpenPractice={() => navigateTo('practice', activeLessonId)}
+                activeTab={activeTab}
+                onTabChange={(t) => navigateTo('lessons', activeLessonId, t)}
+                getTabHref={(t) => buildHash({ nav: 'lessons', lessonId: activeLessonId, tab: t })}
+              />
+            ) : activeMeta?.type === 'extension' ? (
+              <ExtensionPage
+                data={activeData}
+                reviewSet={reviewSet}
+                onToggleReview={toggleReviewWord}
+                practiceHref={buildHash({ nav: 'practice', lessonId: activeLessonId })}
+                onOpenPractice={() => navigateTo('practice', activeLessonId)}
+                activeTab={activeTab}
+                onTabChange={(t) => navigateTo('lessons', activeLessonId, t)}
+                getTabHref={(t) => buildHash({ nav: 'lessons', lessonId: activeLessonId, tab: t })}
               />
             ) : (
               <ChapterPage
                 data={activeData}
                 reviewSet={reviewSet}
                 onToggleReview={toggleReviewWord}
+                practiceHref={buildHash({ nav: 'practice', lessonId: activeLessonId })}
                 onOpenPractice={() => navigateTo('practice', activeLessonId)}
+                activeTab={activeTab}
+                onTabChange={(t) => navigateTo('lessons', activeLessonId, t)}
+                getTabHref={(t) => buildHash({ nav: 'lessons', lessonId: activeLessonId, tab: t })}
               />
             )}
           </div>
@@ -321,6 +370,10 @@ export default function App() {
             lessons={course.lessons}
             lessonDataMap={lessonDataMap}
             initialLessonId={activeLessonId || course.lessons[0].id}
+            onLessonChange={(lId, mId) => navigateTo('practice', lId, mId)}
+            activeTab={activeTab}
+            onTabChange={(mId) => navigateTo('practice', activeLessonId || course.lessons[0].id, mId)}
+            getTabHref={(lId, mId) => buildHash({ nav: 'practice', lessonId: lId, tab: mId })}
             session={session}
             learnedSet={learnedSet}
             reviewSet={reviewSet}
@@ -331,7 +384,13 @@ export default function App() {
         )}
 
         {nav === 'chat' && (
-          <ChatPracticePage aiEnabled={session.aiEnabled} lessonDataMap={lessonDataMap} />
+          <ChatPracticePage
+            aiEnabled={session.aiEnabled}
+            lessonDataMap={lessonDataMap}
+            activeTab={activeTab}
+            onTabChange={(t) => navigateTo('chat', null, t)}
+            getTabHref={(t) => buildHash({ nav: 'chat', tab: t })}
+          />
         )}
 
         {nav === 'notebook' && (
@@ -366,11 +425,18 @@ export default function App() {
         ].map((item) => {
           const Icon = item.icon;
           const active = nav === item.id;
+          const targetLesson = item.id === 'lessons' ? null : activeLessonId;
+          const href = buildHash({ nav: item.id, lessonId: targetLesson });
           return (
-            <button
+            <a
               key={item.id}
-              type="button"
-              onClick={() => navigateTo(item.id, item.id === 'lessons' ? null : activeLessonId)}
+              href={href}
+              onClick={(e) => {
+                if (isPlainLeftClick(e)) {
+                  e.preventDefault();
+                  navigateTo(item.id, targetLesson);
+                }
+              }}
               style={{
                 display: 'flex',
                 flexDirection: 'column',
@@ -385,7 +451,7 @@ export default function App() {
             >
               <Icon size={20} />
               <span>{item.label}</span>
-            </button>
+            </a>
           );
         })}
       </nav>

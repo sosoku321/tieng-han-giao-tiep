@@ -10,6 +10,10 @@ export default function PracticeHubPage({
   lessons,
   lessonDataMap,
   initialLessonId,
+  onLessonChange,
+  activeTab,
+  onTabChange,
+  getTabHref,
   session,
   learnedSet,
   reviewSet,
@@ -17,8 +21,11 @@ export default function PracticeHubPage({
   onMarkReview,
   onQuizSubmitted,
 }) {
-  const [selectedLessonId, setSelectedLessonId] = useState(initialLessonId || lessons[0]?.id);
-  const [mode, setMode] = useState('flashcard');
+  const [localLessonId, setLocalLessonId] = useState(initialLessonId || lessons[0]?.id);
+  const [localMode, setLocalMode] = useState('flashcard');
+  const selectedLessonId = initialLessonId || localLessonId;
+  const mode = activeTab || localMode;
+  const setMode = onTabChange || setLocalMode;
 
   const selectedMeta = lessons.find((l) => l.id === selectedLessonId) || lessons[0];
   const data = lessonDataMap[selectedLessonId];
@@ -69,7 +76,10 @@ export default function PracticeHubPage({
         </label>
         <select
           value={selectedLessonId}
-          onChange={(e) => setSelectedLessonId(e.target.value)}
+          onChange={(e) => {
+            setLocalLessonId(e.target.value);
+            if (onLessonChange) onLessonChange(e.target.value, mode);
+          }}
           style={{
             width: '100%',
             minHeight: 44,
@@ -89,7 +99,12 @@ export default function PracticeHubPage({
         </select>
       </div>
 
-      <TabBar tabs={modes} activeId={mode} onChange={setMode} />
+      <TabBar
+        tabs={modes}
+        activeId={mode}
+        onChange={setMode}
+        getHref={getTabHref ? (mId) => getTabHref(selectedLessonId, mId) : undefined}
+      />
 
       {!data ? (
         <div className="card">Đang tải dữ liệu bài học...</div>
