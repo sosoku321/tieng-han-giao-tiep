@@ -5,7 +5,7 @@
 
 // ================= CẤU HÌNH CỦA GIÁO VIÊN =================
 // 1. Danh sách Mã lớp hợp lệ để học viên dùng khi ĐĂNG KÝ (có thể thêm nhiều mã lớp)
-const VALID_CLASS_CODES = ['SOCAP1', 'SOCAP1_K2'];
+const VALID_CLASS_CODES = ['SOCAP1', 'SOCAP1_K2', '0512GTSC1'];
 
 // 2. (Tùy chọn) Dán Gemini API Key miễn phí từ https://aistudio.google.com/
 //    Nếu để trống '', website vẫn dùng được Chế độ Kịch bản chuẩn giáo trình.
