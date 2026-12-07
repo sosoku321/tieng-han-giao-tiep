@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { RefreshCw, Send } from 'lucide-react';
+import AudioButton from '../components/AudioButton';
 import { submitQuizToSheet } from '../services/sheetApi';
 
 function shuffle(arr) {
@@ -24,6 +25,7 @@ export default function QuizGame({
   const [picked, setPicked] = useState(null);
   const [score, setScore] = useState(0);
   const [wrongLog, setWrongLog] = useState([]);
+  const [showTranscript, setShowTranscript] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [submitMsg, setSubmitMsg] = useState('');
 
@@ -33,6 +35,10 @@ export default function QuizGame({
       options: q.options,
       answer: q.answer,
       explanation: q.explanation,
+      image: q.image || null,
+      audioText: q.audioText || null,
+      audioVi: q.audioVi || null,
+      passage: q.passage || null,
       vocabItem: null,
     }));
 
@@ -96,6 +102,7 @@ export default function QuizGame({
   };
 
   if (finished) {
+    const listeningQs = questions.filter((q) => q.audioText);
     return (
       <div className="card" style={{ textAlign: 'center', display: 'grid', gap: 14 }}>
         <h3 style={{ margin: 0 }}>Hoàn thành bài kiểm tra!</h3>
@@ -111,6 +118,33 @@ export default function QuizGame({
                 <li key={i} style={{ marginBottom: 4 }}>{w}</li>
               ))}
             </ul>
+          </div>
+        )}
+
+        {listeningQs.length > 0 && (
+          <div style={{ textAlign: 'left', display: 'grid', gap: 8 }}>
+            <button
+              type="button"
+              className="btn btn-soft"
+              onClick={() => setShowTranscript((v) => !v)}
+            >
+              {showTranscript ? 'Ẩn Transcript phần Nghe' : `Xem lại Transcript phần Nghe (${listeningQs.length} câu)`}
+            </button>
+            {showTranscript && (
+              <div style={{ display: 'grid', gap: 8, background: '#FAF8F5', padding: 12, borderRadius: 12 }}>
+                {listeningQs.map((q, i) => (
+                  <div key={i} style={{ paddingBottom: 8, borderBottom: i < listeningQs.length - 1 ? '1px solid var(--border-light)' : 'none', display: 'grid', gap: 4 }}>
+                    <div style={{ fontWeight: 600, fontSize: '0.9rem' }}>{q.question}</div>
+                    <div className="kr" style={{ fontWeight: 700, color: 'var(--primary-dark)' }}>{q.audioText}</div>
+                    {q.audioVi && <div style={{ fontSize: '0.88rem', color: 'var(--text-muted)' }}>{q.audioVi}</div>}
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                      <span style={{ fontSize: '0.88rem', color: 'var(--success)', fontWeight: 600 }}>Đáp án: {q.answer}</span>
+                      <AudioButton text={q.audioText} label="Nghe lại" />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
         )}
 
@@ -131,6 +165,7 @@ export default function QuizGame({
               setScore(0);
               setPicked(null);
               setWrongLog([]);
+              setShowTranscript(false);
               setSubmitMsg('');
               setSeed((s) => s + 1);
             }}
@@ -158,6 +193,57 @@ export default function QuizGame({
       <div className="kr" style={{ fontSize: '1.12rem', fontWeight: 700 }}>
         {current.question}
       </div>
+
+      {current.audioText && (
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 8,
+            flexWrap: 'wrap',
+            padding: '10px 12px',
+            borderRadius: 12,
+            background: 'var(--bg-soft)',
+          }}
+        >
+          <span style={{ fontSize: '0.9rem', fontWeight: 600 }}>Nghe băng:</span>
+          <AudioButton text={current.audioText} label="Nghe bình thường" />
+          <AudioButton text={current.audioText} rate={0.75} label="Nghe chậm" />
+        </div>
+      )}
+
+      {current.image && (
+        <div style={{ textAlign: 'center' }}>
+          <img
+            src={`./${current.image}`}
+            alt="Minh họa câu hỏi"
+            style={{
+              maxWidth: '100%',
+              maxHeight: 280,
+              borderRadius: 12,
+              border: '1.5px solid var(--border-light)',
+              background: '#fff',
+            }}
+          />
+        </div>
+      )}
+
+      {current.passage && (
+        <div
+          className="kr"
+          style={{
+            padding: '12px 14px',
+            borderRadius: 12,
+            background: '#FAF8F5',
+            border: '1.5px solid var(--border-light)',
+            fontSize: '1rem',
+            lineHeight: 1.65,
+            whiteSpace: 'pre-line',
+          }}
+        >
+          {current.passage}
+        </div>
+      )}
 
       <div style={{ display: 'grid', gap: 8 }}>
         {current.options.map((opt) => {
@@ -197,6 +283,17 @@ export default function QuizGame({
 
       {picked !== null && (
         <div style={{ display: 'grid', gap: 10 }}>
+          {current.audioText && (
+            <div style={{ padding: 12, borderRadius: 12, background: '#FAF8F5', border: '1px solid var(--border-light)', fontSize: '0.92rem' }}>
+              <strong>Transcript (Lời băng đọc):</strong>
+              <div className="kr" style={{ marginTop: 4, fontWeight: 700, color: 'var(--primary-dark)' }}>
+                {current.audioText}
+              </div>
+              {current.audioVi && (
+                <div style={{ marginTop: 2, color: 'var(--text-muted)' }}>{current.audioVi}</div>
+              )}
+            </div>
+          )}
           {current.explanation && (
             <div style={{ padding: 12, borderRadius: 12, background: 'var(--bg-mint)', fontSize: '0.92rem' }}>
               <strong>Giải thích:</strong> {current.explanation}

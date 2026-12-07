@@ -66,6 +66,15 @@
         "sessions": "Tra cứu khi học",
         "dataFile": "data/data_06_extension.json",
         "type": "extension"
+      },
+      {
+        "id": "mock_exam",
+        "order": 7,
+        "shortTitle": "Thi thử",
+        "title": "Đề thi thử cuối khóa (Nghe & Đọc)",
+        "sessions": "Ôn thi",
+        "dataFile": "data/data_07_mock_exam.json",
+        "type": "mock_exam"
       }
     ]
   }

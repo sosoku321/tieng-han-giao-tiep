@@ -1,84 +1,441 @@
 {
   "lesson_id": "chapter_2",
   "title": "Chương 2: 저는 왕핑입니다 (Giới thiệu bản thân)",
-  "sessions": [6, 7],
+  "sessions": [
+    6,
+    7
+  ],
   "vocabulary": [
-    { "korean": "아시아", "meaning": "Châu Á", "category": "continent" },
-    { "korean": "유럽", "meaning": "Châu Âu", "category": "continent" },
-    { "korean": "북아메리카", "meaning": "Bắc Mỹ", "category": "continent" },
-    { "korean": "오세아니아", "meaning": "Châu Đại Dương", "category": "continent" },
-    { "korean": "아프리카", "meaning": "Châu Phi", "category": "continent" },
-    { "korean": "한국", "meaning": "Hàn Quốc", "category": "country" },
-    { "korean": "베트남", "meaning": "Việt Nam", "category": "country" },
-    { "korean": "중국", "meaning": "Trung Quốc", "category": "country" },
-    { "korean": "일본", "meaning": "Nhật Bản", "category": "country" },
-    { "korean": "몽골", "meaning": "Mông Cổ", "category": "country" },
-    { "korean": "필리핀", "meaning": "Philippines", "category": "country" },
-    { "korean": "인도", "meaning": "Ấn Độ", "category": "country" },
-    { "korean": "인도네시아", "meaning": "Indonesia", "category": "country" },
-    { "korean": "미국", "meaning": "Mỹ (Hoa Kỳ)", "category": "country" },
-    { "korean": "캐나다", "meaning": "Canada", "category": "country" },
-    { "korean": "영국", "meaning": "Anh", "category": "country" },
-    { "korean": "프랑스", "meaning": "Pháp", "category": "country" },
-    { "korean": "독일", "meaning": "Đức", "category": "country" },
-    { "korean": "러시아", "meaning": "Nga", "category": "country" },
-    { "korean": "호주", "meaning": "Úc", "category": "country" },
-    { "korean": "뉴질랜드", "meaning": "New Zealand", "category": "country" },
-    { "korean": "이집트", "meaning": "Ai Cập", "category": "country" },
-    { "korean": "선생님", "meaning": "Giáo viên", "category": "job" },
-    { "korean": "의사", "meaning": "Bác sĩ", "category": "job" },
-    { "korean": "외교관", "meaning": "Nhà ngoại giao", "category": "job" },
-    { "korean": "회사원", "meaning": "Nhân viên văn phòng", "category": "job" },
-    { "korean": "경찰관", "meaning": "Cảnh sát", "category": "job" },
-    { "korean": "군인", "meaning": "Quân nhân", "category": "job" },
-    { "korean": "소방관", "meaning": "Lính cứu hỏa", "category": "job" },
-    { "korean": "주부", "meaning": "Nội trợ", "category": "job" },
-    { "korean": "변호사", "meaning": "Luật sư", "category": "job" },
-    { "korean": "요리사", "meaning": "Đầu bếp", "category": "job" },
-    { "korean": "간호사", "meaning": "Y tá", "category": "job", "extra": true },
-    { "korean": "약사", "meaning": "Dược sĩ", "category": "job", "extra": true },
-    { "korean": "교수", "meaning": "Giáo sư", "category": "job", "extra": true },
-    { "korean": "사장", "meaning": "Giám đốc", "category": "job", "extra": true },
-    { "korean": "과장", "meaning": "Trưởng phòng", "category": "job", "extra": true },
-    { "korean": "가수", "meaning": "Ca sĩ", "category": "job", "extra": true },
-    { "korean": "모델", "meaning": "Người mẫu", "category": "job", "extra": true },
-    { "korean": "영화배우", "meaning": "Diễn viên điện ảnh", "category": "job", "extra": true },
-    { "korean": "미용사", "meaning": "Thợ làm tóc", "category": "job", "extra": true },
-    { "korean": "근로자", "meaning": "Người lao động", "category": "job", "extra": true },
-    { "korean": "노동자", "meaning": "Công nhân", "category": "job", "extra": true },
-    { "korean": "농부", "meaning": "Nông dân", "category": "job", "extra": true },
-    { "korean": "병원", "meaning": "Bệnh viện", "category": "workplace", "extra": true },
-    { "korean": "회사", "meaning": "Công ty", "category": "workplace", "extra": true },
-    { "korean": "제", "meaning": "Của tôi (trang trọng)", "category": "other" },
-    { "korean": "이름", "meaning": "Tên", "category": "other" },
-    { "korean": "국적", "meaning": "Quốc tịch", "category": "other" },
-    { "korean": "사람", "meaning": "Người", "category": "other" },
-    { "korean": "여기", "meaning": "Ở đây", "category": "other" },
-    { "korean": "여러분", "meaning": "Các bạn, quý vị", "category": "other" },
-    { "korean": "앉다", "meaning": "Ngồi", "category": "verb" },
-    { "korean": "가르치다", "meaning": "Dạy", "category": "verb" },
-    { "korean": "기다리다", "meaning": "Chờ đợi", "category": "verb" },
-    { "korean": "입다", "meaning": "Mặc (quần áo)", "category": "verb" },
-    { "korean": "웃다", "meaning": "Cười", "category": "verb" },
-    { "korean": "사진을 찍다", "meaning": "Chụp ảnh", "category": "verb" },
-    { "korean": "태국", "meaning": "Thái Lan", "category": "country", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "대만", "meaning": "Đài Loan", "category": "country", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "말레이시아", "meaning": "Malaysia", "category": "country", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "싱가포르", "meaning": "Singapore", "category": "country", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "캄보디아", "meaning": "Campuchia", "category": "country", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "라오스", "meaning": "Lào", "category": "country", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "이탈리아", "meaning": "Ý", "category": "country", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "스페인", "meaning": "Tây Ban Nha", "category": "country", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "엔지니어", "meaning": "Kỹ sư", "category": "job", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "회계사", "meaning": "Kế toán", "category": "job", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "개발자", "meaning": "Lập trình viên, kỹ sư phần mềm", "category": "job", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "운전기사", "meaning": "Tài xế, lái xe", "category": "job", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "직원", "meaning": "Nhân viên (cửa hàng, công ty)", "category": "job", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "여행 가이드", "meaning": "Hướng dẫn viên du lịch", "category": "job", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "공무원", "meaning": "Công chức nhà nước", "category": "job", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "통역사", "meaning": "Phiên dịch viên", "category": "job", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "기자", "meaning": "Nhà báo, phóng viên", "category": "job", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "디자이너", "meaning": "Nhà thiết kế", "category": "job", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" }
+    {
+      "korean": "아시아",
+      "meaning": "Châu Á",
+      "category": "continent"
+    },
+    {
+      "korean": "유럽",
+      "meaning": "Châu Âu",
+      "category": "continent"
+    },
+    {
+      "korean": "북아메리카",
+      "meaning": "Bắc Mỹ",
+      "category": "continent"
+    },
+    {
+      "korean": "오세아니아",
+      "meaning": "Châu Đại Dương",
+      "category": "continent"
+    },
+    {
+      "korean": "아프리카",
+      "meaning": "Châu Phi",
+      "category": "continent"
+    },
+    {
+      "korean": "한국",
+      "meaning": "Hàn Quốc",
+      "category": "country"
+    },
+    {
+      "korean": "베트남",
+      "meaning": "Việt Nam",
+      "category": "country"
+    },
+    {
+      "korean": "중국",
+      "meaning": "Trung Quốc",
+      "category": "country"
+    },
+    {
+      "korean": "일본",
+      "meaning": "Nhật Bản",
+      "category": "country"
+    },
+    {
+      "korean": "몽골",
+      "meaning": "Mông Cổ",
+      "category": "country"
+    },
+    {
+      "korean": "필리핀",
+      "meaning": "Philippines",
+      "category": "country"
+    },
+    {
+      "korean": "인도",
+      "meaning": "Ấn Độ",
+      "category": "country"
+    },
+    {
+      "korean": "인도네시아",
+      "meaning": "Indonesia",
+      "category": "country"
+    },
+    {
+      "korean": "미국",
+      "meaning": "Mỹ (Hoa Kỳ)",
+      "category": "country"
+    },
+    {
+      "korean": "캐나다",
+      "meaning": "Canada",
+      "category": "country"
+    },
+    {
+      "korean": "영국",
+      "meaning": "Anh",
+      "category": "country"
+    },
+    {
+      "korean": "프랑스",
+      "meaning": "Pháp",
+      "category": "country"
+    },
+    {
+      "korean": "독일",
+      "meaning": "Đức",
+      "category": "country"
+    },
+    {
+      "korean": "러시아",
+      "meaning": "Nga",
+      "category": "country"
+    },
+    {
+      "korean": "호주",
+      "meaning": "Úc",
+      "category": "country"
+    },
+    {
+      "korean": "뉴질랜드",
+      "meaning": "New Zealand",
+      "category": "country"
+    },
+    {
+      "korean": "이집트",
+      "meaning": "Ai Cập",
+      "category": "country"
+    },
+    {
+      "korean": "선생님",
+      "meaning": "Giáo viên",
+      "category": "job"
+    },
+    {
+      "korean": "의사",
+      "meaning": "Bác sĩ",
+      "category": "job"
+    },
+    {
+      "korean": "외교관",
+      "meaning": "Nhà ngoại giao",
+      "category": "job"
+    },
+    {
+      "korean": "회사원",
+      "meaning": "Nhân viên văn phòng",
+      "category": "job"
+    },
+    {
+      "korean": "경찰관",
+      "meaning": "Cảnh sát",
+      "category": "job"
+    },
+    {
+      "korean": "군인",
+      "meaning": "Quân nhân",
+      "category": "job"
+    },
+    {
+      "korean": "소방관",
+      "meaning": "Lính cứu hỏa",
+      "category": "job"
+    },
+    {
+      "korean": "주부",
+      "meaning": "Nội trợ",
+      "category": "job"
+    },
+    {
+      "korean": "변호사",
+      "meaning": "Luật sư",
+      "category": "job"
+    },
+    {
+      "korean": "요리사",
+      "meaning": "Đầu bếp",
+      "category": "job"
+    },
+    {
+      "korean": "간호사",
+      "meaning": "Y tá",
+      "category": "job",
+      "extra": true
+    },
+    {
+      "korean": "약사",
+      "meaning": "Dược sĩ",
+      "category": "job",
+      "extra": true
+    },
+    {
+      "korean": "교수",
+      "meaning": "Giáo sư",
+      "category": "job",
+      "extra": true
+    },
+    {
+      "korean": "사장",
+      "meaning": "Giám đốc",
+      "category": "job",
+      "extra": true
+    },
+    {
+      "korean": "과장",
+      "meaning": "Trưởng phòng",
+      "category": "job",
+      "extra": true
+    },
+    {
+      "korean": "가수",
+      "meaning": "Ca sĩ",
+      "category": "job",
+      "extra": true
+    },
+    {
+      "korean": "모델",
+      "meaning": "Người mẫu",
+      "category": "job",
+      "extra": true
+    },
+    {
+      "korean": "영화배우",
+      "meaning": "Diễn viên điện ảnh",
+      "category": "job",
+      "extra": true
+    },
+    {
+      "korean": "미용사",
+      "meaning": "Thợ làm tóc",
+      "category": "job",
+      "extra": true
+    },
+    {
+      "korean": "근로자",
+      "meaning": "Người lao động",
+      "category": "job",
+      "extra": true
+    },
+    {
+      "korean": "노동자",
+      "meaning": "Công nhân",
+      "category": "job",
+      "extra": true
+    },
+    {
+      "korean": "농부",
+      "meaning": "Nông dân",
+      "category": "job",
+      "extra": true
+    },
+    {
+      "korean": "병원",
+      "meaning": "Bệnh viện",
+      "category": "workplace",
+      "extra": true
+    },
+    {
+      "korean": "회사",
+      "meaning": "Công ty",
+      "category": "workplace",
+      "extra": true
+    },
+    {
+      "korean": "제",
+      "meaning": "Của tôi (trang trọng)",
+      "category": "other"
+    },
+    {
+      "korean": "이름",
+      "meaning": "Tên",
+      "category": "other"
+    },
+    {
+      "korean": "국적",
+      "meaning": "Quốc tịch",
+      "category": "other"
+    },
+    {
+      "korean": "사람",
+      "meaning": "Người",
+      "category": "other"
+    },
+    {
+      "korean": "여기",
+      "meaning": "Ở đây",
+      "category": "other"
+    },
+    {
+      "korean": "여러분",
+      "meaning": "Các bạn, quý vị",
+      "category": "other"
+    },
+    {
+      "korean": "앉다",
+      "meaning": "Ngồi",
+      "category": "verb"
+    },
+    {
+      "korean": "가르치다",
+      "meaning": "Dạy",
+      "category": "verb"
+    },
+    {
+      "korean": "기다리다",
+      "meaning": "Chờ đợi",
+      "category": "verb"
+    },
+    {
+      "korean": "입다",
+      "meaning": "Mặc (quần áo)",
+      "category": "verb"
+    },
+    {
+      "korean": "웃다",
+      "meaning": "Cười",
+      "category": "verb"
+    },
+    {
+      "korean": "사진을 찍다",
+      "meaning": "Chụp ảnh",
+      "category": "verb"
+    },
+    {
+      "korean": "태국",
+      "meaning": "Thái Lan",
+      "category": "country",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "대만",
+      "meaning": "Đài Loan",
+      "category": "country",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "말레이시아",
+      "meaning": "Malaysia",
+      "category": "country",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "싱가포르",
+      "meaning": "Singapore",
+      "category": "country",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "캄보디아",
+      "meaning": "Campuchia",
+      "category": "country",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "라오스",
+      "meaning": "Lào",
+      "category": "country",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "이탈리아",
+      "meaning": "Ý",
+      "category": "country",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "스페인",
+      "meaning": "Tây Ban Nha",
+      "category": "country",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "엔지니어",
+      "meaning": "Kỹ sư",
+      "category": "job",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "회계사",
+      "meaning": "Kế toán",
+      "category": "job",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "개발자",
+      "meaning": "Lập trình viên, kỹ sư phần mềm",
+      "category": "job",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "운전기사",
+      "meaning": "Tài xế, lái xe",
+      "category": "job",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "직원",
+      "meaning": "Nhân viên (cửa hàng, công ty)",
+      "category": "job",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "여행 가이드",
+      "meaning": "Hướng dẫn viên du lịch",
+      "category": "job",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "공무원",
+      "meaning": "Công chức nhà nước",
+      "category": "job",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "통역사",
+      "meaning": "Phiên dịch viên",
+      "category": "job",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "기자",
+      "meaning": "Nhà báo, phóng viên",
+      "category": "job",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "디자이너",
+      "meaning": "Nhà thiết kế",
+      "category": "job",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    }
   ],
   "grammar": [
     {
@@ -86,8 +443,14 @@
       "meaning": "Trợ từ biểu thị chủ đề của câu",
       "rule": "Có batchim gắn 은, không có batchim gắn 는",
       "examples": [
-        { "korean": "저는 베트남 사람입니다.", "vietnamese": "Tôi là người Việt Nam." },
-        { "korean": "제 이름은 왕핑입니다.", "vietnamese": "Tên tôi là Wang Ping." }
+        {
+          "korean": "저는 베트남 사람입니다.",
+          "vietnamese": "Tôi là người Việt Nam."
+        },
+        {
+          "korean": "제 이름은 왕핑입니다.",
+          "vietnamese": "Tên tôi là Wang Ping."
+        }
       ]
     },
     {
@@ -95,8 +458,14 @@
       "meaning": "Thể tôn trọng người lớn tuổi, cấp trên (không dùng cho bản thân)",
       "rule": "Bỏ 다: không batchim gắn -시-, có batchim gắn -으시- (있다 -> 계시다)",
       "examples": [
-        { "korean": "선생님이 가십니다.", "vietnamese": "Thầy/Cô giáo đi." },
-        { "korean": "아버지가 책을 읽으십니다.", "vietnamese": "Bố tôi đọc sách." }
+        {
+          "korean": "선생님이 가십니다.",
+          "vietnamese": "Thầy/Cô giáo đi."
+        },
+        {
+          "korean": "아버지가 책을 읽으십니다.",
+          "vietnamese": "Bố tôi đọc sách."
+        }
       ]
     },
     {
@@ -104,21 +473,48 @@
       "meaning": "Câu mệnh lệnh, đề nghị lịch sự (Mời... / Hãy...)",
       "rule": "Bỏ 다: không batchim gắn -십시오, có batchim gắn -으십시오",
       "examples": [
-        { "korean": "여기 앉으십시오.", "vietnamese": "Mời bạn ngồi ở đây." },
-        { "korean": "안녕히 가십시오.", "vietnamese": "Mời bạn về bình an (Tạm biệt)." }
+        {
+          "korean": "여기 앉으십시오.",
+          "vietnamese": "Mời bạn ngồi ở đây."
+        },
+        {
+          "korean": "안녕히 가십시오.",
+          "vietnamese": "Mời bạn về bình an (Tạm biệt)."
+        }
       ]
     }
   ],
   "dialogue": [
-    { "speaker": "승희", "korean": "안녕하십니까? 제 이름은 한승희입니다.", "vietnamese": "Xin chào. Tên tôi là Han Seung-hee." },
-    { "speaker": "왕핑", "korean": "안녕하십니까? 저는 왕핑입니다. 중국 사람입니다.", "vietnamese": "Xin chào. Tôi là Wang Ping. Tôi là người Trung Quốc." },
-    { "speaker": "승희", "korean": "만나서 반갑습니다. 여기 앉으십시오.", "vietnamese": "Rất vui được gặp bạn. Mời bạn ngồi." },
-    { "speaker": "왕핑", "korean": "네, 감사합니다.", "vietnamese": "Cảm ơn bạn." }
+    {
+      "speaker": "승희",
+      "korean": "안녕하십니까? 제 이름은 한승희입니다.",
+      "vietnamese": "Xin chào. Tên tôi là Han Seung-hee."
+    },
+    {
+      "speaker": "왕핑",
+      "korean": "안녕하십니까? 저는 왕핑입니다. 중국 사람입니다.",
+      "vietnamese": "Xin chào. Tôi là Wang Ping. Tôi là người Trung Quốc."
+    },
+    {
+      "speaker": "승희",
+      "korean": "만나서 반갑습니다. 여기 앉으십시오.",
+      "vietnamese": "Rất vui được gặp bạn. Mời bạn ngồi."
+    },
+    {
+      "speaker": "왕핑",
+      "korean": "네, 감사합니다.",
+      "vietnamese": "Cảm ơn bạn."
+    }
   ],
   "quizzes": [
     {
       "question": "Điền trợ từ thích hợp: 제 이름___ 김수진입니다.",
-      "options": ["은", "는", "입니다", "씨"],
+      "options": [
+        "은",
+        "는",
+        "입니다",
+        "씨"
+      ],
       "answer": "은",
       "explanation": "Danh từ '이름' kết thúc bằng phụ âm cuối ㅁ nên đi với '은'."
     },
@@ -135,33 +531,99 @@
     },
     {
       "question": "Muốn nói 'Mời bạn ngồi ở đây' một cách lịch sự, ta dùng câu nào?",
-      "options": ["여기 앉습니다.", "여기 앉습니까?", "여기 앉으십시오.", "여기 앉으십니다."],
+      "options": [
+        "여기 앉습니다.",
+        "여기 앉습니까?",
+        "여기 앉으십시오.",
+        "여기 앉으십니다."
+      ],
       "answer": "여기 앉으십시오.",
       "explanation": "Động từ '앉다' có phụ âm cuối nên gắn '-으십시오' để tạo câu mời lịch sự."
     },
     {
       "question": "Quốc gia nào sau đây KHÔNG thuộc châu Á (아시아)?",
-      "options": ["몽골", "인도", "독일", "필리핀"],
+      "options": [
+        "몽골",
+        "인도",
+        "독일",
+        "필리핀"
+      ],
       "answer": "독일",
       "explanation": "독일 là nước Đức, thuộc châu Âu (유럽)."
     },
     {
       "question": "Cách gọi tên nào sau đây bị coi là bất lịch sự trong văn hóa Hàn Quốc?",
-      "options": ["민수 씨", "김민수 씨", "이 사장님", "김 씨"],
+      "options": [
+        "민수 씨",
+        "김민수 씨",
+        "이 사장님",
+        "김 씨"
+      ],
       "answer": "김 씨",
       "explanation": "Người Hàn chỉ gọi 'Tên riêng + 씨' hoặc 'Họ tên đầy đủ + 씨', không gọi 'Họ + 씨'."
     },
     {
       "question": "Nghề nghiệp nào sau đây làm việc trong bệnh viện (병원)?",
-      "options": ["간호사", "과장", "미용사", "농부"],
+      "options": [
+        "간호사",
+        "과장",
+        "미용사",
+        "농부"
+      ],
       "answer": "간호사",
       "explanation": "'간호사' là y tá (làm việc ở bệnh viện); '과장' là trưởng phòng, '미용사' là thợ làm tóc, '농부' là nông dân."
     },
     {
       "question": "Từ '영화배우' có nghĩa tiếng Việt là gì?",
-      "options": ["Ca sĩ", "Người mẫu", "Diễn viên điện ảnh", "Giáo sư"],
+      "options": [
+        "Ca sĩ",
+        "Người mẫu",
+        "Diễn viên điện ảnh",
+        "Giáo sư"
+      ],
       "answer": "Diễn viên điện ảnh",
       "explanation": "'영화' (phim) + '배우' (diễn viên) = diễn viên điện ảnh."
+    },
+    {
+      "question": "[Nghe & Tư duy] Nghe câu giới thiệu và chọn người thích hợp:",
+      "audioText": "저는 마이클입니다. 미국 남자입니다.",
+      "audioVi": "Tôi là Michael. Tôi là nam người Mỹ.",
+      "options": [
+        "미국 남자",
+        "미국 여자",
+        "중국 남자",
+        "한국 여자"
+      ],
+      "answer": "미국 남자",
+      "explanation": "Trong băng nói '미국 남자입니다' (Nam người Mỹ).",
+      "voice": "male"
+    },
+    {
+      "question": "[Nghe & Tư duy] Nghe câu nói về gia đình và chọn thông tin ĐÚNG:",
+      "audioText": "아버지는 요리사이십니다.",
+      "audioVi": "Bố tôi là đầu bếp (dùng kính ngữ).",
+      "options": [
+        "Bố là đầu bếp",
+        "Bố là học sinh",
+        "Mẹ là đầu bếp",
+        "Bố là nhân viên công ty"
+      ],
+      "answer": "Bố là đầu bếp",
+      "explanation": "'아버지는 요리사이십니다' nghĩa là 'Bố tôi là đầu bếp' (dùng kính ngữ -(으)시- cho bố)."
+    },
+    {
+      "question": "[Nghe & Tư duy] Nghe câu yêu cầu của giáo viên và chọn nghĩa đúng:",
+      "audioText": "여기에 앉으십시오.",
+      "audioVi": "Xin mời ngồi ở đây ạ.",
+      "options": [
+        "Xin mời ngồi ở đây",
+        "Xin mời đọc sách",
+        "Xin hãy đợi một chút",
+        "Xin mời nhìn lên bảng"
+      ],
+      "answer": "Xin mời ngồi ở đây",
+      "explanation": "'앉다' (ngồi) + '-으십시오' = '앉으십시오' (Xin mời ngồi).",
+      "voice": "male"
     }
   ]
 }

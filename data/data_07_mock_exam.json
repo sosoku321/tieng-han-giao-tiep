@@ -1,0 +1,160 @@
+{
+  "lesson_id": "mock_exam",
+  "title": "Đề thi thử cuối khóa (Nghe & Đọc)",
+  "sessions": [
+    12
+  ],
+  "vocabulary": [],
+  "quizzes": [
+    {
+      "question": "[Nghe 1] Nghe và chọn câu bạn nghe được:",
+      "audioText": "안녕히 가십시오.",
+      "options": [
+        "고맙습니다.",
+        "안녕하십니까?",
+        "미안합니다.",
+        "안녕히 가십시오."
+      ],
+      "answer": "안녕히 가십시오.",
+      "explanation": "안녕히 가십시오 nghĩa là 'Chào tạm biệt (nói với người rời đi)'.",
+      "audioVi": "Chào tạm biệt (nói với người rời đi).",
+      "voice": "male"
+    },
+    {
+      "question": "[Nghe 2] Nghe đoạn hội thoại và chọn câu trả lời đúng:",
+      "audioText": "수진 씨는 학생입니까? 아니요, 회사원입니다.",
+      "options": [
+        "네, 학생입니다.",
+        "아니요, 회사원입니다.",
+        "아니요, 선생님입니다.",
+        "네, 요리사입니다."
+      ],
+      "answer": "아니요, 회사원입니다.",
+      "explanation": "Trong băng trả lời: '아니요, 회사원입니다.' (Không, là nhân viên công ty).",
+      "audioVi": "Sujin là học sinh phải không? Không, là nhân viên công ty."
+    },
+    {
+      "question": "[Nghe 3] Nghe và chọn người thích hợp:",
+      "audioText": "리나 씨는 중국 여자입니다.",
+      "options": [
+        "한국 여자",
+        "미국 남자",
+        "중국 여자",
+        "미국 여자"
+      ],
+      "answer": "중국 여자",
+      "explanation": "Băng đọc '중국 여자입니다' (Là phụ nữ Trung Quốc).",
+      "audioVi": "Lina là nữ người Trung Quốc."
+    },
+    {
+      "question": "[Nghe 4] Nghe và chọn hình thích hợp (a hoặc b):",
+      "audioText": "민호 씨는 공원에서 신문을 읽습니다.",
+      "image": "images/listen_read_choice.png",
+      "options": [
+        "a",
+        "b"
+      ],
+      "answer": "b",
+      "explanation": "'신문을 읽습니다' nghĩa là đọc báo — tương ứng với hình (b) ngồi ghế đá đọc báo.",
+      "audioVi": "Minho đọc báo ở công viên.",
+      "voice": "male"
+    },
+    {
+      "question": "[Nghe 5] Nghe và chọn chiếc túi đúng (a, b hoặc c):",
+      "audioText": "제 가방에는 책과 공책, 연필이 있습니다.",
+      "image": "images/listen_bag_choice.png",
+      "options": [
+        "a",
+        "b",
+        "c"
+      ],
+      "answer": "c",
+      "explanation": "Trong túi có 책 (sách), 공책 (vở - NOTE), 연필 (bút chì) — tương ứng với túi (c).",
+      "audioVi": "Trong cặp của tôi có sách, vở và bút chì.",
+      "voice": "male"
+    },
+    {
+      "question": "[Nghe 6] Nghe và trả lời: 민수 씨는 무엇을 합니까?",
+      "audioText": "교실에 누가 없습니까? 민수 씨가 없습니다. 민수 씨는 지금 기숙사에 갑니다.",
+      "options": [
+        "메이 씨를 기다립니다.",
+        "기숙사에 갑니다.",
+        "한국어 공부를 합니다.",
+        "신문을 읽습니다."
+      ],
+      "answer": "기숙사에 갑니다.",
+      "explanation": "Băng nói: '민수 씨는 지금 기숙사에 갑니다' (Bây giờ Minsu đi về ký túc xá).",
+      "audioVi": "Trong phòng học có ai vắng không? Minsu vắng. Bây giờ Minsu đi về ký túc xá."
+    },
+    {
+      "question": "[Đọc 1] Đọc danh thiếp (명함) dưới đây: 이 사람의 이름은 무엇입니까?",
+      "image": "images/bizcard_kim.png",
+      "options": [
+        "서울컴퓨터",
+        "김민준",
+        "이진수",
+        "세종대로"
+      ],
+      "answer": "김민준",
+      "explanation": "'서울컴퓨터' là tên công ty; tên người trên danh thiếp là '김민준'."
+    },
+    {
+      "question": "[Đọc 2] Dựa vào danh thiếp trên: 이 사람은 선생님입니까?",
+      "image": "images/bizcard_kim.png",
+      "options": [
+        "네, 선생님입니다.",
+        "아니요, 선생님이 아닙니다. 회사원입니다.",
+        "네, 학생입니다.",
+        "아니요, 요리사입니다."
+      ],
+      "answer": "아니요, 선생님이 아닙니다. 회사원입니다.",
+      "explanation": "Danh thiếp ghi công ty '서울컴퓨터', nên không phải giáo viên (선생님이 아닙니다) mà là nhân viên công ty (회사원입니다)."
+    },
+    {
+      "question": "[Đọc 3] Đọc đoạn giới thiệu sau: 란 씨는 학생입니까?",
+      "passage": "안녕하세요. 저는 란입니다. 저는 베트남 사람입니다.\n저는 요리사입니다. 만나서 반갑습니다.",
+      "options": [
+        "네",
+        "아니요"
+      ],
+      "answer": "아니요",
+      "explanation": "Đoạn văn nói '저는 요리사입니다' (Tôi là đầu bếp), không phải học sinh (학생)."
+    },
+    {
+      "question": "[Đọc 4] Đọc đoạn văn sau: 에밀리 씨 어머니의 직업은 무엇입니까?",
+      "passage": "제 이름은 에밀리입니다. 저는 가족이 많습니다. 아버지, 어머니, 오빠, 언니, 남동생이 있습니다. 가족은 모두 캐나다에 있습니다. 아버지는 이탈리아 요리사입니다. 어머니는 프랑스어 선생님입니다. 오빠와 언니는 회사에서 일합니다. 동생은 학교에서 공부합니다.",
+      "options": [
+        "회사원",
+        "이탈리아 요리사",
+        "프랑스어 선생님",
+        "학생"
+      ],
+      "answer": "프랑스어 선생님",
+      "explanation": "'어머니는 프랑스어 선생님입니다' = Mẹ là giáo viên tiếng Pháp."
+    },
+    {
+      "question": "[Đọc 5] Dựa vào đoạn văn trên: 에밀리 씨 가족은 어디에 있습니까?",
+      "passage": "제 이름은 에밀리입니다. 저는 가족이 많습니다. 아버지, 어머니, 오빠, 언니, 남동생이 있습니다. 가족은 모두 캐나다에 있습니다. 아버지는 이탈리아 요리사입니다. 어머니는 프랑스어 선생님입니다. 오빠와 언니는 회사에서 일합니다. 동생은 학교에서 공부합니다.",
+      "options": [
+        "이탈리아",
+        "프랑스",
+        "호주",
+        "캐나다"
+      ],
+      "answer": "캐나다",
+      "explanation": "'가족은 모두 캐나다에 있습니다' = Cả gia đình đều ở Canada."
+    },
+    {
+      "question": "[Đọc 6] Dựa vào đoạn văn trên: 누가 회사에서 일합니까?",
+      "passage": "제 이름은 에밀리입니다. 저는 가족이 많습니다. 아버지, 어머니, 오빠, 언니, 남동생이 있습니다. 가족은 모두 캐나다에 있습니다. 아버지는 이탈리아 요리사입니다. 어머니는 프랑스어 선생님입니다. 오빠와 언니는 회사에서 일합니다. 동생은 학교에서 공부합니다.",
+      "options": [
+        "아버지와 어머니",
+        "오빠와 언니",
+        "남동생",
+        "에밀리"
+      ],
+      "answer": "오빠와 언니",
+      "explanation": "'오빠와 언니는 회사에서 일합니다' = Anh trai và chị gái làm việc ở công ty."
+    }
+  ]
+}

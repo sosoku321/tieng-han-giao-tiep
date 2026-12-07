@@ -111,6 +111,12 @@ def collect_items() -> dict[str, tuple[str, str]]:
             if p.get("answer"):
                 add(p.get("answer"), voice=VOICE_MALE)
 
+        # Quizzes with audioText (e.g. Mock Exam listening)
+        for q in data.get("quizzes", []):
+            if q.get("audioText"):
+                v = VOICE_MALE if q.get("voice") == "male" else VOICE_FEMALE
+                add(q.get("audioText"), voice=v)
+
     # Generate all 19x10 basic Hangul combiner syllables for HangeulPage combiner tab
     consonants = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"
     basic_vowels_idx = [0, 2, 4, 6, 8, 12, 13, 17, 18, 20]

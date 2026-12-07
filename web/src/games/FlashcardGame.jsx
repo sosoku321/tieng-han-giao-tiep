@@ -1,10 +1,11 @@
 import { useState } from 'react';
-import { Bookmark, CheckCircle2, RotateCw } from 'lucide-react';
+import { ArrowLeftRight, Bookmark, CheckCircle2, RotateCw } from 'lucide-react';
 import AudioButton from '../components/AudioButton';
 
 export default function FlashcardGame({ words, learnedSet, reviewSet, onMarkLearned, onMarkReview }) {
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
+  const [viFirst, setViFirst] = useState(true);
 
   if (!words.length) {
     return <div className="card">Chưa có từ vựng nào cho phần này.</div>;
@@ -19,11 +20,23 @@ export default function FlashcardGame({ words, learnedSet, reviewSet, onMarkLear
     setIndex((i) => (i + 1) % words.length);
   };
 
+  const showKorean = viFirst ? flipped : !flipped;
+
   return (
     <div style={{ display: 'grid', gap: 14 }}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', color: 'var(--text-muted)', fontSize: '0.92rem' }}>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap', color: 'var(--text-muted)', fontSize: '0.92rem' }}>
         <span>Thẻ {(index % words.length) + 1} / {words.length}</span>
-        <span>Chạm vào thẻ để lật</span>
+        <button
+          type="button"
+          className="btn btn-soft"
+          style={{ minHeight: 34, padding: '4px 10px', fontSize: '0.84rem' }}
+          onClick={() => {
+            setViFirst((v) => !v);
+            setFlipped(false);
+          }}
+        >
+          <ArrowLeftRight size={14} /> {viFirst ? 'Việt → Hàn (Chủ động)' : 'Hàn → Việt'}
+        </button>
       </div>
 
       <div
@@ -41,25 +54,39 @@ export default function FlashcardGame({ words, learnedSet, reviewSet, onMarkLear
           gap: 12,
         }}
       >
-        {!flipped ? (
+        {!showKorean ? (
           <>
-            <div className="kr" style={{ fontSize: '2.2rem', fontWeight: 700, color: 'var(--primary-dark)' }}>
-              {card.korean}
+            <div style={{ fontSize: '1.65rem', fontWeight: 700, color: 'var(--primary-dark)' }}>
+              {card.meaning}
             </div>
-            <AudioButton text={card.korean} label="Nghe phát âm" />
+            {flipped && (
+              <div className="kr" style={{ fontSize: '1.3rem', color: 'var(--text-muted)' }}>
+                {card.korean}
+              </div>
+            )}
           </>
         ) : (
           <>
-            <div className="kr" style={{ fontSize: '1.3rem', color: 'var(--text-muted)' }}>
+            {flipped && (
+              <div style={{ fontSize: '1.15rem', color: 'var(--text-muted)' }}>
+                {card.meaning}
+              </div>
+            )}
+            <div className="kr" style={{ fontSize: '2.2rem', fontWeight: 700, color: 'var(--primary-dark)' }}>
               {card.korean}
             </div>
-            <div style={{ fontSize: '1.5rem', fontWeight: 700, color: 'var(--primary-dark)' }}>
-              {card.meaning}
+            <div onClick={(e) => e.stopPropagation()}>
+              <AudioButton text={card.korean} label="Nghe phát âm" />
             </div>
           </>
         )}
         <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: '0.85rem', color: 'var(--text-muted)' }}>
-          <RotateCw size={14} /> {flipped ? 'Bấm để xem tiếng Hàn' : 'Bấm để xem nghĩa'}
+          <RotateCw size={14} />
+          {flipped
+            ? 'Chạm để lật lại'
+            : viFirst
+              ? 'Tự nhớ tiếng Hàn rồi chạm để kiểm tra'
+              : 'Chạm để xem nghĩa'}
         </div>
       </div>
 

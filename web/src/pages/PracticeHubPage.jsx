@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import AudioButton from '../components/AudioButton';
 import TabBar from '../components/TabBar';
 import FlashcardGame from '../games/FlashcardGame';
 import MatchingGame from '../games/MatchingGame';
@@ -60,13 +61,32 @@ export default function PracticeHubPage({
     return list;
   }, [data]);
 
-  const modes = [
-    { id: 'flashcard', label: 'Flashcard' },
-    { id: 'matching', label: 'Ghép đôi' },
-    { id: 'quiz', label: 'Trắc nghiệm & Nộp bài' },
-    { id: 'listening', label: 'Nghe & Chọn' },
-    { id: 'sentence', label: 'Ghép câu' },
-  ];
+  const listeningQuizzes = useMemo(
+    () => (data?.quizzes || []).filter((q) => q.audioText),
+    [data]
+  );
+
+  const modes = useMemo(() => {
+    if (selectedLessonId === 'mock_exam') {
+      return [
+        { id: 'quiz', label: 'Trắc nghiệm & Nộp bài' },
+        { id: 'transcript', label: `Transcript phần Nghe (${listeningQuizzes.length})` },
+      ];
+    }
+    const base = [
+      { id: 'flashcard', label: 'Flashcard' },
+      { id: 'matching', label: 'Ghép đôi' },
+      { id: 'quiz', label: 'Trắc nghiệm & Nộp bài' },
+      { id: 'listening', label: 'Nghe & Chọn' },
+      { id: 'sentence', label: 'Ghép câu' },
+    ];
+    if (listeningQuizzes.length > 0) {
+      base.push({ id: 'transcript', label: `Transcript Nghe (${listeningQuizzes.length})` });
+    }
+    return base;
+  }, [selectedLessonId, listeningQuizzes.length]);
+
+  const effectiveMode = modes.some((m) => m.id === mode) ? mode : modes[0].id;
 
   return (
     <div style={{ display: 'grid', gap: 14 }}>
@@ -77,8 +97,10 @@ export default function PracticeHubPage({
         <select
           value={selectedLessonId}
           onChange={(e) => {
-            setLocalLessonId(e.target.value);
-            if (onLessonChange) onLessonChange(e.target.value, mode);
+            const nextId = e.target.value;
+            const nextMode = nextId === 'mock_exam' ? 'quiz' : mode;
+            setLocalLessonId(nextId);
+            if (onLessonChange) onLessonChange(nextId, nextMode);
           }}
           style={{
             width: '100%',
@@ -101,7 +123,7 @@ export default function PracticeHubPage({
 
       <TabBar
         tabs={modes}
-        activeId={mode}
+        activeId={effectiveMode}
         onChange={setMode}
         getHref={getTabHref ? (mId) => getTabHref(selectedLessonId, mId) : undefined}
       />
@@ -110,8 +132,9 @@ export default function PracticeHubPage({
         <div className="card">Đang tải dữ liệu bài học...</div>
       ) : (
         <>
-          {mode === 'flashcard' && (
+          {effectiveMode === 'flashcard' && (
             <FlashcardGame
+              key={selectedLessonId}
               words={mainWords}
               learnedSet={learnedSet}
               reviewSet={reviewSet}
@@ -119,9 +142,10 @@ export default function PracticeHubPage({
               onMarkReview={onMarkReview}
             />
           )}
-          {mode === 'matching' && <MatchingGame words={mainWords} />}
-          {mode === 'quiz' && (
+          {effectiveMode === 'matching' && <MatchingGame key={selectedLessonId} words={mainWords} />}
+          {effectiveMode === 'quiz' && (
             <QuizGame
+              key={selectedLessonId}
               lessonTitle={`${selectedMeta.shortTitle} - ${selectedMeta.title}`}
               quizzes={data.quizzes || []}
               words={mainWords}
@@ -130,10 +154,50 @@ export default function PracticeHubPage({
               onSubmitted={(score, total) => onQuizSubmitted(selectedLessonId, score, total)}
             />
           )}
-          {mode === 'listening' && (
-            <ListeningGame words={mainWords} onWrongWord={onMarkReview} />
+          {effectiveMode === 'listening' && (
+            <ListeningGame key={selectedLessonId} words={mainWords} onWrongWord={onMarkReview} />
           )}
-          {mode === 'sentence' && <SentenceGame sentences={sentences} />}
+          {effectiveMode === 'sentence' && <SentenceGame key={selectedLessonId} sentences={sentences} />}
+          {effectiveMode === 'transcript' && (
+            <div style={{ display: 'grid', gap: 12 }}>
+              <div className="card" style={{ background: 'var(--bg-soft)' }}>
+                <div style={{ fontWeight: 700, color: 'var(--primary-dark)' }}>
+                  Transcript phần Nghe — {selectedMeta.shortTitle}: {selectedMeta.title}
+                </div>
+                <div style={{ fontSize: '0.9rem', color: 'var(--text-muted)', marginTop: 4 }}>
+                  Dùng để dò lại lời băng đọc, nghĩa tiếng Việt và nghe lại từng câu sau khi làm bài kiểm tra.
+                </div>
+              </div>
+              {listeningQuizzes.length === 0 ? (
+                <div className="card">Bài này chưa có câu hỏi Nghe.</div>
+              ) : (
+                listeningQuizzes.map((q, idx) => (
+                  <div key={idx} className="card" style={{ display: 'grid', gap: 8 }}>
+                    <div style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--primary)' }}>
+                      {q.question}
+                    </div>
+                    <div className="kr" style={{ fontSize: '1.12rem', fontWeight: 700, color: 'var(--primary-dark)' }}>
+                      {q.audioText}
+                    </div>
+                    {q.audioVi && (
+                      <div style={{ fontSize: '0.92rem', color: 'var(--text-muted)' }}>
+                        {q.audioVi}
+                      </div>
+                    )}
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginTop: 4 }}>
+                      <span style={{ fontSize: '0.9rem', fontWeight: 600, color: 'var(--success)' }}>
+                        Đáp án đúng: {q.answer}
+                      </span>
+                      <div style={{ display: 'flex', gap: 8 }}>
+                        <AudioButton text={q.audioText} label="Nghe bình thường" />
+                        <AudioButton text={q.audioText} rate={0.75} label="Nghe chậm" />
+                      </div>
+                    </div>
+                  </div>
+                ))
+              )}
+            </div>
+          )}
         </>
       )}
     </div>

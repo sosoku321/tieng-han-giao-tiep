@@ -1,29 +1,112 @@
 {
   "lesson_id": "chapter_5",
   "title": "Chương 5: Ôn tập tổng hợp (Chương 1 – Chương 4)",
-  "sessions": [12],
+  "sessions": [
+    12
+  ],
   "vocabulary": [
-    { "korean": "경찰서", "meaning": "Đồn cảnh sát", "category": "workplace", "extra": true },
-    { "korean": "잡지", "meaning": "Tạp chí", "category": "noun", "extra": true },
-    { "korean": "달력", "meaning": "Lịch", "category": "noun", "extra": true },
-    { "korean": "달리다", "meaning": "Chạy", "category": "verb", "extra": true },
-    { "korean": "다니다", "meaning": "Đi lại, đi đi lại lại", "category": "verb", "extra": true }
+    {
+      "korean": "경찰서",
+      "meaning": "Đồn cảnh sát",
+      "category": "workplace",
+      "extra": true
+    },
+    {
+      "korean": "잡지",
+      "meaning": "Tạp chí",
+      "category": "noun",
+      "extra": true
+    },
+    {
+      "korean": "달력",
+      "meaning": "Lịch",
+      "category": "noun",
+      "extra": true
+    },
+    {
+      "korean": "달리다",
+      "meaning": "Chạy",
+      "category": "verb",
+      "extra": true
+    },
+    {
+      "korean": "다니다",
+      "meaning": "Đi lại, đi đi lại lại",
+      "category": "verb",
+      "extra": true
+    }
   ],
   "review_pairs": [
-    { "word_1": "많다 (nhiều)", "word_2": "적다 (ít)", "type": "antonym" },
-    { "word_1": "있다 (có)", "word_2": "없다 (không có)", "type": "antonym" },
-    { "word_1": "크다 (to, lớn)", "word_2": "작다 (nhỏ)", "type": "antonym" },
-    { "word_1": "넓다 (rộng)", "word_2": "좁다 (hẹp)", "type": "antonym" },
-    { "word_1": "높다 (cao)", "word_2": "낮다 (thấp)", "type": "antonym" },
-    { "word_1": "길다 (dài)", "word_2": "짧다 (ngắn)", "type": "antonym" },
-    { "word_1": "서다 (đứng)", "word_2": "앉다 (ngồi)", "type": "antonym" },
-    { "word_1": "가르치다 (dạy)", "word_2": "배우다 (học)", "type": "antonym" },
-    { "word_1": "가다 (đi)", "word_2": "오다 (đến)", "type": "antonym" },
-    { "word_1": "누나 (chị của nam)", "word_2": "형 (anh của nam)", "type": "gender_pair" },
-    { "word_1": "언니 (chị của nữ)", "word_2": "오빠 (anh của nữ)", "type": "gender_pair" },
-    { "word_1": "여자 (nữ)", "word_2": "남자 (nam)", "type": "gender_pair" },
-    { "word_1": "어머니 (mẹ)", "word_2": "아버지 (cha)", "type": "gender_pair" },
-    { "word_1": "할머니 (bà)", "word_2": "할아버지 (ông)", "type": "gender_pair" }
+    {
+      "word_1": "많다 (nhiều)",
+      "word_2": "적다 (ít)",
+      "type": "antonym"
+    },
+    {
+      "word_1": "있다 (có)",
+      "word_2": "없다 (không có)",
+      "type": "antonym"
+    },
+    {
+      "word_1": "크다 (to, lớn)",
+      "word_2": "작다 (nhỏ)",
+      "type": "antonym"
+    },
+    {
+      "word_1": "넓다 (rộng)",
+      "word_2": "좁다 (hẹp)",
+      "type": "antonym"
+    },
+    {
+      "word_1": "높다 (cao)",
+      "word_2": "낮다 (thấp)",
+      "type": "antonym"
+    },
+    {
+      "word_1": "길다 (dài)",
+      "word_2": "짧다 (ngắn)",
+      "type": "antonym"
+    },
+    {
+      "word_1": "서다 (đứng)",
+      "word_2": "앉다 (ngồi)",
+      "type": "antonym"
+    },
+    {
+      "word_1": "가르치다 (dạy)",
+      "word_2": "배우다 (học)",
+      "type": "antonym"
+    },
+    {
+      "word_1": "가다 (đi)",
+      "word_2": "오다 (đến)",
+      "type": "antonym"
+    },
+    {
+      "word_1": "누나 (chị của nam)",
+      "word_2": "형 (anh của nam)",
+      "type": "gender_pair"
+    },
+    {
+      "word_1": "언니 (chị của nữ)",
+      "word_2": "오빠 (anh của nữ)",
+      "type": "gender_pair"
+    },
+    {
+      "word_1": "여자 (nữ)",
+      "word_2": "남자 (nam)",
+      "type": "gender_pair"
+    },
+    {
+      "word_1": "어머니 (mẹ)",
+      "word_2": "아버지 (cha)",
+      "type": "gender_pair"
+    },
+    {
+      "word_1": "할머니 (bà)",
+      "word_2": "할아버지 (ông)",
+      "type": "gender_pair"
+    }
   ],
   "grammar_summary": [
     {
@@ -31,8 +114,14 @@
       "meaning": "Trợ từ chủ đề (은/는), chủ ngữ (이/가) và tân ngữ (을/를)",
       "rule": "Có batchim: 은 / 이 / 을 | Không batchim: 는 / 가 / 를",
       "examples": [
-        { "korean": "저는 한국어를 공부합니다.", "vietnamese": "Tôi học tiếng Hàn." },
-        { "korean": "교실이 좁습니다.", "vietnamese": "Phòng học hẹp." }
+        {
+          "korean": "저는 한국어를 공부합니다.",
+          "vietnamese": "Tôi học tiếng Hàn."
+        },
+        {
+          "korean": "교실이 좁습니다.",
+          "vietnamese": "Phòng học hẹp."
+        }
       ]
     },
     {
@@ -40,8 +129,14 @@
       "meaning": "Trợ từ chỉ địa điểm tồn tại (에) và địa điểm diễn ra hành động (에서)",
       "rule": "Đứng yên / có mặt (있다, 계시다) dùng 에; có hành động diễn ra dùng 에서",
       "examples": [
-        { "korean": "민수 씨가 수영장에 있습니다.", "vietnamese": "Min-su đang ở hồ bơi." },
-        { "korean": "수영장에서 수영을 합니다.", "vietnamese": "Tôi bơi ở hồ bơi." }
+        {
+          "korean": "민수 씨가 수영장에 있습니다.",
+          "vietnamese": "Min-su đang ở hồ bơi."
+        },
+        {
+          "korean": "수영장에서 수영을 합니다.",
+          "vietnamese": "Tôi bơi ở hồ bơi."
+        }
       ]
     },
     {
@@ -49,45 +144,81 @@
       "meaning": "-(스)ㅂ니다 (kể), -(스)ㅂ니까? (hỏi), -(으)시- (tôn trọng), -(으)십시오 (mời), -(으)ㅂ시다 (rủ rê)",
       "rule": "Xét phụ âm cuối (batchim) của gốc động từ/tính từ sau khi bỏ 다",
       "examples": [
-        { "korean": "선생님이 책을 읽으십니다.", "vietnamese": "Giáo viên đọc sách." },
-        { "korean": "같이 도서관에 갑시다.", "vietnamese": "Chúng ta cùng đến thư viện đi." }
+        {
+          "korean": "선생님이 책을 읽으십니다.",
+          "vietnamese": "Giáo viên đọc sách."
+        },
+        {
+          "korean": "같이 도서관에 갑시다.",
+          "vietnamese": "Chúng ta cùng đến thư viện đi."
+        }
       ]
     }
   ],
   "quizzes": [
     {
       "question": "Chọn từ KHÔNG cùng nhóm với các từ còn lại (Chủ đề: Nghề nghiệp - 직업):",
-      "options": ["의사", "친구", "선생님", "회사원"],
+      "options": [
+        "의사",
+        "친구",
+        "선생님",
+        "회사원"
+      ],
       "answer": "친구",
       "explanation": "'친구' nghĩa là bạn bè, không phải nghề nghiệp."
     },
     {
       "question": "Chọn từ KHÔNG cùng nhóm với các từ còn lại (Chủ đề: Châu Á - 아시아):",
-      "options": ["한국", "중국", "미국", "일본"],
+      "options": [
+        "한국",
+        "중국",
+        "미국",
+        "일본"
+      ],
       "answer": "미국",
       "explanation": "'미국' (Mỹ) thuộc khu vực Bắc Mỹ (북아메리카)."
     },
     {
       "question": "Chọn từ KHÔNG cùng nhóm với các từ còn lại (Chủ đề: Trường học - 학교):",
-      "options": ["회사원", "체육관", "도서관", "기숙사"],
+      "options": [
+        "회사원",
+        "체육관",
+        "도서관",
+        "기숙사"
+      ],
       "answer": "회사원",
       "explanation": "'회사원' (nhân viên văn phòng) là nghề nghiệp, không phải địa điểm trong trường học."
     },
     {
       "question": "Điền trợ từ thích hợp vào hai chỗ trống: 저는 누나___ 동생___ 있습니다.",
-      "options": ["와 / 이", "과 / 가", "와 / 가", "과 / 이"],
+      "options": [
+        "와 / 이",
+        "과 / 가",
+        "와 / 가",
+        "과 / 이"
+      ],
       "answer": "와 / 이",
       "explanation": "'누나' không có batchim nên đi với '와'; '동생' có batchim ㅇ nên đi với '이'."
     },
     {
       "question": "Điền trợ từ thích hợp: 수영장___ 수영을 합니다.",
-      "options": ["에", "에서", "을", "이"],
+      "options": [
+        "에",
+        "에서",
+        "을",
+        "이"
+      ],
       "answer": "에서",
       "explanation": "Vì có hành động '수영을 합니다' (bơi) diễn ra tại hồ bơi nên dùng '에서'."
     },
     {
       "question": "Điền trợ từ thích hợp: 민수 씨와 마이클 씨가 수영장___ 있습니다.",
-      "options": ["에", "에서", "를", "과"],
+      "options": [
+        "에",
+        "에서",
+        "를",
+        "과"
+      ],
       "answer": "에",
       "explanation": "Đi với động từ chỉ sự có mặt/tồn tại '있습니다' nên dùng '에'."
     },
@@ -104,45 +235,121 @@
     },
     {
       "question": "Động từ '씻다' (rửa) khi chia sang thể tôn trọng '-(으)십니다' sẽ viết thế nào?",
-      "options": ["씻십니다", "씻으십니다", "씻습니다", "씻으십시오"],
+      "options": [
+        "씻십니다",
+        "씻으십니다",
+        "씻습니다",
+        "씻으십시오"
+      ],
       "answer": "씻으십니다",
       "explanation": "Gốc từ '씻' có phụ âm cuối ㅅ nên gắn '-으십니다'."
     },
     {
       "question": "Động từ '앉다' (ngồi) khi chia sang câu mời lịch sự '-(으)십시오' sẽ viết thế nào?",
-      "options": ["앉십시오", "앉으십시오", "앉읍시다", "앉으십니다"],
+      "options": [
+        "앉십시오",
+        "앉으십시오",
+        "앉읍시다",
+        "앉으십니다"
+      ],
       "answer": "앉으십시오",
       "explanation": "Gốc từ '앉' có phụ âm cuối nên gắn '-으십시오'."
     },
     {
       "question": "Đọc đoạn văn sau và chọn đáp án đúng: '제 이름은 수이화입니다. 저는 중국 사람입니다. 지금 도서관에서 언니와 선생님을 기다립니다.' — 수이화 씨가 지금 어디에 있습니까?",
-      "options": ["중국", "학교", "도서관", "식당"],
+      "options": [
+        "중국",
+        "학교",
+        "도서관",
+        "식당"
+      ],
       "answer": "도서관",
       "explanation": "Trong đoạn văn có câu '지금 도서관에서... 기다립니다' (Bây giờ đang đợi ở thư viện)."
     },
     {
       "question": "Điền trợ từ thích hợp: 학교에서 친구___ 만납니다.",
-      "options": ["을", "를", "이", "에"],
+      "options": [
+        "을",
+        "를",
+        "이",
+        "에"
+      ],
       "answer": "를",
       "explanation": "Danh từ '친구' (bạn bè) không có phụ âm cuối và là đối tượng của hành động '만납니다' (gặp) nên dùng '를'."
     },
     {
       "question": "Đọc đoạn mô tả phòng của Michael: '방에는 책상과 의자, 침대가 있습니다. 책상 위에 컴퓨터와 시계가 있습니다. 침대 위에 옷과 카메라가 있습니다. 침대 아래 연필과 잡지가 있습니다. 의자 옆에 가방이 있습니다.' — Đồ vật nào KHÔNG có trong phòng của Michael?",
-      "options": ["달력", "침대", "잡지", "시계"],
+      "options": [
+        "달력",
+        "침대",
+        "잡지",
+        "시계"
+      ],
       "answer": "달력",
       "explanation": "Trong phòng có giường (침대), tạp chí (잡지), đồng hồ (시계), không nhắc tới lịch (달력)."
     },
     {
       "question": "Đọc đoạn giới thiệu của Nitaya: '이것은 제 가족사진입니다. 이분은 아버지, 어머니입니다. 아버지는 경찰관입니다. 어머니는 주부입니다.' — Bố của Nitaya làm việc ở đâu?",
-      "options": ["경찰서", "대사관", "체육관", "학교"],
+      "options": [
+        "경찰서",
+        "대사관",
+        "체육관",
+        "학교"
+      ],
       "answer": "경찰서",
       "explanation": "Bố Nitaya là cảnh sát (경찰관) nên nơi làm việc là đồn cảnh sát (경찰서)."
     },
     {
       "question": "Đọc sơ đồ chỗ ngồi trong lớp học: '교실에서 왕핑 씨는 마이클 씨 오른쪽에 앉습니다. 민수 씨는 왕핑 씨 앞에 앉습니다. 메이 씨는 민수 씨 왼쪽에 앉습니다. 승희 씨는 마이클 씨 뒤에 앉습니다.' — Ai ngồi phía trước Michael (마이클)?",
-      "options": ["메이", "왕핑", "민수", "승희"],
+      "options": [
+        "메이",
+        "왕핑",
+        "민수",
+        "승희"
+      ],
       "answer": "메이",
       "explanation": "Wang Ping ngồi bên phải Michael, Min-su ngồi trước Wang Ping, và Mei ngồi bên trái Min-su -> Mei ngồi ngay phía trước Michael."
+    },
+    {
+      "question": "[Nghe & Tư duy] Nghe đoạn hội thoại và chọn nghề nghiệp đúng:",
+      "audioText": "유나 씨는 학생입니까? 아니요, 회사원입니다.",
+      "audioVi": "Yuna có phải là học sinh không? Không, là nhân viên công ty.",
+      "options": [
+        "회사원",
+        "학생",
+        "선생님",
+        "요리사"
+      ],
+      "answer": "회사원",
+      "explanation": "Băng phủ định '아니요, 회사원입니다' (Không, là nhân viên công ty)."
+    },
+    {
+      "question": "[Nghe & Tư duy] Nghe và chọn địa điểm bạn Nam đang đi tới:",
+      "audioText": "민수 씨는 지금 어디에 갑니까? 기숙사에 갑니다.",
+      "audioVi": "Bây giờ Minsu đi đâu vậy? Cậu ấy đi về ký túc xá.",
+      "options": [
+        "기숙사",
+        "도서관",
+        "운동장",
+        "식당"
+      ],
+      "answer": "기숙사",
+      "explanation": "Câu trả lời trong băng là '기숙사에 갑니다' (Đi đến ký túc xá).",
+      "voice": "male"
+    },
+    {
+      "question": "[Nghe & Tư duy] Nghe đoạn giới thiệu gia đình và chọn câu ĐÚNG:",
+      "audioText": "형과 누나는 회사에서 일합니다. 동생은 학교에서 공부합니다.",
+      "audioVi": "Anh trai và chị gái làm việc ở công ty. Em thì học ở trường.",
+      "options": [
+        "Anh và chị làm việc ở công ty",
+        "Em làm việc ở công ty",
+        "Anh và chị học ở trường",
+        "Cả nhà đều làm việc ở trường"
+      ],
+      "answer": "Anh và chị làm việc ở công ty",
+      "explanation": "'형과 누나는 회사에서 일합니다' = Anh trai và chị gái làm việc ở công ty.",
+      "voice": "male"
     }
   ]
 }

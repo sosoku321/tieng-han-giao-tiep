@@ -5,20 +5,18 @@ export default function TabBar({ tabs, activeId, onChange, getHref }) {
     <div
       style={{
         display: 'flex',
+        flexWrap: 'wrap',
         gap: 8,
-        overflowX: 'auto',
-        paddingBottom: 6,
         marginBottom: 14,
-        scrollbarWidth: 'none',
       }}
     >
       {tabs.map((tab) => {
         const active = tab.id === activeId;
         const style = {
-          whiteSpace: 'nowrap',
-          minHeight: 42,
-          padding: '8px 14px',
-          fontSize: '0.92rem',
+          minHeight: 40,
+          padding: '7px 12px',
+          fontSize: '0.88rem',
+          flex: '0 1 auto',
         };
         const className = `btn ${active ? 'btn-primary' : 'btn-soft'}`;
 

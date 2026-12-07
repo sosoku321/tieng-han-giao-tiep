@@ -1,21 +1,115 @@
 {
   "lesson_id": "extension",
   "title": "Mở rộng: Công cụ đặt câu & Phân biệt nhanh",
-  "sessions": [13],
+  "sessions": [
+    13
+  ],
   "vocabulary": [
-    { "korean": "집", "meaning": "Nhà", "category": "place" },
-    { "korean": "커피", "meaning": "Cà phê", "category": "food_drink" },
-    { "korean": "빵", "meaning": "Bánh mì", "category": "food_drink" },
-    { "korean": "주스", "meaning": "Nước ép trái cây", "category": "food_drink" },
-    { "korean": "물", "meaning": "Nước uống", "category": "food_drink" },
-    { "korean": "과일", "meaning": "Trái cây", "category": "food_drink" },
-    { "korean": "한국어", "meaning": "Tiếng Hàn", "category": "language" },
-    { "korean": "베트남어", "meaning": "Tiếng Việt", "category": "language" },
-    { "korean": "영어", "meaning": "Tiếng Anh", "category": "language" },
-    { "korean": "핸드폰", "meaning": "Điện thoại di động", "category": "object" },
-    { "korean": "볼펜", "meaning": "Bút bi", "category": "object" },
-    { "korean": "마시다", "meaning": "Uống", "category": "verb" },
-    { "korean": "만나다", "meaning": "Gặp gỡ", "category": "verb" }
+    {
+      "korean": "집",
+      "meaning": "Nhà",
+      "category": "place"
+    },
+    {
+      "korean": "커피",
+      "meaning": "Cà phê",
+      "category": "food_drink"
+    },
+    {
+      "korean": "빵",
+      "meaning": "Bánh mì",
+      "category": "food_drink"
+    },
+    {
+      "korean": "주스",
+      "meaning": "Nước ép trái cây",
+      "category": "food_drink"
+    },
+    {
+      "korean": "물",
+      "meaning": "Nước uống",
+      "category": "food_drink"
+    },
+    {
+      "korean": "과일",
+      "meaning": "Trái cây",
+      "category": "food_drink"
+    },
+    {
+      "korean": "한국어",
+      "meaning": "Tiếng Hàn",
+      "category": "language"
+    },
+    {
+      "korean": "베트남어",
+      "meaning": "Tiếng Việt",
+      "category": "language"
+    },
+    {
+      "korean": "영어",
+      "meaning": "Tiếng Anh",
+      "category": "language"
+    },
+    {
+      "korean": "프랑스어",
+      "meaning": "Tiếng Pháp",
+      "category": "language"
+    },
+    {
+      "korean": "이탈리아어",
+      "meaning": "Tiếng Ý",
+      "category": "language"
+    },
+    {
+      "korean": "핸드폰",
+      "meaning": "Điện thoại di động",
+      "category": "object"
+    },
+    {
+      "korean": "휴대전화",
+      "meaning": "Điện thoại di động (từ chuẩn)",
+      "category": "object"
+    },
+    {
+      "korean": "볼펜",
+      "meaning": "Bút bi",
+      "category": "object"
+    },
+    {
+      "korean": "명함",
+      "meaning": "Danh thiếp",
+      "category": "object"
+    },
+    {
+      "korean": "전화번호",
+      "meaning": "Số điện thoại",
+      "category": "other"
+    },
+    {
+      "korean": "전자우편",
+      "meaning": "Thư điện tử (Email)",
+      "category": "other"
+    },
+    {
+      "korean": "주소",
+      "meaning": "Địa chỉ",
+      "category": "other"
+    },
+    {
+      "korean": "모두",
+      "meaning": "Tất cả",
+      "category": "adverb"
+    },
+    {
+      "korean": "마시다",
+      "meaning": "Uống",
+      "category": "verb"
+    },
+    {
+      "korean": "만나다",
+      "meaning": "Gặp gỡ",
+      "category": "verb"
+    }
   ],
   "grammar": [
     {
@@ -23,8 +117,14 @@
       "meaning": "Không phải là...",
       "rule": "Có batchim gắn -이 아닙니다, không có batchim gắn -가 아닙니다",
       "examples": [
-        { "korean": "저는 학생이 아닙니다.", "vietnamese": "Tôi không phải là học sinh." },
-        { "korean": "이것은 사과가 아닙니다.", "vietnamese": "Cái này không phải là quả táo." }
+        {
+          "korean": "저는 학생이 아닙니다.",
+          "vietnamese": "Tôi không phải là học sinh."
+        },
+        {
+          "korean": "이것은 사과가 아닙니다.",
+          "vietnamese": "Cái này không phải là quả táo."
+        }
       ]
     },
     {
@@ -32,8 +132,14 @@
       "meaning": "Không làm gì / Không thế nào (Phủ định)",
       "rule": "Đặt 안 trước V/A. Riêng động từ dạng N + 하다 (공부하다, 운동하다...) phải tách thành N(을/를) 안 하다",
       "examples": [
-        { "korean": "저는 커피를 안 마십니다.", "vietnamese": "Tôi không uống cà phê." },
-        { "korean": "오늘 운동을 안 합니다.", "vietnamese": "Hôm nay tôi không tập thể dục." }
+        {
+          "korean": "저는 커피를 안 마십니다.",
+          "vietnamese": "Tôi không uống cà phê."
+        },
+        {
+          "korean": "오늘 운동을 안 합니다.",
+          "vietnamese": "Hôm nay tôi không tập thể dục."
+        }
       ]
     },
     {
@@ -41,8 +147,14 @@
       "meaning": "Và / Cùng với",
       "rule": "Có batchim gắn 과, không có batchim gắn 와 (trong văn nói hay dùng 하고)",
       "examples": [
-        { "korean": "빵과 우유를 먹습니다.", "vietnamese": "Tôi ăn bánh mì và sữa." },
-        { "korean": "친구와 영화를 봅니다.", "vietnamese": "Tôi xem phim cùng với bạn." }
+        {
+          "korean": "빵과 우유를 먹습니다.",
+          "vietnamese": "Tôi ăn bánh mì và sữa."
+        },
+        {
+          "korean": "친구와 영화를 봅니다.",
+          "vietnamese": "Tôi xem phim cùng với bạn."
+        }
       ]
     },
     {
@@ -50,8 +162,14 @@
       "meaning": "Cũng...",
       "rule": "Gắn trực tiếp vào sau danh từ, thay thế cho 은/는, 이/가, 을/를",
       "examples": [
-        { "korean": "저도 베트남 사람입니다.", "vietnamese": "Tôi cũng là người Việt Nam." },
-        { "korean": "민수도 한국어를 공부합니다.", "vietnamese": "Min-su cũng học tiếng Hàn." }
+        {
+          "korean": "저도 베트남 사람입니다.",
+          "vietnamese": "Tôi cũng là người Việt Nam."
+        },
+        {
+          "korean": "민수도 한국어를 공부합니다.",
+          "vietnamese": "Min-su cũng học tiếng Hàn."
+        }
       ]
     },
     {
@@ -59,8 +177,14 @@
       "meaning": "Của... (Sở hữu)",
       "rule": "Đặt giữa chủ sở hữu và danh từ (Lưu ý: 저의 rút gọn thành 제, khi đọc hay đọc nhẹ là [에])",
       "examples": [
-        { "korean": "친구의 책입니다.", "vietnamese": "Là sách của bạn tôi." },
-        { "korean": "선생님의 이름이 무엇입니까?", "vietnamese": "Tên của thầy/cô giáo là gì ạ?" }
+        {
+          "korean": "친구의 책입니다.",
+          "vietnamese": "Là sách của bạn tôi."
+        },
+        {
+          "korean": "선생님의 이름이 무엇입니까?",
+          "vietnamese": "Tên của thầy/cô giáo là gì ạ?"
+        }
       ]
     },
     {
@@ -68,8 +192,44 @@
       "meaning": "Và (그리고) / Nhưng (하지만)",
       "rule": "Đặt ở đầu câu thứ 2 để nối hai câu đơn ngắn gọn",
       "examples": [
-        { "korean": "저는 학생입니다. 그리고 동생도 학생입니다.", "vietnamese": "Tôi là học sinh. Và em tôi cũng là học sinh." },
-        { "korean": "사과를 좋아합니다. 하지만 바나나를 안 좋아합니다.", "vietnamese": "Tôi thích táo. Nhưng tôi không thích chuối." }
+        {
+          "korean": "저는 학생입니다. 그리고 동생도 학생입니다.",
+          "vietnamese": "Tôi là học sinh. Và em tôi cũng là học sinh."
+        },
+        {
+          "korean": "사과를 좋아합니다. 하지만 바나나를 안 좋아합니다.",
+          "vietnamese": "Tôi thích táo. Nhưng tôi không thích chuối."
+        }
+      ]
+    },
+    {
+      "pattern": "누구 + Danh từ",
+      "meaning": "Của ai... (Hỏi sở hữu trực tiếp)",
+      "rule": "Khi hỏi đồ vật/người thuộc về ai ngay trước danh từ, dùng trực tiếp 누구 + N (không cần thêm 의). Phân biệt với 누가 (누구 + 가) dùng làm chủ ngữ.",
+      "examples": [
+        {
+          "korean": "누구 책을 읽습니까?",
+          "vietnamese": "Bạn đọc sách của ai vậy?"
+        },
+        {
+          "korean": "이것은 누구 가방입니까?",
+          "vietnamese": "Đây là cặp sách của ai vậy?"
+        }
+      ]
+    },
+    {
+      "pattern": "Tên nước + 어",
+      "meaning": "Ngôn ngữ / Tiếng của nước đó",
+      "rule": "Ghép tên quốc gia với 어 để tạo tên ngôn ngữ: 한국 → 한국어, 프랑스 → 프랑스어, 중국 → 중국어 (riêng tiếng Anh là 영어).",
+      "examples": [
+        {
+          "korean": "어머니는 프랑스어 선생님입니다.",
+          "vietnamese": "Mẹ tôi là giáo viên tiếng Pháp."
+        },
+        {
+          "korean": "저는 한국어를 공부합니다.",
+          "vietnamese": "Tôi học tiếng Hàn."
+        }
       ]
     }
   ],
@@ -123,6 +283,21 @@
           "example": "저는 집에 갑니다. (Đúng) | 저는 가십니다. (Sai)"
         }
       ]
+    },
+    {
+      "title": "Phân biệt 누구 (hỏi sở hữu / tân ngữ) và 누가 (chủ ngữ)",
+      "points": [
+        {
+          "label": "누가 (누구 + 가)",
+          "desc": "Làm chủ ngữ trong câu (Ai làm gì / Ai ở đâu)",
+          "example": "교실에 누가 없습니까? (Trong phòng học có ai vắng không?)"
+        },
+        {
+          "label": "누구 + Danh từ / 누구입니까?",
+          "desc": "Đứng trước danh từ để hỏi 'của ai', hoặc đứng trước 입니다",
+          "example": "누구 책을 읽습니까? (Bạn đọc sách của ai?)"
+        }
+      ]
     }
   ],
   "quizzes": [
@@ -150,7 +325,12 @@
     },
     {
       "question": "Điền tiểu từ thích hợp: 저는 커피___ 주스를 마십니다. (Tôi uống cà phê và nước ép)",
-      "options": ["와", "과", "의", "에서"],
+      "options": [
+        "와",
+        "과",
+        "의",
+        "에서"
+      ],
       "answer": "와",
       "explanation": "'커피' không có batchim nên đi với '와'."
     },
@@ -167,7 +347,12 @@
     },
     {
       "question": "Điền tiểu từ đúng: 저는 집___ 밥을 먹습니다.",
-      "options": ["에", "에서", "의", "와"],
+      "options": [
+        "에",
+        "에서",
+        "의",
+        "와"
+      ],
       "answer": "에서",
       "explanation": "Vì có hành động '밥을 먹습니다' (ăn cơm) diễn ra tại nhà nên dùng '에서'."
     },
@@ -181,6 +366,67 @@
       ],
       "answer": "아버지가 신문을 읽으십니다.",
       "explanation": "Không dùng -(으)시- cho bản thân (저/나); '아버지' là người lớn tuổi nên dùng 읽으십니다."
+    },
+    {
+      "question": "Nhìn danh thiếp (명함) dưới đây và trả lời: '이 사람은 선생님입니까?'",
+      "image": "images/bizcard_kim.png",
+      "options": [
+        "네, 선생님입니다.",
+        "아니요, 선생님이 아닙니다. 회사원입니다.",
+        "아니요, 선생님을 아닙니다.",
+        "네, 서울컴퓨터입니다."
+      ],
+      "answer": "아니요, 선생님이 아닙니다. 회사원입니다.",
+      "explanation": "'서울컴퓨터' là tên công ty, nên 김민준 không phải giáo viên (선생님이 아닙니다) mà là nhân viên công ty (회사원입니다)."
+    },
+    {
+      "question": "Điền từ đúng vào chỗ trống: '______ 책을 읽습니까? — 왕핑 씨의 책을 읽습니다.' (Bạn đọc sách của ai vậy?)",
+      "options": [
+        "누가",
+        "누구",
+        "무엇",
+        "어디"
+      ],
+      "answer": "누구",
+      "explanation": "Đứng trực tiếp trước danh từ '책' để hỏi 'sách của ai' phải dùng '누구' (không dùng '누가')."
+    },
+    {
+      "question": "Đọc câu: '가족은 모두 호주에 있습니다. 어머니는 프랑스어 선생님입니다.' — Mẹ làm nghề gì?",
+      "options": [
+        "Đầu bếp món Ý",
+        "Giáo viên tiếng Pháp",
+        "Nhân viên công ty ở Úc",
+        "Học sinh ở Pháp"
+      ],
+      "answer": "Giáo viên tiếng Pháp",
+      "explanation": "'프랑스어' là tiếng Pháp (프랑스 + 어), '선생님' là giáo viên; '모두' nghĩa là tất cả mọi người."
+    },
+    {
+      "question": "[Nghe & Tư duy] Nghe câu giới thiệu và chọn nghề nghiệp ĐÚNG của người nói:",
+      "audioText": "저는 의사가 아닙니다. 요리사입니다.",
+      "audioVi": "Tôi không phải là bác sĩ. Tôi là đầu bếp.",
+      "voice": "male",
+      "options": [
+        "요리사 (Đầu bếp)",
+        "의사 (Bác sĩ)",
+        "학생 (Học sinh)",
+        "선생님 (Giáo viên)"
+      ],
+      "answer": "요리사 (Đầu bếp)",
+      "explanation": "Người nói phủ định '의사가 아닙니다' (không phải bác sĩ) và khẳng định '요리사입니다' (là đầu bếp)."
+    },
+    {
+      "question": "[Nghe & Tư duy] Nghe và chọn câu ĐÚNG với nội dung bạn nghe được:",
+      "audioText": "오늘 도서관에서 공부를 안 합니다.",
+      "audioVi": "Hôm nay tôi không học bài ở thư viện.",
+      "options": [
+        "Hôm nay không học bài ở thư viện",
+        "Hôm nay học bài ở thư viện",
+        "Hôm nay đọc sách ở thư viện",
+        "Hôm nay không đi thư viện"
+      ],
+      "answer": "Hôm nay không học bài ở thư viện",
+      "explanation": "'공부를 안 합니다' là phủ định của '공부하다' (không học bài)."
     }
   ]
 }

@@ -1,69 +1,360 @@
 {
   "lesson_id": "chapter_1",
   "title": "Chương 1: 안녕하십니까? (Chào hỏi)",
-  "sessions": [4, 5],
+  "sessions": [
+    4,
+    5
+  ],
   "vocabulary": [
-    { "korean": "안녕하십니까?", "meaning": "Xin chào (trang trọng)", "category": "greeting" },
-    { "korean": "처음 뵙겠습니다", "meaning": "Lần đầu gặp mặt (rất hân hạnh)", "category": "greeting" },
-    { "korean": "만나서 반갑습니다", "meaning": "Rất vui được gặp bạn", "category": "greeting" },
-    { "korean": "안녕히 가십시오", "meaning": "Tạm biệt (người ở lại nói với người đi)", "category": "greeting" },
-    { "korean": "안녕히 계십시오", "meaning": "Tạm biệt (người đi nói với người ở lại)", "category": "greeting" },
-    { "korean": "죄송합니다", "meaning": "Tôi xin lỗi (trang trọng)", "category": "greeting" },
-    { "korean": "미안합니다", "meaning": "Tôi xin lỗi", "category": "greeting" },
-    { "korean": "괜찮습니다", "meaning": "Không sao đâu", "category": "greeting" },
-    { "korean": "감사합니다", "meaning": "Cảm ơn bạn (trang trọng)", "category": "greeting" },
-    { "korean": "고맙습니다", "meaning": "Cảm ơn bạn", "category": "greeting" },
-    { "korean": "어서 오십시오", "meaning": "Xin mời vào / Chào mừng", "category": "greeting" },
-    { "korean": "네", "meaning": "Vâng, phải", "category": "noun_pronoun" },
-    { "korean": "아니요", "meaning": "Không", "category": "noun_pronoun" },
-    { "korean": "저", "meaning": "Tôi (trang trọng)", "category": "noun_pronoun" },
-    { "korean": "학생", "meaning": "Học sinh, sinh viên", "category": "noun_pronoun" },
-    { "korean": "선생님", "meaning": "Giáo viên", "category": "noun_pronoun" },
-    { "korean": "친구", "meaning": "Bạn bè", "category": "noun_pronoun" },
-    { "korean": "책", "meaning": "Sách", "category": "noun_pronoun" },
-    { "korean": "책상", "meaning": "Bàn làm việc, bàn học", "category": "noun_pronoun" },
-    { "korean": "의자", "meaning": "Ghế", "category": "noun_pronoun" },
-    { "korean": "가방", "meaning": "Túi xách, cặp sách", "category": "noun_pronoun" },
-    { "korean": "사전", "meaning": "Từ điển", "category": "noun_pronoun" },
-    { "korean": "필통", "meaning": "Hộp đựng bút", "category": "noun_pronoun" },
-    { "korean": "칠판", "meaning": "Bảng đen", "category": "classroom", "extra": true },
-    { "korean": "지도", "meaning": "Bản đồ", "category": "classroom", "extra": true },
-    { "korean": "문", "meaning": "Cửa ra vào", "category": "classroom", "extra": true },
-    { "korean": "창문", "meaning": "Cửa sổ", "category": "classroom", "extra": true },
-    { "korean": "책가방", "meaning": "Cặp sách đi học", "category": "classroom", "extra": true },
-    { "korean": "대한민국", "meaning": "Đại Hàn Dân Quốc (Hàn Quốc)", "category": "korea_info", "extra": true },
-    { "korean": "한국말", "meaning": "Tiếng Hàn Quốc", "category": "korea_info", "extra": true },
-    { "korean": "한글", "meaning": "Hệ thống chữ viết Hangeul", "category": "korea_info", "extra": true },
-    { "korean": "만나다", "meaning": "Gặp gỡ", "category": "verb_adj" },
-    { "korean": "반갑다", "meaning": "Vui mừng", "category": "verb_adj" },
-    { "korean": "가다", "meaning": "Đi", "category": "verb_adj" },
-    { "korean": "오다", "meaning": "Đến", "category": "verb_adj" },
-    { "korean": "먹다", "meaning": "Ăn", "category": "verb_adj" },
-    { "korean": "읽다", "meaning": "Đọc", "category": "verb_adj" },
-    { "korean": "보다", "meaning": "Nhìn, xem", "category": "verb_adj" },
-    { "korean": "쓰다", "meaning": "Viết", "category": "verb_adj" },
-    { "korean": "배우다", "meaning": "Học", "category": "verb_adj" },
-    { "korean": "공부하다", "meaning": "Học bài, nghiên cứu", "category": "verb_adj" },
-    { "korean": "운동하다", "meaning": "Tập thể dục", "category": "verb_adj" },
-    { "korean": "찾다", "meaning": "Tìm kiếm", "category": "verb_adj" },
-    { "korean": "아니에요", "meaning": "Không có gì đâu (đáp lại lời cảm ơn)", "category": "greeting", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "안녕히 주무십시오", "meaning": "Chúc ngủ ngon (trang trọng)", "category": "greeting", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "오랜만입니다", "meaning": "Lâu rồi không gặp", "category": "greeting", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "잘 먹겠습니다", "meaning": "Xin phép dùng bữa / Chúc ngon miệng", "category": "greeting", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "잘 먹었습니다", "meaning": "Cảm ơn vì bữa ăn ngon", "category": "greeting", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "수고하셨습니다", "meaning": "Bạn đã vất vả rồi", "category": "greeting", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "실례합니다", "meaning": "Xin phép / Xin lỗi (khi làm phiền)", "category": "greeting", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "잘 부탁드립니다", "meaning": "Rất mong được giúp đỡ", "category": "greeting", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "볼펜", "meaning": "Bút bi", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "지우개", "meaning": "Cục tẩy, gôm", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "공책", "meaning": "Quyển vở", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "핸드폰", "meaning": "Điện thoại di động", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "지갑", "meaning": "Ví tiền", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "열쇠", "meaning": "Chìa khóa", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "우산", "meaning": "Cái ô, cái dù", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "안경", "meaning": "Mắt kính", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "휴지", "meaning": "Giấy ăn, khăn giấy", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" },
-    { "korean": "물", "meaning": "Nước", "category": "noun_pronoun", "source": "ai_supplement", "note": "AI bổ sung (ngoài giáo trình)" }
+    {
+      "korean": "안녕하십니까?",
+      "meaning": "Xin chào (trang trọng)",
+      "category": "greeting"
+    },
+    {
+      "korean": "처음 뵙겠습니다",
+      "meaning": "Lần đầu gặp mặt (rất hân hạnh)",
+      "category": "greeting"
+    },
+    {
+      "korean": "만나서 반갑습니다",
+      "meaning": "Rất vui được gặp bạn",
+      "category": "greeting"
+    },
+    {
+      "korean": "안녕히 가십시오",
+      "meaning": "Tạm biệt (người ở lại nói với người đi)",
+      "category": "greeting"
+    },
+    {
+      "korean": "안녕히 계십시오",
+      "meaning": "Tạm biệt (người đi nói với người ở lại)",
+      "category": "greeting"
+    },
+    {
+      "korean": "죄송합니다",
+      "meaning": "Tôi xin lỗi (trang trọng)",
+      "category": "greeting"
+    },
+    {
+      "korean": "미안합니다",
+      "meaning": "Tôi xin lỗi",
+      "category": "greeting"
+    },
+    {
+      "korean": "괜찮습니다",
+      "meaning": "Không sao đâu",
+      "category": "greeting"
+    },
+    {
+      "korean": "감사합니다",
+      "meaning": "Cảm ơn bạn (trang trọng)",
+      "category": "greeting"
+    },
+    {
+      "korean": "고맙습니다",
+      "meaning": "Cảm ơn bạn",
+      "category": "greeting"
+    },
+    {
+      "korean": "어서 오십시오",
+      "meaning": "Xin mời vào / Chào mừng",
+      "category": "greeting"
+    },
+    {
+      "korean": "네",
+      "meaning": "Vâng, phải",
+      "category": "noun_pronoun"
+    },
+    {
+      "korean": "아니요",
+      "meaning": "Không",
+      "category": "noun_pronoun"
+    },
+    {
+      "korean": "저",
+      "meaning": "Tôi (trang trọng)",
+      "category": "noun_pronoun"
+    },
+    {
+      "korean": "학생",
+      "meaning": "Học sinh, sinh viên",
+      "category": "noun_pronoun"
+    },
+    {
+      "korean": "선생님",
+      "meaning": "Giáo viên",
+      "category": "noun_pronoun"
+    },
+    {
+      "korean": "친구",
+      "meaning": "Bạn bè",
+      "category": "noun_pronoun"
+    },
+    {
+      "korean": "책",
+      "meaning": "Sách",
+      "category": "noun_pronoun"
+    },
+    {
+      "korean": "책상",
+      "meaning": "Bàn làm việc, bàn học",
+      "category": "noun_pronoun"
+    },
+    {
+      "korean": "의자",
+      "meaning": "Ghế",
+      "category": "noun_pronoun"
+    },
+    {
+      "korean": "가방",
+      "meaning": "Túi xách, cặp sách",
+      "category": "noun_pronoun"
+    },
+    {
+      "korean": "사전",
+      "meaning": "Từ điển",
+      "category": "noun_pronoun"
+    },
+    {
+      "korean": "필통",
+      "meaning": "Hộp đựng bút",
+      "category": "noun_pronoun"
+    },
+    {
+      "korean": "칠판",
+      "meaning": "Bảng đen",
+      "category": "classroom",
+      "extra": true
+    },
+    {
+      "korean": "지도",
+      "meaning": "Bản đồ",
+      "category": "classroom",
+      "extra": true
+    },
+    {
+      "korean": "문",
+      "meaning": "Cửa ra vào",
+      "category": "classroom",
+      "extra": true
+    },
+    {
+      "korean": "창문",
+      "meaning": "Cửa sổ",
+      "category": "classroom",
+      "extra": true
+    },
+    {
+      "korean": "책가방",
+      "meaning": "Cặp sách đi học",
+      "category": "classroom",
+      "extra": true
+    },
+    {
+      "korean": "대한민국",
+      "meaning": "Đại Hàn Dân Quốc (Hàn Quốc)",
+      "category": "korea_info",
+      "extra": true
+    },
+    {
+      "korean": "한국말",
+      "meaning": "Tiếng Hàn Quốc",
+      "category": "korea_info",
+      "extra": true
+    },
+    {
+      "korean": "한글",
+      "meaning": "Hệ thống chữ viết Hangeul",
+      "category": "korea_info",
+      "extra": true
+    },
+    {
+      "korean": "만나다",
+      "meaning": "Gặp gỡ",
+      "category": "verb_adj"
+    },
+    {
+      "korean": "반갑다",
+      "meaning": "Vui mừng",
+      "category": "verb_adj"
+    },
+    {
+      "korean": "가다",
+      "meaning": "Đi",
+      "category": "verb_adj"
+    },
+    {
+      "korean": "오다",
+      "meaning": "Đến",
+      "category": "verb_adj"
+    },
+    {
+      "korean": "먹다",
+      "meaning": "Ăn",
+      "category": "verb_adj"
+    },
+    {
+      "korean": "읽다",
+      "meaning": "Đọc",
+      "category": "verb_adj"
+    },
+    {
+      "korean": "보다",
+      "meaning": "Nhìn, xem",
+      "category": "verb_adj"
+    },
+    {
+      "korean": "쓰다",
+      "meaning": "Viết",
+      "category": "verb_adj"
+    },
+    {
+      "korean": "배우다",
+      "meaning": "Học",
+      "category": "verb_adj"
+    },
+    {
+      "korean": "공부하다",
+      "meaning": "Học bài, nghiên cứu",
+      "category": "verb_adj"
+    },
+    {
+      "korean": "운동하다",
+      "meaning": "Tập thể dục",
+      "category": "verb_adj"
+    },
+    {
+      "korean": "찾다",
+      "meaning": "Tìm kiếm",
+      "category": "verb_adj"
+    },
+    {
+      "korean": "아니에요",
+      "meaning": "Không có gì đâu (đáp lại lời cảm ơn)",
+      "category": "greeting",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "안녕히 주무십시오",
+      "meaning": "Chúc ngủ ngon (trang trọng)",
+      "category": "greeting",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "오랜만입니다",
+      "meaning": "Lâu rồi không gặp",
+      "category": "greeting",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "잘 먹겠습니다",
+      "meaning": "Xin phép dùng bữa / Chúc ngon miệng",
+      "category": "greeting",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "잘 먹었습니다",
+      "meaning": "Cảm ơn vì bữa ăn ngon",
+      "category": "greeting",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "수고하셨습니다",
+      "meaning": "Bạn đã vất vả rồi",
+      "category": "greeting",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "실례합니다",
+      "meaning": "Xin phép / Xin lỗi (khi làm phiền)",
+      "category": "greeting",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "잘 부탁드립니다",
+      "meaning": "Rất mong được giúp đỡ",
+      "category": "greeting",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "볼펜",
+      "meaning": "Bút bi",
+      "category": "noun_pronoun",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "지우개",
+      "meaning": "Cục tẩy, gôm",
+      "category": "noun_pronoun",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "공책",
+      "meaning": "Quyển vở",
+      "category": "noun_pronoun",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "핸드폰",
+      "meaning": "Điện thoại di động",
+      "category": "noun_pronoun",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "지갑",
+      "meaning": "Ví tiền",
+      "category": "noun_pronoun",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "열쇠",
+      "meaning": "Chìa khóa",
+      "category": "noun_pronoun",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "우산",
+      "meaning": "Cái ô, cái dù",
+      "category": "noun_pronoun",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "안경",
+      "meaning": "Mắt kính",
+      "category": "noun_pronoun",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "휴지",
+      "meaning": "Giấy ăn, khăn giấy",
+      "category": "noun_pronoun",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    },
+    {
+      "korean": "물",
+      "meaning": "Nước",
+      "category": "noun_pronoun",
+      "source": "ai_supplement",
+      "note": "AI bổ sung (ngoài giáo trình)"
+    }
   ],
   "grammar": [
     {
@@ -71,8 +362,14 @@
       "meaning": "Đuôi câu hỏi lịch sự trang trọng",
       "rule": "Bỏ 다: không batchim gắn -ㅂ니까?, có batchim gắn -습니까?",
       "examples": [
-        { "korean": "갑니까?", "vietnamese": "Bạn có đi không?" },
-        { "korean": "먹습니까?", "vietnamese": "Bạn có ăn không?" }
+        {
+          "korean": "갑니까?",
+          "vietnamese": "Bạn có đi không?"
+        },
+        {
+          "korean": "먹습니까?",
+          "vietnamese": "Bạn có ăn không?"
+        }
       ]
     },
     {
@@ -80,8 +377,14 @@
       "meaning": "Đuôi câu trần thuật lịch sự trang trọng",
       "rule": "Bỏ 다: không batchim gắn -ㅂ니다, có batchim gắn -습니다",
       "examples": [
-        { "korean": "갑니다.", "vietnamese": "Tôi đi." },
-        { "korean": "읽습니다.", "vietnamese": "Tôi đọc." }
+        {
+          "korean": "갑니다.",
+          "vietnamese": "Tôi đi."
+        },
+        {
+          "korean": "읽습니다.",
+          "vietnamese": "Tôi đọc."
+        }
       ]
     },
     {
@@ -89,59 +392,156 @@
       "meaning": "Là... / Có phải là... không?",
       "rule": "Gắn trực tiếp vào sau danh từ, không phụ thuộc batchim",
       "examples": [
-        { "korean": "학생입니다.", "vietnamese": "Tôi là học sinh." },
-        { "korean": "책입니까?", "vietnamese": "Có phải là sách không?" }
+        {
+          "korean": "학생입니다.",
+          "vietnamese": "Tôi là học sinh."
+        },
+        {
+          "korean": "책입니까?",
+          "vietnamese": "Có phải là sách không?"
+        }
       ]
     }
   ],
   "dialogue": [
-    { "speaker": "마이클", "korean": "안녕하십니까? 마이클 존슨입니다.", "vietnamese": "Xin chào. Tôi là Michael Johnson." },
-    { "speaker": "민수", "korean": "네, 안녕하십니까? 김민수입니다.", "vietnamese": "Xin chào. Tôi là Kim Min-su." },
-    { "speaker": "마이클", "korean": "만나서 반갑습니다.", "vietnamese": "Rất vui được gặp bạn." },
-    { "speaker": "민수", "korean": "네, 저도 만나서 반갑습니다.", "vietnamese": "Tôi cũng rất vui được gặp bạn." }
+    {
+      "speaker": "마이클",
+      "korean": "안녕하십니까? 마이클 존슨입니다.",
+      "vietnamese": "Xin chào. Tôi là Michael Johnson."
+    },
+    {
+      "speaker": "민수",
+      "korean": "네, 안녕하십니까? 김민수입니다.",
+      "vietnamese": "Xin chào. Tôi là Kim Min-su."
+    },
+    {
+      "speaker": "마이클",
+      "korean": "만나서 반갑습니다.",
+      "vietnamese": "Rất vui được gặp bạn."
+    },
+    {
+      "speaker": "민수",
+      "korean": "네, 저도 만나서 반갑습니다.",
+      "vietnamese": "Tôi cũng rất vui được gặp bạn."
+    }
   ],
   "quizzes": [
     {
       "question": "Khi bạn đến thăm nhà bạn và chuẩn bị ra về, bạn sẽ chào người bạn ở lại câu nào?",
-      "options": ["안녕히 가십시오.", "안녕히 계십시오.", "어서 오십시오.", "괜찮습니다."],
+      "options": [
+        "안녕히 가십시오.",
+        "안녕히 계십시오.",
+        "어서 오십시오.",
+        "괜찮습니다."
+      ],
       "answer": "안녕히 계십시오.",
       "explanation": "Người đi về chào người ở lại bằng '안녕히 계십시오' (Ở lại bình an)."
     },
     {
       "question": "Khi ai đó nói '죄송합니다' (Tôi xin lỗi), bạn đáp lại thế nào cho tự nhiên?",
-      "options": ["감사합니다.", "처음 뵙겠습니다.", "괜찮습니다.", "안녕하십니까?"],
+      "options": [
+        "감사합니다.",
+        "처음 뵙겠습니다.",
+        "괜찮습니다.",
+        "안녕하십니까?"
+      ],
       "answer": "괜찮습니다.",
       "explanation": "'괜찮습니다' nghĩa là 'Không sao đâu', dùng để đáp lại lời xin lỗi."
     },
     {
       "question": "Động từ '읽다' (đọc) khi chia sang đuôi câu hỏi lịch sự sẽ viết thế nào?",
-      "options": ["읽ㅂ니까?", "읽습니까?", "읽입니까?", "읽니다?"],
+      "options": [
+        "읽ㅂ니까?",
+        "읽습니까?",
+        "읽입니까?",
+        "읽니다?"
+      ],
       "answer": "읽습니까?",
       "explanation": "Gốc từ '읽' có phụ âm cuối (batchim) nên gắn '-습니까?'."
     },
     {
       "question": "Từ '학생입니다' được phát âm chuẩn như thế nào?",
-      "options": ["[학생입니다]", "[학생임니다]", "[학쌩입니다]", "[학쌩임니다]"],
+      "options": [
+        "[학생입니다]",
+        "[학생임니다]",
+        "[학쌩입니다]",
+        "[학쌩임니다]"
+      ],
       "answer": "[학생임니다]",
       "explanation": "Phụ âm cuối ㅂ đứng trước ㄴ sẽ biến âm thành [ㅁ]."
     },
     {
       "question": "Điền từ thích hợp vào chỗ trống: A: 사전입니까? / B: _____, 사전입니다.",
-      "options": ["아니요", "네", "저도", "괜찮습니다"],
+      "options": [
+        "아니요",
+        "네",
+        "저도",
+        "괜찮습니다"
+      ],
       "answer": "네",
       "explanation": "Câu trả lời khẳng định 'Vâng, là từ điển' nên dùng '네'."
     },
     {
       "question": "Động từ '배우다' (học) khi chia sang câu kể và câu hỏi lịch sự lần lượt là gì?",
-      "options": ["배웁니다 / 배웁니까?", "배우습니다 / 배우습니까?", "배움니다 / 배움니까?", "배우입니다 / 배우입니까?"],
+      "options": [
+        "배웁니다 / 배웁니까?",
+        "배우습니다 / 배우습니까?",
+        "배움니다 / 배움니까?",
+        "배우입니다 / 배우입니까?"
+      ],
       "answer": "배웁니다 / 배웁니까?",
       "explanation": "Gốc từ '배우' kết thúc bằng nguyên âm ㅜ (không có batchim) nên gắn '-ㅂ니다' và '-ㅂ니까?'."
     },
     {
       "question": "Từ nào sau đây trong tiếng Hàn có nghĩa là 'bảng đen' (trong lớp học)?",
-      "options": ["칠판", "창문", "지도", "책가방"],
+      "options": [
+        "칠판",
+        "창문",
+        "지도",
+        "책가방"
+      ],
       "answer": "칠판",
       "explanation": "'칠판' là bảng đen, '창문' là cửa sổ, '지도' là bản đồ."
+    },
+    {
+      "question": "[Nghe & Tư duy] Nghe câu nói của bạn mình sắp ra về và chọn câu đáp lại đúng:",
+      "audioText": "안녕히 계십시오.",
+      "audioVi": "Chào ở lại bình an ạ (người rời đi nói).",
+      "options": [
+        "안녕히 가십시오.",
+        "안녕히 계십시오.",
+        "어서 오십시오.",
+        "미안합니다."
+      ],
+      "answer": "안녕히 가십시오.",
+      "explanation": "Người rời đi nói '안녕히 계십시오', người ở lại phải đáp lại '안녕히 가십시오' (Đi bình an nhé)."
+    },
+    {
+      "question": "[Nghe & Tư duy] Nghe câu hỏi và chọn câu trả lời phù hợp nhất:",
+      "audioText": "김 선생님은 한국 사람입니까?",
+      "audioVi": "Thầy/Cô Kim có phải là người Hàn Quốc không?",
+      "options": [
+        "네, 한국 사람입니다.",
+        "네, 안녕하십니까?",
+        "고맙습니다.",
+        "네, 책이 있습니다."
+      ],
+      "answer": "네, 한국 사람입니다.",
+      "explanation": "Câu hỏi '한국 사람입니까?' (Có phải người Hàn Quốc không?) nên đáp '네, 한국 사람입니다.'",
+      "voice": "male"
+    },
+    {
+      "question": "[Nghe & Tư duy] Nghe và chọn tình huống đúng với câu bạn nghe được:",
+      "audioText": "죄송합니다. 괜찮습니다.",
+      "audioVi": "Tôi xin lỗi. Không sao đâu ạ.",
+      "options": [
+        "Xin lỗi và đáp lại không sao",
+        "Chào hỏi lần đầu gặp mặt",
+        "Mời khách vào cửa hàng",
+        "Hỏi thăm bạn có sách không"
+      ],
+      "answer": "Xin lỗi và đáp lại không sao",
+      "explanation": "'죄송합니다' (Xin lỗi) và '괜찮습니다' (Không sao đâu)."
     }
   ]
 }

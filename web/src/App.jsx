@@ -241,7 +241,10 @@ export default function App() {
 
             {course.lessons.map((lesson) => {
               const quizScore = progress.quizScores?.[lesson.id];
-              const lessonHref = buildHash({ nav: 'lessons', lessonId: lesson.id });
+              const lessonHref =
+                lesson.type === 'mock_exam'
+                  ? buildHash({ nav: 'practice', lessonId: lesson.id, tab: 'quiz' })
+                  : buildHash({ nav: 'lessons', lessonId: lesson.id });
               return (
                 <a
                   key={lesson.id}
@@ -259,7 +262,11 @@ export default function App() {
                   onClick={(e) => {
                     if (isPlainLeftClick(e)) {
                       e.preventDefault();
-                      navigateTo('lessons', lesson.id);
+                      if (lesson.type === 'mock_exam') {
+                        navigateTo('practice', lesson.id, 'quiz');
+                      } else {
+                        navigateTo('lessons', lesson.id);
+                      }
                     }
                   }}
                 >
@@ -349,6 +356,22 @@ export default function App() {
                 activeTab={activeTab}
                 onTabChange={(t) => navigateTo('lessons', activeLessonId, t)}
                 getTabHref={(t) => buildHash({ nav: 'lessons', lessonId: activeLessonId, tab: t })}
+              />
+            ) : activeMeta?.type === 'mock_exam' ? (
+              <PracticeHubPage
+                lessons={course.lessons}
+                lessonDataMap={lessonDataMap}
+                initialLessonId={activeLessonId}
+                onLessonChange={(lId, mId) => navigateTo('practice', lId, mId)}
+                activeTab={activeTab || 'quiz'}
+                onTabChange={(mId) => navigateTo('practice', activeLessonId, mId)}
+                getTabHref={(lId, mId) => buildHash({ nav: 'practice', lessonId: lId, tab: mId })}
+                session={session}
+                learnedSet={learnedSet}
+                reviewSet={reviewSet}
+                onMarkLearned={markLearnedAndRemove}
+                onMarkReview={addReviewWord}
+                onQuizSubmitted={recordQuizScore}
               />
             ) : (
               <ChapterPage

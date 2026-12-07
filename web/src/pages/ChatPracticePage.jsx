@@ -108,6 +108,36 @@ const BASE_SCENARIOS = [
       },
     ],
   },
+  {
+    id: 'final_review_reflex',
+    title: 'Ôn thi cuối khóa: Hỏi đáp tổng hợp (4 lượt)',
+    steps: [
+      {
+        bot: '안녕하십니까? 혹시 선생님입니까?',
+        vi: 'Xin chào. Cho hỏi bạn là giáo viên phải không?',
+        keywords: ['아니요', '아닙니다', '학생', '회사원', '요리사', '선생님'],
+        suggestions: ['아니요, 선생님이 아닙니다. 학생입니다.', '아니요, 저는 회사원입니다.'],
+      },
+      {
+        bot: '가방에 무엇이 있습니까? 그리고 그것은 누구 책입니까?',
+        vi: 'Trong cặp có gì vậy? Và đó là sách của ai?',
+        keywords: ['책', '공책', '연필', '휴대전화', '핸드폰', '열쇠', '제', '있습니다'],
+        suggestions: ['가방에 책과 공책, 연필이 있습니다. 제 책입니다.', '책과 핸드폰이 있습니다.'],
+      },
+      {
+        bot: '교실에 누가 없습니까? 민수 씨는 무엇을 합니까?',
+        vi: 'Trong phòng học có ai vắng không? Minsu đang làm gì?',
+        keywords: ['없습니다', '기숙사', '기다립니다', '공부합니다', '읽습니다', '갑니다'],
+        suggestions: ['민수 씨가 없습니다. 민수 씨는 기숙사에 갑니다.', '교실에 왕핑 씨가 없습니다.'],
+      },
+      {
+        bot: '가족은 모두 어디에 있습니까? 부모님은 무슨 일을 하십니까?',
+        vi: 'Cả gia đình bạn đang ở đâu? Bố mẹ làm nghề gì?',
+        keywords: ['모두', '베트남', '호주', '회사', '학교', '요리사', '선생님', '에서', '있습니다'],
+        suggestions: ['가족은 모두 베트남에 있습니다. 어머니는 프랑스어 선생님입니다.', '아버지는 회사에서 일하십니다.'],
+      },
+    ],
+  },
 ];
 
 function buildCurriculumContext(lessonDataMap) {
@@ -121,11 +151,11 @@ function buildCurriculumContext(lessonDataMap) {
     parts.push(`- Bài 0 (Hangeul): Quy tắc Batchim (${batchim}). Từ vựng Hangeul: ${hVocab}`);
   }
 
-  ['chapter_1', 'chapter_2', 'chapter_3', 'chapter_4', 'chapter_5'].forEach((id) => {
+  ['chapter_1', 'chapter_2', 'chapter_3', 'chapter_4', 'chapter_5', 'extension'].forEach((id) => {
     const d = lessonDataMap?.[id];
     if (!d) return;
     const vocab = (d.vocabulary || [])
-      .filter((v) => !v.extra && v.source !== 'ai_supplement')
+      .filter((v) => !v.extra)
       .map((v) => v.korean)
       .join(', ');
     const grammar = (d.grammar || d.grammar_summary || [])
