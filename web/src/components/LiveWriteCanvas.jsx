@@ -5,8 +5,10 @@ import {
   Eraser,
   Maximize2,
   Minimize2,
+  PenTool,
   RotateCcw,
   Send,
+  Trash2,
 } from 'lucide-react';
 
 const CANVAS_WIDTH = 1400;
@@ -22,6 +24,7 @@ const LiveWriteCanvas = forwardRef(function LiveWriteCanvas(
   const activeStrokeRef = useRef(null);
   const drawingRef = useRef(false);
 
+  const [tool, setTool] = useState('pen'); // 'pen' | 'eraser'
   const [strokeWidth, setStrokeWidth] = useState(7);
   const [hasInk, setHasInk] = useState(false);
   const [scrollRatio, setScrollRatio] = useState(0);
@@ -33,25 +36,6 @@ const LiveWriteCanvas = forwardRef(function LiveWriteCanvas(
     const ctx = canvas.getContext('2d');
     ctx.clearRect(0, 0, CANVAS_WIDTH, CANVAS_HEIGHT);
 
-    // Đường kẻ ngang mờ kiểu vở viết (không chia ô âm tiết)
-    ctx.save();
-    ctx.strokeStyle = 'rgba(43, 91, 108, 0.14)';
-    ctx.lineWidth = 2;
-    ctx.setLineDash([8, 8]);
-    ctx.beginPath();
-    ctx.moveTo(0, CANVAS_HEIGHT * 0.5);
-    ctx.lineTo(CANVAS_WIDTH, CANVAS_HEIGHT * 0.5);
-    ctx.stroke();
-
-    ctx.setLineDash([]);
-    ctx.strokeStyle = 'rgba(43, 91, 108, 0.09)';
-    ctx.beginPath();
-    ctx.moveTo(0, CANVAS_HEIGHT * 0.8);
-    ctx.lineTo(CANVAS_WIDTH, CANVAS_HEIGHT * 0.8);
-    ctx.stroke();
-    ctx.restore();
-
-    // Vẽ lại tất cả các nét đã lưu
     const allStrokes = activeStrokeRef.current
       ? [...strokesRef.current, activeStrokeRef.current]
       : strokesRef.current;
@@ -59,7 +43,13 @@ const LiveWriteCanvas = forwardRef(function LiveWriteCanvas(
     for (const stroke of allStrokes) {
       if (!stroke.points.length) continue;
       ctx.save();
-      ctx.strokeStyle = '#1F4E5F';
+      if (stroke.tool === 'eraser') {
+        ctx.globalCompositeOperation = 'destination-out';
+        ctx.strokeStyle = 'rgba(0,0,0,1)';
+      } else {
+        ctx.globalCompositeOperation = 'source-over';
+        ctx.strokeStyle = '#1F4E5F';
+      }
       ctx.lineWidth = stroke.width;
       ctx.lineCap = 'round';
       ctx.lineJoin = 'round';
@@ -85,6 +75,7 @@ const LiveWriteCanvas = forwardRef(function LiveWriteCanvas(
     activeStrokeRef.current = null;
     drawingRef.current = false;
     setHasInk(false);
+    setTool('pen');
     if (scrollRef.current) {
       scrollRef.current.scrollLeft = 0;
       setScrollRatio(0);
@@ -96,22 +87,23 @@ const LiveWriteCanvas = forwardRef(function LiveWriteCanvas(
   const undo = () => {
     if (!strokesRef.current.length) return;
     strokesRef.current.pop();
-    const nextHasInk = strokesRef.current.length > 0;
+    const nextHasInk = strokesRef.current.some((s) => s.tool !== 'eraser');
     setHasInk(nextHasInk);
     redrawCanvas();
     onChange?.(nextHasInk);
   };
 
   const exportImageData = () => {
-    if (!strokesRef.current.length) return '';
+    const penStrokes = strokesRef.current.filter((s) => s.tool !== 'eraser');
+    if (!penStrokes.length || !canvasRef.current) return '';
 
-    // Tìm khung bao quanh các nét mực để cắt gọn lề thừa
+    // Tìm khung bao quanh các nét bút để cắt gọn lề thừa
     let minX = CANVAS_WIDTH;
     let minY = CANVAS_HEIGHT;
     let maxX = 0;
     let maxY = 0;
 
-    for (const stroke of strokesRef.current) {
+    for (const stroke of penStrokes) {
       const pad = stroke.width;
       for (const pt of stroke.points) {
         if (pt.x - pad < minX) minX = pt.x - pad;
@@ -140,28 +132,7 @@ const LiveWriteCanvas = forwardRef(function LiveWriteCanvas(
     const octx = outCanvas.getContext('2d');
     octx.fillStyle = '#FFFFFF';
     octx.fillRect(0, 0, outW, outH);
-
-    for (const stroke of strokesRef.current) {
-      if (!stroke.points.length) continue;
-      octx.save();
-      octx.strokeStyle = '#111827';
-      octx.lineWidth = Math.max(2, stroke.width * scale);
-      octx.lineCap = 'round';
-      octx.lineJoin = 'round';
-      octx.beginPath();
-      octx.moveTo((stroke.points[0].x - cropX) * scale, (stroke.points[0].y - cropY) * scale);
-      for (let i = 1; i < stroke.points.length; i++) {
-        octx.lineTo((stroke.points[i].x - cropX) * scale, (stroke.points[i].y - cropY) * scale);
-      }
-      if (stroke.points.length === 1) {
-        octx.lineTo(
-          (stroke.points[0].x - cropX) * scale + 0.1,
-          (stroke.points[0].y - cropY) * scale + 0.1
-        );
-      }
-      octx.stroke();
-      octx.restore();
-    }
+    octx.drawImage(canvasRef.current, cropX, cropY, cropW, cropH, 0, 0, outW, outH);
 
     return outCanvas.toDataURL('image/png');
   };
@@ -169,7 +140,7 @@ const LiveWriteCanvas = forwardRef(function LiveWriteCanvas(
   useImperativeHandle(ref, () => ({
     clear,
     exportImageData,
-    hasInk: () => strokesRef.current.length > 0,
+    hasInk: () => strokesRef.current.some((s) => s.tool !== 'eraser'),
   }));
 
   const getPoint = (e) => {
@@ -187,7 +158,11 @@ const LiveWriteCanvas = forwardRef(function LiveWriteCanvas(
     if (e.button && e.button !== 0) return;
     e.preventDefault();
     const pt = getPoint(e);
-    activeStrokeRef.current = { width: strokeWidth, points: [pt] };
+    activeStrokeRef.current = {
+      tool,
+      width: tool === 'eraser' ? 24 : strokeWidth,
+      points: [pt],
+    };
     drawingRef.current = true;
     redrawCanvas();
   };
@@ -205,8 +180,9 @@ const LiveWriteCanvas = forwardRef(function LiveWriteCanvas(
     drawingRef.current = false;
     if (activeStrokeRef.current && activeStrokeRef.current.points.length > 0) {
       strokesRef.current.push(activeStrokeRef.current);
-      setHasInk(true);
-      onChange?.(true);
+      const nextHasInk = strokesRef.current.some((s) => s.tool !== 'eraser');
+      setHasInk(nextHasInk);
+      onChange?.(nextHasInk);
     }
     activeStrokeRef.current = null;
     redrawCanvas();
@@ -240,12 +216,17 @@ const LiveWriteCanvas = forwardRef(function LiveWriteCanvas(
         inset: 0,
         zIndex: 100,
         background: '#faf8f5',
-        padding: 12,
+        padding: '6px 10px',
         display: 'flex',
         flexDirection: 'column',
-        justifyContent: 'center',
+        gap: 6,
+        overflow: 'hidden',
       }
     : {};
+
+  const compactBtnStyle = isFullscreen
+    ? { minHeight: 32, padding: '3px 8px', fontSize: '0.8rem' }
+    : { minHeight: 36, padding: '4px 10px', fontSize: '0.84rem' };
 
   return (
     <div style={wrapperStyle}>
@@ -256,63 +237,79 @@ const LiveWriteCanvas = forwardRef(function LiveWriteCanvas(
           flexWrap: 'wrap',
           alignItems: 'center',
           justifyContent: 'space-between',
-          gap: 8,
-          marginBottom: 8,
+          gap: 6,
+          marginBottom: isFullscreen ? 0 : 8,
+          flexShrink: 0,
         }}
       >
-        <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
+        <div style={{ display: 'flex', gap: 5, alignItems: 'center', flexWrap: 'wrap' }}>
           <button
             type="button"
-            className={`btn ${strokeWidth === 5 ? 'btn-primary' : 'btn-soft'}`}
-            style={{ minHeight: 36, padding: '4px 10px', fontSize: '0.84rem' }}
-            onClick={() => setStrokeWidth(5)}
+            className={`btn ${tool === 'pen' && strokeWidth === 5 ? 'btn-primary' : 'btn-soft'}`}
+            style={compactBtnStyle}
+            onClick={() => {
+              setTool('pen');
+              setStrokeWidth(5);
+            }}
           >
-            Nét mảnh
+            <PenTool size={14} /> Mảnh
           </button>
           <button
             type="button"
-            className={`btn ${strokeWidth === 8 ? 'btn-primary' : 'btn-soft'}`}
-            style={{ minHeight: 36, padding: '4px 10px', fontSize: '0.84rem' }}
-            onClick={() => setStrokeWidth(8)}
+            className={`btn ${tool === 'pen' && strokeWidth === 8 ? 'btn-primary' : 'btn-soft'}`}
+            style={compactBtnStyle}
+            onClick={() => {
+              setTool('pen');
+              setStrokeWidth(8);
+            }}
           >
-            Nét vừa
+            <PenTool size={14} /> Vừa
+          </button>
+          <button
+            type="button"
+            className={`btn ${tool === 'eraser' ? 'btn-primary' : 'btn-soft'}`}
+            style={compactBtnStyle}
+            onClick={() => setTool((t) => (t === 'eraser' ? 'pen' : 'eraser'))}
+            title="Bôi xóa chỗ viết sai"
+          >
+            <Eraser size={14} /> Tẩy
           </button>
         </div>
 
-        <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
+        <div style={{ display: 'flex', gap: 5, alignItems: 'center', flexWrap: 'wrap' }}>
           <button
             type="button"
             className="btn btn-soft"
-            style={{ minHeight: 36, padding: '4px 10px', fontSize: '0.84rem' }}
+            style={compactBtnStyle}
             onClick={undo}
-            disabled={!hasInk}
+            disabled={!strokesRef.current.length}
           >
-            <RotateCcw size={15} /> Hoàn tác
+            <RotateCcw size={14} /> Hoàn tác
           </button>
           <button
             type="button"
             className="btn btn-soft"
-            style={{ minHeight: 36, padding: '4px 10px', fontSize: '0.84rem' }}
+            style={compactBtnStyle}
             onClick={clear}
-            disabled={!hasInk}
+            disabled={!strokesRef.current.length}
           >
-            <Eraser size={15} /> Xóa hết
+            <Trash2 size={14} /> Xóa hết
           </button>
           <button
             type="button"
             className="btn btn-soft"
-            style={{ minHeight: 36, padding: '4px 10px', fontSize: '0.84rem' }}
+            style={compactBtnStyle}
             onClick={() => setIsFullscreen((v) => !v)}
             title={isFullscreen ? 'Thu nhỏ' : 'Mở toàn màn hình (tiện xoay ngang)'}
           >
-            {isFullscreen ? <Minimize2 size={15} /> : <Maximize2 size={15} />}
+            {isFullscreen ? <Minimize2 size={14} /> : <Maximize2 size={14} />}
             {isFullscreen ? 'Thu nhỏ' : 'Toàn màn hình'}
           </button>
           {isFullscreen && onSubmit && (
             <button
               type="button"
               className="btn btn-primary"
-              style={{ minHeight: 36, padding: '4px 12px', fontSize: '0.84rem' }}
+              style={compactBtnStyle}
               onClick={async () => {
                 await onSubmit();
                 setIsFullscreen(false);
@@ -326,16 +323,23 @@ const LiveWriteCanvas = forwardRef(function LiveWriteCanvas(
         </div>
       </div>
 
-      {/* Khung bảng viết rộng ngang */}
+      {/* Khung bảng viết rộng ngang (tự co giãn hết chiều cao còn lại khi Toàn màn hình) */}
       <div
         ref={scrollRef}
         onScroll={syncScrollRatio}
         style={{
           width: '100%',
+          flex: isFullscreen ? 1 : undefined,
+          minHeight: isFullscreen ? 0 : undefined,
+          display: isFullscreen ? 'flex' : 'block',
           overflowX: 'auto',
+          overflowY: 'hidden',
           border: '2px solid var(--border-light)',
-          borderRadius: 14,
-          background: '#ffffff',
+          borderRadius: 12,
+          backgroundColor: '#ffffff',
+          // Đường kẻ ngang mờ kiểu vở viết bằng CSS để Cục tẩy không xóa mất đường kẻ
+          backgroundImage:
+            'linear-gradient(to bottom, transparent 49.5%, rgba(43,91,108,0.12) 49.5%, rgba(43,91,108,0.12) 50.5%, transparent 50.5%), linear-gradient(to bottom, transparent 79.5%, rgba(43,91,108,0.08) 79.5%, rgba(43,91,108,0.08) 80.5%, transparent 80.5%)',
           boxShadow: 'inset 0 1px 4px rgba(0,0,0,0.04)',
         }}
       >
@@ -345,10 +349,12 @@ const LiveWriteCanvas = forwardRef(function LiveWriteCanvas(
           height={CANVAS_HEIGHT}
           style={{
             display: 'block',
-            width: isFullscreen ? '1400px' : '1100px',
-            height: isFullscreen ? '280px' : '220px',
+            width: isFullscreen ? 'auto' : '1100px',
+            height: isFullscreen ? '100%' : '220px',
+            aspectRatio: isFullscreen ? '1400 / 280' : undefined,
             touchAction: 'none',
-            cursor: 'crosshair',
+            cursor: tool === 'eraser' ? 'cell' : 'crosshair',
+            flexShrink: 0,
           }}
           onMouseDown={handleStart}
           onMouseMove={handleMove}
@@ -367,16 +373,17 @@ const LiveWriteCanvas = forwardRef(function LiveWriteCanvas(
           display: 'flex',
           alignItems: 'center',
           gap: 8,
-          marginTop: 8,
-          padding: '4px 8px',
+          marginTop: isFullscreen ? 0 : 8,
+          padding: isFullscreen ? '2px 6px' : '4px 8px',
           background: 'var(--bg-soft)',
           borderRadius: 10,
+          flexShrink: 0,
         }}
       >
         <button
           type="button"
           className="btn btn-soft"
-          style={{ minHeight: 32, padding: '2px 8px' }}
+          style={{ minHeight: isFullscreen ? 28 : 32, padding: '2px 8px' }}
           onClick={() => panBy(-220)}
           aria-label="Kéo bảng sang trái"
         >
@@ -395,16 +402,21 @@ const LiveWriteCanvas = forwardRef(function LiveWriteCanvas(
         <button
           type="button"
           className="btn btn-soft"
-          style={{ minHeight: 32, padding: '2px 8px' }}
+          style={{ minHeight: isFullscreen ? 28 : 32, padding: '2px 8px' }}
           onClick={() => panBy(220)}
           aria-label="Kéo bảng sang phải"
         >
           <ChevronRight size={16} />
         </button>
       </div>
-      <div className="muted" style={{ fontSize: '0.78rem', marginTop: 4, textAlign: 'center' }}>
-        Mẹo: Kéo thanh trượt bên dưới để viết câu dài; bấm <strong>Toàn màn hình</strong> và xoay ngang điện thoại để viết thoải mái hơn.
-      </div>
+
+      {/* Ẩn dòng Mẹo khi ở chế độ Toàn màn hình để nhường tối đa chỗ viết */}
+      {!isFullscreen && (
+        <div className="muted" style={{ fontSize: '0.78rem', marginTop: 4, textAlign: 'center' }}>
+          Mẹo: Kéo thanh trượt bên dưới để viết câu dài; bấm <strong>Toàn màn hình</strong> và xoay
+          ngang điện thoại để viết thoải mái hơn.
+        </div>
+      )}
     </div>
   );
 });

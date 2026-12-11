@@ -37,6 +37,7 @@ export default function VocabCheckPage({ session, initialRoomCode = '', isActive
   const [marks, setMarks] = useState({}); // { [studentId]: 'correct' | 'wrong' }
   const [zoomedIndex, setZoomedIndex] = useState(null);
   const [teacherBusy, setTeacherBusy] = useState(false);
+  const [refreshing, setRefreshing] = useState(false);
   const [teacherError, setTeacherError] = useState('');
   const [copiedLink, setCopiedLink] = useState(false);
 
@@ -446,10 +447,16 @@ export default function VocabCheckPage({ session, initialRoomCode = '', isActive
                       type="button"
                       className="btn btn-soft"
                       style={{ minHeight: 38, padding: '4px 10px', fontSize: '0.85rem' }}
-                      onClick={fetchTeacherState}
-                      title="Làm mới ngay"
+                      onClick={async () => {
+                        setRefreshing(true);
+                        await fetchTeacherState();
+                        setRefreshing(false);
+                      }}
+                      disabled={refreshing}
+                      title="Lấy bài nộp mới nhất ngay lập tức (không cần chờ tự động 2.5 giây)"
                     >
                       <RefreshCw size={15} />
+                      {refreshing ? 'Đang tải...' : 'Cập nhật'}
                     </button>
                     <button
                       type="button"
