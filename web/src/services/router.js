@@ -4,18 +4,19 @@ export function parseHash(hashStr = window.location.hash) {
   const segments = (pathPart || '').split('/').filter(Boolean);
   const params = new URLSearchParams(queryPart || '');
 
-  const nav = ['lessons', 'practice', 'chat', 'notebook'].includes(segments[0])
+  const nav = ['lessons', 'practice', 'vocab-check', 'chat', 'notebook'].includes(segments[0])
     ? segments[0]
     : 'lessons';
 
   const lessonId =
     nav === 'lessons' ? segments[1] || null : params.get('lesson') || null;
   const tab = params.get('tab') || null;
+  const room = params.get('room') || null;
 
-  return { nav, lessonId, tab };
+  return { nav, lessonId, tab, room };
 }
 
-export function buildHash({ nav = 'lessons', lessonId = null, tab = null }) {
+export function buildHash({ nav = 'lessons', lessonId = null, tab = null, room = null }) {
   let path = `#/${nav}`;
   const params = new URLSearchParams();
 
@@ -27,6 +28,10 @@ export function buildHash({ nav = 'lessons', lessonId = null, tab = null }) {
 
   if (tab) {
     params.set('tab', tab);
+  }
+
+  if (room) {
+    params.set('room', room);
   }
 
   const qs = params.toString();

@@ -1,5 +1,13 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowLeft, Bookmark, BookOpen, Gamepad2, LogOut, MessageCircle } from 'lucide-react';
+import {
+  ArrowLeft,
+  Bookmark,
+  BookOpen,
+  Gamepad2,
+  LogOut,
+  MessageCircle,
+  PenLine,
+} from 'lucide-react';
 import courses from './config/courses.json';
 import AuthPage from './pages/AuthPage';
 import HangeulPage from './pages/HangeulPage';
@@ -9,6 +17,7 @@ import ExtensionPage from './pages/ExtensionPage';
 import PracticeHubPage from './pages/PracticeHubPage';
 import NotebookPage from './pages/NotebookPage';
 import ChatPracticePage from './pages/ChatPracticePage';
+import VocabCheckPage from './pages/VocabCheckPage';
 import {
   clearSession,
   getSavedSession,
@@ -28,12 +37,17 @@ export default function App() {
   const activeLessonId = route.lessonId;
   const activeTab = route.tab;
 
-  const navigateTo = (nextNav, nextLessonId = null, nextTab = null) => {
-    const targetHash = buildHash({ nav: nextNav, lessonId: nextLessonId, tab: nextTab });
+  const navigateTo = (nextNav, nextLessonId = null, nextTab = null, nextRoom = null) => {
+    const targetHash = buildHash({
+      nav: nextNav,
+      lessonId: nextLessonId,
+      tab: nextTab,
+      room: nextRoom,
+    });
     if (window.location.hash !== targetHash) {
       window.location.hash = targetHash;
     } else {
-      setRoute({ nav: nextNav, lessonId: nextLessonId, tab: nextTab });
+      setRoute({ nav: nextNav, lessonId: nextLessonId, tab: nextTab, room: nextRoom });
     }
   };
 
@@ -197,6 +211,28 @@ export default function App() {
           </div>
 
           <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
+            <a
+              href={buildHash({ nav: 'vocab-check' })}
+              className="btn"
+              onClick={(e) => {
+                if (isPlainLeftClick(e)) {
+                  e.preventDefault();
+                  navigateTo('vocab-check');
+                }
+              }}
+              style={{
+                minHeight: 36,
+                padding: '4px 10px',
+                background: nav === 'vocab-check' ? '#fff' : 'rgba(255,255,255,0.16)',
+                color: nav === 'vocab-check' ? 'var(--primary)' : '#fff',
+                fontSize: '0.82rem',
+                whiteSpace: 'nowrap',
+              }}
+              title="Kiểm tra từ vựng trực tiếp"
+            >
+              <PenLine size={17} />
+              <span className="header-vocab-label">KT từ vựng</span>
+            </a>
             <button
               type="button"
               className="btn"
@@ -425,6 +461,14 @@ export default function App() {
             onMarkLearnedAndRemove={markLearnedAndRemove}
           />
         )}
+
+        <div style={{ display: nav === 'vocab-check' ? 'block' : 'none' }}>
+          <VocabCheckPage
+            session={session}
+            initialRoomCode={route.room || ''}
+            isActive={nav === 'vocab-check'}
+          />
+        </div>
       </main>
 
       <nav

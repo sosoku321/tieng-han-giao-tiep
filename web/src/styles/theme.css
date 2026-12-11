@@ -129,4 +129,8 @@ img {
     padding: 8px 14px;
     font-size: 0.94rem;
   }
+
+  .header-vocab-label {
+    display: none;
+  }
 }

@@ -70,3 +70,34 @@ export async function submitQuizToSheet({
 export async function sendAiChat({ message, history, topic, curriculumContext }) {
   return postAction({ action: 'aiChat', message, history, topic, curriculumContext });
 }
+
+export async function createLiveRoom() {
+  return postAction({ action: 'createLiveRoom' });
+}
+
+export async function nextLiveRound(roomCode) {
+  return postAction({ action: 'nextLiveRound', roomCode });
+}
+
+export async function submitLiveAnswer({
+  roomCode,
+  studentId,
+  studentName,
+  mode,
+  imageData,
+  textData,
+}) {
+  return postAction({
+    action: 'submitLiveAnswer',
+    roomCode,
+    studentId,
+    studentName,
+    mode,
+    imageData,
+    textData,
+  });
+}
+
+export async function getLiveRoomState({ roomCode, includeSubmissions = false }) {
+  return postAction({ action: 'getLiveRoomState', roomCode, includeSubmissions });
+}
