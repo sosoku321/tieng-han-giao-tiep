@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { RefreshCw } from 'lucide-react';
+import { ArrowLeftRight, RefreshCw } from 'lucide-react';
 import { playKorean } from '../services/audioPlayer';
 
 function shuffle(arr) {
@@ -13,24 +13,44 @@ function shuffle(arr) {
 
 export default function MatchingGame({ words }) {
   const [round, setRound] = useState(0);
+  const [viFirst, setViFirst] = useState(true);
   const [selectedLeft, setSelectedLeft] = useState(null);
   const [matched, setMatched] = useState([]);
   const [wrongPair, setWrongPair] = useState(false);
 
   const pairs = useMemo(() => {
     const pool = shuffle(words).slice(0, 6);
+    const makeItem = (w, isKorean) => ({
+      id: w.korean,
+      text: isKorean ? w.korean : w.meaning,
+      isKorean,
+    });
     return {
-      left: shuffle(pool.map((w) => ({ id: w.korean, text: w.korean }))),
-      right: shuffle(pool.map((w) => ({ id: w.korean, text: w.meaning }))),
+      left: shuffle(pool.map((w) => makeItem(w, !viFirst))),
+      right: shuffle(pool.map((w) => makeItem(w, viFirst))),
     };
-  }, [words, round]);
+  }, [words, round, viFirst]);
 
   if (words.length < 2) {
     return <div className="card">Cần ít nhất 2 từ vựng để chơi Ghép đôi.</div>;
   }
 
+  const resetRound = (nextRound = true) => {
+    setMatched([]);
+    setSelectedLeft(null);
+    setWrongPair(false);
+    if (nextRound) setRound((r) => r + 1);
+  };
+
+  const handleLeftClick = (item) => {
+    if (wrongPair) return;
+    setSelectedLeft(item);
+    if (item.isKorean) playKorean(item.text);
+  };
+
   const handleRightClick = (item) => {
-    if (!selectedLeft || matched.includes(item.id)) return;
+    if (!selectedLeft || matched.includes(item.id) || wrongPair) return;
+    if (item.isKorean) playKorean(item.text);
     if (selectedLeft.id === item.id) {
       setMatched((m) => [...m, item.id]);
       setSelectedLeft(null);
@@ -48,19 +68,30 @@ export default function MatchingGame({ words }) {
 
   return (
     <div className="card">
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
-        <strong>Nối tiếng Hàn với nghĩa đúng ({matched.length}/{pairs.left.length})</strong>
-        <button
-          type="button"
-          className="btn btn-soft"
-          onClick={() => {
-            setMatched([]);
-            setSelectedLeft(null);
-            setRound((r) => r + 1);
-          }}
-        >
-          <RefreshCw size={16} /> Ván mới
-        </button>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginBottom: 12 }}>
+        <strong>
+          Nối {viFirst ? 'nghĩa Việt với tiếng Hàn' : 'tiếng Hàn với nghĩa đúng'} ({matched.length}/{pairs.left.length})
+        </strong>
+        <div style={{ display: 'flex', gap: 8 }}>
+          <button
+            type="button"
+            className="btn btn-soft"
+            title="Đổi chiều ghép đôi"
+            onClick={() => {
+              setViFirst((v) => !v);
+              resetRound(false);
+            }}
+          >
+            <ArrowLeftRight size={16} /> {viFirst ? 'Việt → Hàn' : 'Hàn → Việt'}
+          </button>
+          <button
+            type="button"
+            className="btn btn-soft"
+            onClick={() => resetRound(true)}
+          >
+            <RefreshCw size={16} /> Ván mới
+          </button>
+        </div>
       </div>
 
       {isDone ? (
@@ -71,10 +102,7 @@ export default function MatchingGame({ words }) {
           <button
             type="button"
             className="btn btn-primary"
-            onClick={() => {
-              setMatched([]);
-              setRound((r) => r + 1);
-            }}
+            onClick={() => resetRound(true)}
           >
             Chơi tiếp ván mới
           </button>
@@ -90,18 +118,15 @@ export default function MatchingGame({ words }) {
                   key={item.id}
                   type="button"
                   disabled={isMatched}
-                  className="btn btn-soft kr"
+                  className={`btn btn-soft${item.isKorean ? ' kr' : ''}`}
                   style={{
                     minHeight: 54,
                     opacity: isMatched ? 0.35 : 1,
                     borderColor: isSelected ? (wrongPair ? 'var(--accent-alert)' : 'var(--primary)') : undefined,
                     background: isSelected ? 'var(--bg-mint)' : undefined,
-                    fontSize: '1.05rem',
+                    fontSize: item.isKorean ? '1.05rem' : '0.92rem',
                   }}
-                  onClick={() => {
-                    setSelectedLeft(item);
-                    playKorean(item.text);
-                  }}
+                  onClick={() => handleLeftClick(item)}
                 >
                   {item.text}
                 </button>
@@ -117,11 +142,11 @@ export default function MatchingGame({ words }) {
                   key={item.id}
                   type="button"
                   disabled={isMatched}
-                  className="btn btn-soft"
+                  className={`btn btn-soft${item.isKorean ? ' kr' : ''}`}
                   style={{
                     minHeight: 54,
                     opacity: isMatched ? 0.35 : 1,
-                    fontSize: '0.92rem',
+                    fontSize: item.isKorean ? '1.05rem' : '0.92rem',
                   }}
                   onClick={() => handleRightClick(item)}
                 >
