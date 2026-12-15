@@ -71,6 +71,16 @@ export async function sendAiChat({ message, history, topic, curriculumContext })
   return postAction({ action: 'aiChat', message, history, topic, curriculumContext });
 }
 
+export async function generateSentenceDrill({ grammars, vocabList, allowExtraVocab, recentVietnamese }) {
+  return postAction({
+    action: 'generateSentenceDrill',
+    grammars,
+    vocabList,
+    allowExtraVocab,
+    recentVietnamese,
+  });
+}
+
 export async function createLiveRoom() {
   return postAction({ action: 'createLiveRoom' });
 }

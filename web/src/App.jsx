@@ -4,6 +4,7 @@ import {
   Bookmark,
   BookOpen,
   Gamepad2,
+  Languages,
   LogOut,
   MessageCircle,
   PenLine,
@@ -18,6 +19,7 @@ import PracticeHubPage from './pages/PracticeHubPage';
 import NotebookPage from './pages/NotebookPage';
 import ChatPracticePage from './pages/ChatPracticePage';
 import VocabCheckPage from './pages/VocabCheckPage';
+import TranslateDrillPage from './pages/TranslateDrillPage';
 import {
   clearSession,
   getSavedSession,
@@ -452,6 +454,15 @@ export default function App() {
           />
         )}
 
+        {nav === 'translate' && (
+          <TranslateDrillPage
+            lessonDataMap={lessonDataMap}
+            aiEnabled={session.aiEnabled}
+            reviewSet={reviewSet}
+            onToggleReview={toggleReviewWord}
+          />
+        )}
+
         {nav === 'notebook' && (
           <NotebookPage
             notebookItems={notebookItems}
@@ -480,13 +491,14 @@ export default function App() {
           background: '#fff',
           borderTop: '1px solid var(--border-light)',
           display: 'grid',
-          gridTemplateColumns: 'repeat(4, 1fr)',
+          gridTemplateColumns: 'repeat(5, 1fr)',
           zIndex: 20,
         }}
       >
         {[
           { id: 'lessons', label: 'Bài học', icon: BookOpen },
           { id: 'practice', label: 'Luyện tập', icon: Gamepad2 },
+          { id: 'translate', label: 'Dịch câu', icon: Languages },
           { id: 'chat', label: 'Giao tiếp', icon: MessageCircle },
           { id: 'notebook', label: `Sổ tay (${notebookItems.length})`, icon: Bookmark },
         ].map((item) => {

@@ -4,7 +4,7 @@ export function parseHash(hashStr = window.location.hash) {
   const segments = (pathPart || '').split('/').filter(Boolean);
   const params = new URLSearchParams(queryPart || '');
 
-  const nav = ['lessons', 'practice', 'vocab-check', 'chat', 'notebook'].includes(segments[0])
+  const nav = ['lessons', 'practice', 'translate', 'vocab-check', 'chat', 'notebook'].includes(segments[0])
     ? segments[0]
     : 'lessons';
 

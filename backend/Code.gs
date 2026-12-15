@@ -10,7 +10,7 @@ const VALID_CLASS_CODES = ['SOCAP1', 'SOCAP1_K2', '0512GTSC1'];
 // 2. (Tùy chọn) Dán Gemini API Key miễn phí từ https://aistudio.google.com/
 //    Nếu để trống '', website vẫn dùng được Chế độ Kịch bản chuẩn giáo trình.
 const GEMINI_API_KEY = '';
-const GEMINI_MODEL = 'gemini-2.5-flash';
+const GEMINI_MODEL = 'gemini-3.1-flash-lite';
 // =========================================================
 
 const SHEET_STUDENTS = 'HocVien';
@@ -77,6 +77,7 @@ function doPost(e) {
     if (action === 'saveProgress') return handleSaveProgress_(body);
     if (action === 'submitQuiz') return handleSubmitQuiz_(body);
     if (action === 'aiChat') return handleAiChat_(body);
+    if (action === 'generateSentenceDrill') return handleGenerateSentenceDrill_(body);
     if (action === 'createLiveRoom') return handleCreateLiveRoom_();
     if (action === 'nextLiveRound') return handleNextLiveRound_(body);
     if (action === 'submitLiveAnswer') return handleSubmitLiveAnswer_(body);
@@ -256,6 +257,65 @@ function handleSubmitQuiz_(body) {
   }
 }
 
+function buildGeminiGenerationConfig_(baseConfig, modelName) {
+  const cfg = Object.assign({}, baseConfig || {});
+  const model = String(modelName || GEMINI_MODEL || '').toLowerCase();
+  if (model.indexOf('2.5') !== -1) {
+    cfg.thinkingConfig = { thinkingBudget: 0 };
+  } else if (model.indexOf('3.') !== -1) {
+    cfg.thinkingConfig = { thinkingLevel: 'MINIMAL' };
+  }
+  return cfg;
+}
+
+function callGeminiWithFallback_(systemPrompt, contents, baseConfig) {
+  const candidates = [GEMINI_MODEL, 'gemini-3.1-flash-lite', 'gemini-2.5-flash-lite', 'gemini-2.5-flash'];
+  const modelsToTry = [];
+  candidates.forEach((m) => {
+    const clean = String(m || '').trim();
+    if (clean && modelsToTry.indexOf(clean) === -1) {
+      modelsToTry.push(clean);
+    }
+  });
+
+  let lastStatus = 0;
+  let lastData = {};
+
+  for (let i = 0; i < modelsToTry.length; i += 1) {
+    const modelName = modelsToTry[i];
+    const url =
+      'https://generativelanguage.googleapis.com/v1beta/models/' +
+      modelName +
+      ':generateContent?key=' +
+      encodeURIComponent(GEMINI_API_KEY);
+
+    const res = UrlFetchApp.fetch(url, {
+      method: 'post',
+      contentType: 'application/json',
+      muteHttpExceptions: true,
+      payload: JSON.stringify({
+        systemInstruction: { parts: [{ text: systemPrompt }] },
+        contents,
+        generationConfig: buildGeminiGenerationConfig_(baseConfig, modelName),
+      }),
+    });
+
+    lastStatus = res.getResponseCode();
+    lastData = JSON.parse(res.getContentText() || '{}');
+
+    if (lastStatus === 200 && lastData.candidates && lastData.candidates.length) {
+      return { ok: true, data: lastData, modelUsed: modelName };
+    }
+
+    // Retry with next fallback model only on temporary overload / rate-limit / missing model
+    if (lastStatus !== 503 && lastStatus !== 429 && lastStatus !== 404) {
+      break;
+    }
+  }
+
+  return { ok: false, status: lastStatus, data: lastData };
+}
+
 function handleAiChat_(body) {
   if (!GEMINI_API_KEY) {
     return jsonResponse_({
@@ -288,37 +348,134 @@ function handleAiChat_(body) {
   }));
   contents.push({ role: 'user', parts: [{ text: userMessage }] });
 
-  const url =
-    'https://generativelanguage.googleapis.com/v1beta/models/' +
-    GEMINI_MODEL +
-    ':generateContent?key=' +
-    encodeURIComponent(GEMINI_API_KEY);
-
-  const res = UrlFetchApp.fetch(url, {
-    method: 'post',
-    contentType: 'application/json',
-    muteHttpExceptions: true,
-    payload: JSON.stringify({
-      systemInstruction: { parts: [{ text: systemPrompt }] },
-      contents,
-      generationConfig: {
-        temperature: 0.3,
-        maxOutputTokens: 500,
-        thinkingConfig: { thinkingBudget: 0 },
-      },
-    }),
+  const result = callGeminiWithFallback_(systemPrompt, contents, {
+    temperature: 0.3,
+    maxOutputTokens: 500,
   });
 
-  const data = JSON.parse(res.getContentText() || '{}');
-  if (res.getResponseCode() !== 200 || !data.candidates || !data.candidates.length) {
+  if (!result.ok) {
+    const apiMsg =
+      result.data && result.data.error && result.data.error.message
+        ? result.data.error.message
+        : '';
     return jsonResponse_({
       ok: false,
-      error: 'AI đang bận, bạn thử gửi lại hoặc chuyển sang Chế độ Kịch bản nhé.',
+      error: apiMsg
+        ? 'Lỗi Gemini (' + result.status + '): ' + apiMsg
+        : 'AI đang bận, bạn thử gửi lại hoặc chuyển sang Chế độ Kịch bản nhé.',
     });
   }
 
-  const reply = data.candidates[0].content.parts.map((p) => p.text).join('').trim();
+  const reply = result.data.candidates[0].content.parts.map((p) => p.text).join('').trim();
   return jsonResponse_({ ok: true, reply });
+}
+
+function handleGenerateSentenceDrill_(body) {
+  if (!GEMINI_API_KEY) {
+    return jsonResponse_({
+      ok: false,
+      fallback: true,
+      error: 'Giáo viên chưa gắn Gemini API Key.',
+    });
+  }
+
+  const grammars = Array.isArray(body.grammars) ? body.grammars.slice(0, 20) : [];
+  const vocabList = Array.isArray(body.vocabList) ? body.vocabList.slice(0, 350) : [];
+  const allowExtraVocab = Boolean(body.allowExtraVocab);
+  const recentVietnamese = Array.isArray(body.recentVietnamese) ? body.recentVietnamese.slice(-8) : [];
+
+  if (!grammars.length) {
+    return jsonResponse_({ ok: false, error: 'Chưa chọn ngữ pháp nào.' });
+  }
+
+  const grammarText = grammars
+    .map((g) => '- ' + String(g.pattern || '') + (g.meaning ? ' (' + g.meaning + ')' : ''))
+    .join('\n');
+
+  const vocabText = vocabList
+    .map((v) => String(v.korean || '') + ': ' + String(v.meaning || ''))
+    .join(', ');
+
+  const systemPrompt = [
+    'Bạn là giáo viên tiếng Hàn Sơ cấp 1 đang tạo 1 câu bài tập dịch Việt -> Hàn.',
+    'YÊU CẦU NGỮ PHÁP BẮT BUỘC (TUYỆT ĐỐI CHỈ ĐƯỢC DÙNG các ngữ pháp có trong danh sách sau; KHÔNG ĐƯỢC tự ý thêm bất kỳ ngữ pháp/tiểu từ nào chưa có trong danh sách, ví dụ nếu danh sách không có 은/는, 이/가, 을/를, 에서 thì tuyệt đối KHÔNG dùng các tiểu từ đó):',
+    grammarText,
+    '',
+    'PHẠM VI TỪ VỰNG ĐƯỢC PHÉP:',
+    vocabText || '(Không có từ vựng trong bài)',
+    '',
+    allowExtraVocab
+      ? 'TUỲ CHỌN TỪ MỚI: Được phép dùng thêm 1-2 từ vựng Sơ cấp 1 phổ biến ngoài danh sách trên nếu cần, NHƯNG BẮT BUỘC liệt kê đầy đủ các từ ngoài danh sách đó vào mảng "extraVocab" ở DẠNG NGUYÊN THỂ (ví dụ động từ/tính từ để dạng -다 như 마시다, 사다, 좋다).'
+      : 'TUỲ CHỌN TỪ MỚI: KHÔNG ĐƯỢC dùng từ vựng ngoài danh sách trên (trừ đại từ cơ bản như 저, 이것, 여기). Mảng "extraVocab" phải để rỗng [].',
+    '',
+    'QUY TẮC TIẾNG HÀN:',
+    '- Chỉ dùng đuôi câu trang trọng lịch sự Sơ cấp 1: -(스)ㅂ니다, -(스)ㅂ니까?, 입니다/입니까?, -(으)십시오, -(으)ㅂ시다. Tuyệt đối không dùng -아/어요 hay ngữ pháp trung cấp.',
+    '- Câu tiếng Việt phải tự nhiên, rõ nghĩa, KHÔNG ghi đáp án tiếng Hàn hay tên ngữ pháp vào trong câu tiếng Việt.',
+    recentVietnamese.length
+      ? '- Tránh lặp lại các câu tiếng Việt sau: ' + recentVietnamese.join(' | ')
+      : '',
+    '',
+    'Trả về DUY NHẤT 1 object JSON hợp lệ có cấu trúc:',
+    '{',
+    '  "vietnamese": "Câu tiếng Việt để học viên dịch",',
+    '  "korean": "Câu đáp án tiếng Hàn chuẩn",',
+    '  "extraVocab": [{"korean": "từ nguyên thể", "meaning": "nghĩa tiếng Việt"}],',
+    '  "grammarPatterns": ["Tên mẫu ngữ pháp đã áp dụng"],',
+    '  "explanation": "Giải thích ngắn gọn cách chia đuôi câu / chọn tiểu từ (1-2 câu tiếng Việt)",',
+    '  "alternatives": ["Cách nói đúng khác nếu có"]',
+    '}',
+  ]
+    .filter(Boolean)
+    .join('\n');
+
+  const result = callGeminiWithFallback_(
+    systemPrompt,
+    [{ role: 'user', parts: [{ text: 'Hãy tạo 1 câu luyện dịch mới ngay bây giờ.' }] }],
+    {
+      temperature: 0.7,
+      maxOutputTokens: 600,
+      responseMimeType: 'application/json',
+    }
+  );
+
+  if (!result.ok) {
+    const apiMsg =
+      result.data && result.data.error && result.data.error.message
+        ? result.data.error.message
+        : '';
+    return jsonResponse_({
+      ok: false,
+      error: apiMsg
+        ? 'Lỗi Gemini (' + result.status + '): ' + apiMsg
+        : 'AI đang bận, bạn hãy dùng tiếp câu từ ngân hàng hoặc thử lại sau nhé.',
+    });
+  }
+
+  let rawText = result.data.candidates[0].content.parts.map((p) => p.text).join('').trim();
+  rawText = rawText.replace(/^```json\s*/i, '').replace(/^```\s*/i, '').replace(/```$/i, '').trim();
+
+  try {
+    const parsed = JSON.parse(rawText);
+    if (!parsed || !parsed.vietnamese || !parsed.korean) {
+      throw new Error('Thiếu trường bắt buộc');
+    }
+    return jsonResponse_({
+      ok: true,
+      drill: {
+        vietnamese: String(parsed.vietnamese).trim(),
+        korean: String(parsed.korean).trim(),
+        extraVocab: Array.isArray(parsed.extraVocab) ? parsed.extraVocab : [],
+        grammarPatterns: Array.isArray(parsed.grammarPatterns) ? parsed.grammarPatterns : [],
+        explanation: String(parsed.explanation || '').trim(),
+        alternatives: Array.isArray(parsed.alternatives) ? parsed.alternatives : [],
+      },
+    });
+  } catch (parseErr) {
+    return jsonResponse_({
+      ok: false,
+      error: 'AI trả về định dạng chưa chuẩn, vui lòng bấm tạo lại.',
+    });
+  }
 }
 
 // ================= KIỂM TRA TỪ VỰNG TRỰC TIẾP (CACHESERVICE - KHÔNG GHI SHEET) =================
