@@ -163,983 +163,58 @@
   ],
   "sentences": [
     {
-      "id": "td_001",
       "grammarIds": [
-        "ch1_s_mnikka",
-        "ch4_eul_reul"
+        "ch1_s_mnida"
       ],
       "minVocabOrder": 1,
       "hasExtraVocab": false,
-      "vietnamese": "Bạn đọc sách phải không?",
-      "korean": "책을 읽습니까?",
+      "vietnamese": "Tôi đi.",
+      "korean": "갑니다.",
       "extraVocab": [],
-      "explanation": "Động từ 읽다 có patchim ㄱ nên gắn -습니까? thành 읽습니까?. Danh từ 책 có patchim nên dùng tân ngữ 을.",
-      "alternatives": [
-        "당신은 책을 읽습니까?"
-      ]
+      "explanation": "Động từ 가다 chia đuôi trần thuật trang trọng thành 갑니다.",
+      "alternatives": [],
+      "id": "td_001"
     },
     {
-      "id": "td_002",
       "grammarIds": [
-        "ch1_s_mnikka",
-        "ch2_eun_neun"
+        "ch1_s_mnikka"
       ],
       "minVocabOrder": 1,
       "hasExtraVocab": false,
-      "vietnamese": "Bạn có đi không?",
+      "vietnamese": "Bạn đi phải không?",
       "korean": "갑니까?",
       "extraVocab": [],
-      "explanation": "Động từ 가다 không có patchim nên gắn -ㅂ니까? thành 갑니까?.",
-      "alternatives": [
-        "친구는 갑니까?"
-      ]
+      "explanation": "Động từ 가다 chia đuôi câu hỏi trang trọng thành 갑니까?.",
+      "alternatives": [],
+      "id": "td_002"
     },
     {
-      "id": "td_003",
       "grammarIds": [
-        "ch1_s_mnikka",
-        "ch4_eul_reul"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": true,
-      "vietnamese": "Bạn có uống cà phê không?",
-      "korean": "커피를 마십니까?",
-      "extraVocab": [
-        {
-          "korean": "커피",
-          "meaning": "cà phê"
-        },
-        {
-          "korean": "마시다",
-          "meaning": "uống"
-        }
-      ],
-      "explanation": "마시다 không có patchim nên gắn -ㅂ니까? thành 마십니까?. 커피 không có patchim nên dùng 를.",
-      "alternatives": []
-    },
-    {
-      "id": "td_004",
-      "grammarIds": [
-        "ch1_s_mnida",
-        "ch2_eun_neun",
-        "ch4_eul_reul"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Tôi học bài.",
-      "korean": "저는 공부합니다.",
-      "extraVocab": [],
-      "explanation": "공부하다 không có patchim nên gắn -ㅂ니다 thành 공부합니다. Chủ ngữ 저 đi với trợ từ chủ đề 는.",
-      "alternatives": [
-        "공부합니다."
-      ]
-    },
-    {
-      "id": "td_005",
-      "grammarIds": [
-        "ch1_s_mnida",
-        "ch2_eun_neun",
-        "ch4_eul_reul"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Tôi gặp bạn bè.",
-      "korean": "저는 친구를 만납니다.",
-      "extraVocab": [],
-      "explanation": "만나다 không có patchim nên chia thành 만납니다. 친구 không có patchim nên dùng tân ngữ 를.",
-      "alternatives": [
-        "친구를 만납니다."
-      ]
-    },
-    {
-      "id": "td_006",
-      "grammarIds": [
-        "ch1_s_mnida",
-        "ch2_eun_neun",
-        "ch4_eul_reul"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": true,
-      "vietnamese": "Tôi thích âm nhạc.",
-      "korean": "저는 음악을 좋아합니다.",
-      "extraVocab": [
-        {
-          "korean": "음악",
-          "meaning": "âm nhạc"
-        },
-        {
-          "korean": "좋아하다",
-          "meaning": "thích"
-        }
-      ],
-      "explanation": "좋아하다 không có patchim nên chia thành 좋아합니다. 음악 có patchim nên dùng 을.",
-      "alternatives": [
-        "음악을 좋아합니다."
-      ]
-    },
-    {
-      "id": "td_007",
-      "grammarIds": [
-        "ch1_imnida",
-        "ch2_eun_neun"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Tôi là học sinh.",
-      "korean": "저는 학생입니다.",
-      "extraVocab": [],
-      "explanation": "Danh từ 학생 đi với 입니다 để giới thiệu nghề nghiệp/vai trò một cách trang trọng.",
-      "alternatives": [
-        "학생입니다."
-      ]
-    },
-    {
-      "id": "td_008",
-      "grammarIds": [
-        "ch1_imnida",
-        "ch2_eun_neun"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Đây là từ điển phải không?",
-      "korean": "이것은 사전입니까?",
-      "extraVocab": [],
-      "explanation": "Dùng 입니까? để hỏi 'có phải là ... không?'.",
-      "alternatives": [
-        "사전입니까?"
-      ]
-    },
-    {
-      "id": "td_009",
-      "grammarIds": [
-        "ch1_imnida",
-        "ch2_eun_neun"
-      ],
-      "minVocabOrder": 2,
-      "hasExtraVocab": false,
-      "vietnamese": "Tôi là người Việt Nam.",
-      "korean": "저는 베트남 사람입니다.",
-      "extraVocab": [],
-      "explanation": "베트남 사람 (người Việt Nam) + 입니다.",
-      "alternatives": [
-        "베트남 사람입니다."
-      ]
-    },
-    {
-      "id": "td_010",
-      "grammarIds": [
-        "ch1_imnida",
-        "ch2_eun_neun"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": true,
-      "vietnamese": "Cái này là điện thoại di động.",
-      "korean": "이것은 휴대폰입니다.",
-      "extraVocab": [
-        {
-          "korean": "휴대폰",
-          "meaning": "điện thoại di động"
-        }
-      ],
-      "explanation": "이것 (cái này) có patchim nên đi với 은, 휴대폰 đi với 입니다.",
-      "alternatives": [
-        "이것은 핸드폰입니다."
-      ]
-    },
-    {
-      "id": "td_011",
-      "grammarIds": [
-        "ch2_eun_neun",
-        "ch1_imnida"
-      ],
-      "minVocabOrder": 2,
-      "hasExtraVocab": false,
-      "vietnamese": "Thầy giáo là người Hàn Quốc.",
-      "korean": "선생님은 한국 사람입니다.",
-      "extraVocab": [],
-      "explanation": "선생님 có patchim ㅁ nên đi với trợ từ chủ đề 은.",
-      "alternatives": [
-        "선생님께서는 한국 분입니다."
-      ]
-    },
-    {
-      "id": "td_012",
-      "grammarIds": [
-        "ch2_eun_neun",
-        "ch3_i_ga",
-        "ch4_eseo",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": true,
-      "vietnamese": "Hôm nay tôi nghỉ ngơi ở nhà.",
-      "korean": "오늘은 제가 집에서 쉽니다.",
-      "extraVocab": [
-        {
-          "korean": "오늘",
-          "meaning": "hôm nay"
-        },
-        {
-          "korean": "집",
-          "meaning": "nhà"
-        },
-        {
-          "korean": "쉬다",
-          "meaning": "nghỉ ngơi"
-        }
-      ],
-      "explanation": "오늘 có patchim ㄹ nên gắn 은 để nhấn mạnh chủ đề thời gian 'Hôm nay'.",
-      "alternatives": [
-        "오늘 저는 집에서 쉽니다."
-      ]
-    },
-    {
-      "id": "td_013",
-      "grammarIds": [
-        "ch2_eusi",
-        "ch4_eul_reul",
-        "ch1_s_mnikka"
-      ],
-      "minVocabOrder": 2,
-      "hasExtraVocab": false,
-      "vietnamese": "Giáo viên có đọc sách không?",
-      "korean": "선생님께서 책을 읽으십니까?",
-      "extraVocab": [],
-      "explanation": "읽다 có patchim nên gắn -으시- thành 읽으시-, rồi chia đuôi hỏi -ㅂ니까? thành 읽으십니까?.",
-      "alternatives": [
-        "선생님은 책을 읽으십니까?"
-      ]
-    },
-    {
-      "id": "td_014",
-      "grammarIds": [
-        "ch2_eusi",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 2,
-      "hasExtraVocab": false,
-      "vietnamese": "Giáo viên đang đi đến trường học.",
-      "korean": "선생님께서 학교에 가십니다.",
-      "extraVocab": [],
-      "explanation": "가다 không có patchim nên gắn -시- thành 가시-, chia -ㅂ니다 thành 가십니다.",
-      "alternatives": [
-        "선생님은 학교에 가십니다."
-      ]
-    },
-    {
-      "id": "td_015",
-      "grammarIds": [
-        "ch2_eusi",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": true,
-      "vietnamese": "Bố tôi ngủ.",
-      "korean": "아버지께서 주무십니다.",
-      "extraVocab": [
-        {
-          "korean": "아버지",
-          "meaning": "bố"
-        },
-        {
-          "korean": "자다",
-          "meaning": "ngủ (kính ngữ: 주무시다)"
-        }
-      ],
-      "explanation": "Động từ 자다 (ngủ) có dạng kính ngữ đặc biệt là 주무시다, chia -ㅂ니다 thành 주무십니다.",
-      "alternatives": [
-        "아버지는 주무십니다."
-      ]
-    },
-    {
-      "id": "td_016",
-      "grammarIds": [
-        "ch2_eusipsio",
-        "ch4_eul_reul"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Xin hãy đọc sách.",
-      "korean": "책을 읽으십시오.",
-      "extraVocab": [],
-      "explanation": "읽다 có patchim nên gắn -으십시오 thành 읽으십시오.",
-      "alternatives": [
-        "책 읽으십시오."
-      ]
-    },
-    {
-      "id": "td_017",
-      "grammarIds": [
-        "ch2_eusipsio",
-        "ch4_eul_reul"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Xin mời viết tên.",
-      "korean": "이름을 쓰십시오.",
-      "extraVocab": [],
-      "explanation": "쓰다 không có patchim nên gắn -십시오 thành 쓰십시오.",
-      "alternatives": []
-    },
-    {
-      "id": "td_018",
-      "grammarIds": [
-        "ch2_eusipsio"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": true,
-      "vietnamese": "Xin mời ngồi xuống ghế.",
-      "korean": "의자에 앉으십시오.",
-      "extraVocab": [
-        {
-          "korean": "앉다",
-          "meaning": "ngồi"
-        }
-      ],
-      "explanation": "앉다 có patchim nên gắn -으십시오 thành 앉으십시오.",
-      "alternatives": [
-        "여기에 앉으십시오."
-      ]
-    },
-    {
-      "id": "td_019",
-      "grammarIds": [
-        "ch3_i_ga",
         "ch1_s_mnida"
       ],
       "minVocabOrder": 1,
       "hasExtraVocab": false,
-      "vietnamese": "Có quyển sách.",
-      "korean": "책이 있습니다.",
+      "vietnamese": "Tôi đến.",
+      "korean": "옵니다.",
       "extraVocab": [],
-      "explanation": "책 có patchim nên đi với chủ ngữ 이, kết hợp với 있습니다 (có).",
-      "alternatives": []
+      "explanation": "Động từ 오다 chia đuôi trần thuật trang trọng thành 옵니다.",
+      "alternatives": [],
+      "id": "td_003"
     },
     {
-      "id": "td_020",
       "grammarIds": [
-        "ch3_i_ga",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 3,
-      "hasExtraVocab": false,
-      "vietnamese": "Trường học rộng.",
-      "korean": "학교가 넓습니다.",
-      "extraVocab": [],
-      "explanation": "학교 không có patchim nên dùng 가. Tính từ 넓다 có patchim ㄼ nên chia -습니다 thành 넓습니다.",
-      "alternatives": [
-        "학교는 넓습니다."
-      ]
-    },
-    {
-      "id": "td_021",
-      "grammarIds": [
-        "ch3_i_ga",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": true,
-      "vietnamese": "Thời tiết hôm nay tốt.",
-      "korean": "오늘 날씨가 좋습니다.",
-      "extraVocab": [
-        {
-          "korean": "오늘",
-          "meaning": "hôm nay"
-        },
-        {
-          "korean": "날씨",
-          "meaning": "thời tiết"
-        },
-        {
-          "korean": "좋다",
-          "meaning": "tốt"
-        }
-      ],
-      "explanation": "날씨 không có patchim nên dùng 가. 좋다 có patchim ㅎ nên gắn -습니다 thành 좋습니다.",
-      "alternatives": [
-        "오늘은 날씨가 좋습니다."
-      ]
-    },
-    {
-      "id": "td_022",
-      "grammarIds": [
-        "ch3_e_itda",
-        "ch3_i_ga"
-      ],
-      "minVocabOrder": 3,
-      "hasExtraVocab": false,
-      "vietnamese": "Thư viện ở đằng kia.",
-      "korean": "도서관이 저기에 있습니다.",
-      "extraVocab": [],
-      "explanation": "저기 (đằng kia) là nơi chốn nên gắn 에 + 있습니다.",
-      "alternatives": [
-        "도서관은 저기에 있습니다."
-      ]
-    },
-    {
-      "id": "td_023",
-      "grammarIds": [
-        "ch3_e_itda",
-        "ch3_i_ga"
-      ],
-      "minVocabOrder": 3,
-      "hasExtraVocab": false,
-      "vietnamese": "Không có cặp sách ở trên bàn.",
-      "korean": "책상 위에 가방이 없습니다.",
-      "extraVocab": [],
-      "explanation": "책상 위 (trên bàn) gắn 에 chỉ vị trí tồn tại, không có dùng 없습니다.",
-      "alternatives": [
-        "가방이 책상 위에 없습니다."
-      ]
-    },
-    {
-      "id": "td_024",
-      "grammarIds": [
-        "ch3_e_itda",
-        "ch3_i_ga"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": true,
-      "vietnamese": "Bệnh viện ở bên cạnh ngân hàng.",
-      "korean": "병원이 은행 옆에 있습니다.",
-      "extraVocab": [
-        {
-          "korean": "병원",
-          "meaning": "bệnh viện"
-        },
-        {
-          "korean": "은행",
-          "meaning": "ngân hàng"
-        },
-        {
-          "korean": "옆",
-          "meaning": "bên cạnh"
-        }
-      ],
-      "explanation": "은행 옆 (bên cạnh ngân hàng) + 에 있습니다.",
-      "alternatives": [
-        "병원은 은행 옆에 있습니다."
-      ]
-    },
-    {
-      "id": "td_025",
-      "grammarIds": [
-        "ch3_eupsida"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Chúng ta cùng đi nhé.",
-      "korean": "같이 갑시다.",
-      "extraVocab": [],
-      "explanation": "가다 không có patchim nên gắn -ㅂ시다 thành 갑시다.",
-      "alternatives": [
-        "우리 같이 갑시다."
-      ]
-    },
-    {
-      "id": "td_026",
-      "grammarIds": [
-        "ch3_eupsida",
-        "ch4_eul_reul"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Chúng ta cùng ăn cơm nhé.",
-      "korean": "밥을 먹읍시다.",
-      "extraVocab": [],
-      "explanation": "먹다 có patchim ㄱ nên gắn -읍시다 thành 먹읍시다.",
-      "alternatives": [
-        "같이 밥을 먹읍시다."
-      ]
-    },
-    {
-      "id": "td_027",
-      "grammarIds": [
-        "ch3_eupsida",
-        "ch4_eul_reul"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": true,
-      "vietnamese": "Chúng ta cùng uống trà nhé.",
-      "korean": "차를 마십시다.",
-      "extraVocab": [
-        {
-          "korean": "차",
-          "meaning": "trà"
-        },
-        {
-          "korean": "마시다",
-          "meaning": "uống"
-        }
-      ],
-      "explanation": "마시다 không có patchim nên gắn -ㅂ시다 thành 마십시다.",
-      "alternatives": [
-        "우리 같이 차를 마십시다."
-      ]
-    },
-    {
-      "id": "td_028",
-      "grammarIds": [
-        "ch4_eul_reul",
-        "ch1_s_mnida",
-        "ch2_eun_neun"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Tôi học tiếng Hàn.",
-      "korean": "저는 한국어를 배웁니다.",
-      "extraVocab": [],
-      "explanation": "한국어 không có patchim nên dùng tân ngữ 를. 배우다 chia -ㅂ니다 thành 배웁니다.",
-      "alternatives": [
-        "한국어를 공부합니다."
-      ]
-    },
-    {
-      "id": "td_029",
-      "grammarIds": [
-        "ch3_i_ga",
-        "ch4_eul_reul",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 4,
-      "hasExtraVocab": false,
-      "vietnamese": "Em trai xem phim.",
-      "korean": "남동생이 영화를 봅니다.",
-      "extraVocab": [],
-      "explanation": "영화 không có patchim nên dùng 를. 보다 chia -ㅂ니다 thành 봅니다.",
-      "alternatives": [
-        "남동생은 영화를 봅니다."
-      ]
-    },
-    {
-      "id": "td_030",
-      "grammarIds": [
-        "ch2_eun_neun",
-        "ch4_eul_reul",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": true,
-      "vietnamese": "Tôi mua bánh mì.",
-      "korean": "저는 빵을 삽니다.",
-      "extraVocab": [
-        {
-          "korean": "빵",
-          "meaning": "bánh mì"
-        },
-        {
-          "korean": "사다",
-          "meaning": "mua"
-        }
-      ],
-      "explanation": "빵 có patchim ㅇ nên dùng 을. 사다 không có patchim nên chia thành 삽니다.",
-      "alternatives": [
-        "빵을 삽니다."
-      ]
-    },
-    {
-      "id": "td_031",
-      "grammarIds": [
-        "ch2_eun_neun",
-        "ch4_eseo",
-        "ch4_eul_reul",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 3,
-      "hasExtraVocab": false,
-      "vietnamese": "Tôi đọc sách ở thư viện.",
-      "korean": "저는 도서관에서 책을 읽습니다.",
-      "extraVocab": [],
-      "explanation": "도서관 là nơi diễn ra hành động đọc sách nên dùng trợ từ 에서 (không dùng 에).",
-      "alternatives": [
-        "도서관에서 책을 읽습니다."
-      ]
-    },
-    {
-      "id": "td_032",
-      "grammarIds": [
-        "ch3_i_ga",
-        "ch4_eseo",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 3,
-      "hasExtraVocab": false,
-      "vietnamese": "Bạn bè tập thể dục ở công viên.",
-      "korean": "친구가 공원에서 운동합니다.",
-      "extraVocab": [],
-      "explanation": "공원 (công viên) là nơi diễn ra hành động 운동하다 nên dùng 에서.",
-      "alternatives": [
-        "친구는 공원에서 운동합니다."
-      ]
-    },
-    {
-      "id": "td_033",
-      "grammarIds": [
-        "ch2_eun_neun",
-        "ch4_eseo",
-        "ch4_eul_reul",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": true,
-      "vietnamese": "Tôi mua táo ở siêu thị.",
-      "korean": "저는 마트에서 사과를 삽니다.",
-      "extraVocab": [
-        {
-          "korean": "마트",
-          "meaning": "siêu thị"
-        },
-        {
-          "korean": "사과",
-          "meaning": "quả táo"
-        },
-        {
-          "korean": "사다",
-          "meaning": "mua"
-        }
-      ],
-      "explanation": "마트 là nơi diễn ra hành động mua sắm nên gắn 에서. 사과 không có patchim nên dùng 를.",
-      "alternatives": [
-        "마트에서 사과를 삽니다."
-      ]
-    },
-    {
-      "id": "td_034",
-      "grammarIds": [
-        "ch4_wh",
-        "ch3_i_ga",
-        "ch1_imnida"
-      ],
-      "minVocabOrder": 4,
-      "hasExtraVocab": false,
-      "vietnamese": "Vị này là ai vậy?",
-      "korean": "이분이 누구입니까?",
-      "extraVocab": [],
-      "explanation": "누구 (ai) kết hợp với 입니까? để hỏi một cách kính trọng về người.",
-      "alternatives": [
-        "이 사람은 누구입니까?"
-      ]
-    },
-    {
-      "id": "td_035",
-      "grammarIds": [
-        "ch4_wh",
         "ch1_s_mnikka"
       ],
       "minVocabOrder": 1,
       "hasExtraVocab": false,
-      "vietnamese": "Bạn đi đâu vậy?",
-      "korean": "어디에 갑니까?",
+      "vietnamese": "Bạn đến phải không?",
+      "korean": "옵니까?",
       "extraVocab": [],
-      "explanation": "어디 (ở đâu) + 에 (hướng đến) + 갑니까?.",
-      "alternatives": [
-        "어디 갑니까?"
-      ]
+      "explanation": "Động từ 오다 chia đuôi câu hỏi trang trọng thành 옵니까?.",
+      "alternatives": [],
+      "id": "td_004"
     },
     {
-      "id": "td_036",
-      "grammarIds": [
-        "ch4_wh",
-        "ch4_eul_reul",
-        "ch1_s_mnikka"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": true,
-      "vietnamese": "Bạn ăn món gì vậy?",
-      "korean": "무엇을 먹습니까?",
-      "extraVocab": [
-        {
-          "korean": "무엇",
-          "meaning": "cái gì"
-        }
-      ],
-      "explanation": "무엇 (cái gì) có patchim nên gắn 을, kết hợp 먹습니까?.",
-      "alternatives": [
-        "뭐 먹습니까?"
-      ]
-    },
-    {
-      "id": "td_037",
-      "grammarIds": [
-        "ext_animnida",
-        "ch2_eun_neun"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Tôi không phải là giáo viên.",
-      "korean": "저는 선생님이 아닙니다.",
-      "extraVocab": [],
-      "explanation": "선생님 có patchim nên gắn 이 + 아닙니다 (không phải là).",
-      "alternatives": [
-        "선생님이 아닙니다."
-      ]
-    },
-    {
-      "id": "td_038",
-      "grammarIds": [
-        "ext_animnida",
-        "ch2_eun_neun"
-      ],
-      "minVocabOrder": 2,
-      "hasExtraVocab": false,
-      "vietnamese": "Bạn tôi không phải là bác sĩ.",
-      "korean": "제 친구는 의사가 아닙니다.",
-      "extraVocab": [],
-      "explanation": "의사 không có patchim nên gắn 가 + 아닙니다.",
-      "alternatives": [
-        "친구는 의사가 아닙니다."
-      ]
-    },
-    {
-      "id": "td_039",
-      "grammarIds": [
-        "ext_an",
-        "ch1_s_mnida",
-        "ch2_eun_neun"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Tôi không đi.",
-      "korean": "저는 안 갑니다.",
-      "extraVocab": [],
-      "explanation": "Đặt 안 ngay trước động từ ngắn (가다) để phủ định: 안 갑니다.",
-      "alternatives": [
-        "안 갑니다."
-      ]
-    },
-    {
-      "id": "td_040",
-      "grammarIds": [
-        "ext_an",
-        "ch2_eun_neun",
-        "ch4_eul_reul",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Tôi không học bài.",
-      "korean": "저는 공부를 안 합니다.",
-      "extraVocab": [],
-      "explanation": "Với động từ dạng N+하다 như 공부하다, đặt 안 vào giữa danh từ và 하다: 공부를 안 합니다.",
-      "alternatives": [
-        "공부 안 합니다."
-      ]
-    },
-    {
-      "id": "td_041",
-      "grammarIds": [
-        "ext_wagwa",
-        "ch3_i_ga"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Có sách và từ điển.",
-      "korean": "책과 사전이 있습니다.",
-      "extraVocab": [],
-      "explanation": "책 có patchim ㄱ nên nối bằng 과 (thay vì 와).",
-      "alternatives": [
-        "사전과 책이 있습니다."
-      ]
-    },
-    {
-      "id": "td_042",
-      "grammarIds": [
-        "ext_wagwa",
-        "ch2_eun_neun",
-        "ch4_eul_reul",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": true,
-      "vietnamese": "Tôi uống cà phê và sữa.",
-      "korean": "저는 커피와 우유를 마십니다.",
-      "extraVocab": [
-        {
-          "korean": "커피",
-          "meaning": "cà phê"
-        },
-        {
-          "korean": "우유",
-          "meaning": "sữa"
-        },
-        {
-          "korean": "마시다",
-          "meaning": "uống"
-        }
-      ],
-      "explanation": "커피 không có patchim nên nối bằng 와.",
-      "alternatives": [
-        "커피와 우유를 마십니다."
-      ]
-    },
-    {
-      "id": "td_043",
-      "grammarIds": [
-        "ext_do",
-        "ch1_imnida"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Tôi cũng là học sinh.",
-      "korean": "저도 학생입니다.",
-      "extraVocab": [],
-      "explanation": "Trợ từ 도 (cũng) gắn trực tiếp sau danh từ (thay thế cho 은/는 hoặc 이/가).",
-      "alternatives": []
-    },
-    {
-      "id": "td_044",
-      "grammarIds": [
-        "ext_do",
-        "ch4_eul_reul",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": true,
-      "vietnamese": "Em trai cũng thích táo.",
-      "korean": "남동생도 사과를 좋아합니다.",
-      "extraVocab": [
-        {
-          "korean": "남동생",
-          "meaning": "em trai"
-        },
-        {
-          "korean": "사과",
-          "meaning": "quả táo"
-        },
-        {
-          "korean": "좋아하다",
-          "meaning": "thích"
-        }
-      ],
-      "explanation": "남동생 + 도 (cũng) thay cho trợ từ chủ ngữ.",
-      "alternatives": []
-    },
-    {
-      "id": "td_045",
-      "grammarIds": [
-        "ext_ui",
-        "ch2_eun_neun",
-        "ch1_imnida"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Đây là cặp sách của bạn bè.",
-      "korean": "이것은 친구의 가방입니다.",
-      "extraVocab": [],
-      "explanation": "친구의 가방 nghĩa là 'cặp sách của bạn bè' (Sở hữu đứng trước danh từ được sở hữu).",
-      "alternatives": [
-        "친구의 가방입니다."
-      ]
-    },
-    {
-      "id": "td_046",
-      "grammarIds": [
-        "ext_geurigo_hajiman",
-        "ch1_imnida",
-        "ch3_i_ga"
-      ],
-      "minVocabOrder": 3,
-      "hasExtraVocab": false,
-      "vietnamese": "Trường học rộng. Nhưng thư viện nhỏ.",
-      "korean": "학교가 넓습니다. 하지만 도서관이 작습니다.",
-      "extraVocab": [],
-      "explanation": "Dùng 하지만 để nối hai vế câu mang nghĩa tương phản (rộng - nhưng - nhỏ).",
-      "alternatives": [
-        "학교는 넓습니다. 하지만 도서관은 작습니다."
-      ]
-    },
-    {
-      "id": "td_047",
-      "grammarIds": [
-        "ext_geurigo_hajiman",
-        "ch2_eun_neun",
-        "ch4_eul_reul",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": true,
-      "vietnamese": "Tôi ăn cơm. Và tôi uống trà.",
-      "korean": "저는 밥을 먹습니다. 그리고 차를 마십니다.",
-      "extraVocab": [
-        {
-          "korean": "밥",
-          "meaning": "cơm"
-        },
-        {
-          "korean": "차",
-          "meaning": "trà"
-        },
-        {
-          "korean": "마시다",
-          "meaning": "uống"
-        }
-      ],
-      "explanation": "Dùng 그리고 để nối hai hành động xảy ra tiếp nối hoặc bổ sung cho nhau.",
-      "alternatives": [
-        "밥을 먹습니다. 그리고 차를 마십니다."
-      ]
-    },
-    {
-      "id": "td_048",
-      "grammarIds": [
-        "ext_nugu_n",
-        "ch2_eun_neun",
-        "ch1_imnida"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Đây là sách của ai vậy?",
-      "korean": "이것은 누구 책입니까?",
-      "extraVocab": [],
-      "explanation": "누구 + Danh từ (책) dùng để hỏi trực tiếp 'sách của ai'.",
-      "alternatives": [
-        "이것은 누구의 책입니까?"
-      ]
-    },
-    {
-      "id": "td_049",
-      "grammarIds": [
-        "ext_lang",
-        "ext_wagwa",
-        "ch2_eun_neun",
-        "ch4_eul_reul",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 2,
-      "hasExtraVocab": false,
-      "vietnamese": "Tôi học tiếng Hàn và tiếng Anh.",
-      "korean": "저는 한국어와 영어를 배웁니다.",
-      "extraVocab": [],
-      "explanation": "Tên nước + 어 tạo thành ngôn ngữ (한국어: tiếng Hàn, 영어: tiếng Anh).",
-      "alternatives": [
-        "한국어하고 영어를 배웁니다."
-      ]
-    },
-    {
-      "id": "td_050",
-      "grammarIds": [
-        "ext_lang",
-        "ch2_eun_neun",
-        "ch4_eul_reul",
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 2,
-      "hasExtraVocab": true,
-      "vietnamese": "Bạn tôi nói tiếng Việt giỏi.",
-      "korean": "제 친구는 베트남어를 잘합니다.",
-      "extraVocab": [
-        {
-          "korean": "잘하다",
-          "meaning": "làm giỏi"
-        }
-      ],
-      "explanation": "베트남 + 어 = 베트남어 (tiếng Việt). 잘하다 chia thành 잘합니다.",
-      "alternatives": [
-        "친구가 베트남어를 잘합니다."
-      ]
-    },
-    {
-      "id": "td_051",
       "grammarIds": [
         "ch1_s_mnida"
       ],
@@ -1148,37 +223,11 @@
       "vietnamese": "Tôi học bài.",
       "korean": "공부합니다.",
       "extraVocab": [],
-      "explanation": "Động từ 공부하다 không có patchim nên gắn -ㅂ니다 thành 공부합니다. Có thể lược bỏ chủ ngữ khi ngữ cảnh đã rõ.",
-      "alternatives": []
+      "explanation": "Động từ 공부하다 chia đuôi trần thuật trang trọng thành 공부합니다.",
+      "alternatives": [],
+      "id": "td_005"
     },
     {
-      "id": "td_052",
-      "grammarIds": [
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Tôi tập thể dục.",
-      "korean": "운동합니다.",
-      "extraVocab": [],
-      "explanation": "운동하다 không có patchim nên gắn -ㅂ니다 thành 운동합니다.",
-      "alternatives": []
-    },
-    {
-      "id": "td_053",
-      "grammarIds": [
-        "ch1_s_mnida"
-      ],
-      "minVocabOrder": 1,
-      "hasExtraVocab": false,
-      "vietnamese": "Tôi đọc.",
-      "korean": "읽습니다.",
-      "extraVocab": [],
-      "explanation": "읽다 có patchim ㄱ nên gắn -습니다 thành 읽습니다.",
-      "alternatives": []
-    },
-    {
-      "id": "td_054",
       "grammarIds": [
         "ch1_s_mnikka"
       ],
@@ -1187,11 +236,76 @@
       "vietnamese": "Bạn học bài phải không?",
       "korean": "공부합니까?",
       "extraVocab": [],
-      "explanation": "공부하다 không có patchim nên gắn -ㅂ니까? thành 공부합니까?.",
-      "alternatives": []
+      "explanation": "Động từ 공부하다 chia đuôi câu hỏi trang trọng thành 공부합니까?.",
+      "alternatives": [],
+      "id": "td_006"
     },
     {
-      "id": "td_055",
+      "grammarIds": [
+        "ch1_s_mnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi tập thể dục.",
+      "korean": "운동합니다.",
+      "extraVocab": [],
+      "explanation": "Động từ 운동하다 chia đuôi trần thuật trang trọng thành 운동합니다.",
+      "alternatives": [],
+      "id": "td_007"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tập thể dục phải không?",
+      "korean": "운동합니까?",
+      "extraVocab": [],
+      "explanation": "Động từ 운동하다 chia đuôi câu hỏi trang trọng thành 운동합니까?.",
+      "alternatives": [],
+      "id": "td_008"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi đọc.",
+      "korean": "읽습니다.",
+      "extraVocab": [],
+      "explanation": "Động từ 읽다 chia đuôi trần thuật trang trọng thành 읽습니다.",
+      "alternatives": [],
+      "id": "td_009"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn đọc phải không?",
+      "korean": "읽습니까?",
+      "extraVocab": [],
+      "explanation": "Động từ 읽다 chia đuôi câu hỏi trang trọng thành 읽습니까?.",
+      "alternatives": [],
+      "id": "td_010"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi ăn.",
+      "korean": "먹습니다.",
+      "extraVocab": [],
+      "explanation": "Động từ 먹다 chia đuôi trần thuật trang trọng thành 먹습니다.",
+      "alternatives": [],
+      "id": "td_011"
+    },
+    {
       "grammarIds": [
         "ch1_s_mnikka"
       ],
@@ -1200,29 +314,255 @@
       "vietnamese": "Bạn ăn phải không?",
       "korean": "먹습니까?",
       "extraVocab": [],
-      "explanation": "먹다 có patchim ㄱ nên gắn -습니까? thành 먹습니까?.",
-      "alternatives": []
+      "explanation": "Động từ 먹다 chia đuôi câu hỏi trang trọng thành 먹습니까?.",
+      "alternatives": [],
+      "id": "td_012"
     },
     {
-      "id": "td_056",
+      "grammarIds": [
+        "ch1_s_mnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi xem.",
+      "korean": "봅니다.",
+      "extraVocab": [],
+      "explanation": "Động từ 보다 chia đuôi trần thuật trang trọng thành 봅니다.",
+      "alternatives": [],
+      "id": "td_013"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn xem phải không?",
+      "korean": "봅니까?",
+      "extraVocab": [],
+      "explanation": "Động từ 보다 chia đuôi câu hỏi trang trọng thành 봅니까?.",
+      "alternatives": [],
+      "id": "td_014"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi viết.",
+      "korean": "씁니다.",
+      "extraVocab": [],
+      "explanation": "Động từ 쓰다 chia đuôi trần thuật trang trọng thành 씁니다.",
+      "alternatives": [],
+      "id": "td_015"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn viết phải không?",
+      "korean": "씁니까?",
+      "extraVocab": [],
+      "explanation": "Động từ 쓰다 chia đuôi câu hỏi trang trọng thành 씁니까?.",
+      "alternatives": [],
+      "id": "td_016"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi uống.",
+      "korean": "마십니다.",
+      "extraVocab": [],
+      "explanation": "Động từ 마시다 chia đuôi trần thuật trang trọng thành 마십니다.",
+      "alternatives": [],
+      "id": "td_017"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn uống phải không?",
+      "korean": "마십니까?",
+      "extraVocab": [],
+      "explanation": "Động từ 마시다 chia đuôi câu hỏi trang trọng thành 마십니까?.",
+      "alternatives": [],
+      "id": "td_018"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi nghỉ ngơi.",
+      "korean": "쉽니다.",
+      "extraVocab": [],
+      "explanation": "Động từ 쉬다 chia đuôi trần thuật trang trọng thành 쉽니다.",
+      "alternatives": [],
+      "id": "td_019"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn nghỉ ngơi phải không?",
+      "korean": "쉽니까?",
+      "extraVocab": [],
+      "explanation": "Động từ 쉬다 chia đuôi câu hỏi trang trọng thành 쉽니까?.",
+      "alternatives": [],
+      "id": "td_020"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi ngủ.",
+      "korean": "잡니다.",
+      "extraVocab": [],
+      "explanation": "Động từ 자다 chia đuôi trần thuật trang trọng thành 잡니다.",
+      "alternatives": [],
+      "id": "td_021"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn ngủ phải không?",
+      "korean": "잡니까?",
+      "extraVocab": [],
+      "explanation": "Động từ 자다 chia đuôi câu hỏi trang trọng thành 잡니까?.",
+      "alternatives": [],
+      "id": "td_022"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi làm việc.",
+      "korean": "일합니다.",
+      "extraVocab": [],
+      "explanation": "Động từ 일하다 chia đuôi trần thuật trang trọng thành 일합니다.",
+      "alternatives": [],
+      "id": "td_023"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn làm việc phải không?",
+      "korean": "일합니까?",
+      "extraVocab": [],
+      "explanation": "Động từ 일하다 chia đuôi câu hỏi trang trọng thành 일합니까?.",
+      "alternatives": [],
+      "id": "td_024"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi nấu ăn.",
+      "korean": "요리합니다.",
+      "extraVocab": [],
+      "explanation": "Động từ 요리하다 chia đuôi trần thuật trang trọng thành 요리합니다.",
+      "alternatives": [],
+      "id": "td_025"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn nấu ăn phải không?",
+      "korean": "요리합니까?",
+      "extraVocab": [],
+      "explanation": "Động từ 요리하다 chia đuôi câu hỏi trang trọng thành 요리합니까?.",
+      "alternatives": [],
+      "id": "td_026"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Tôi hát.",
+      "korean": "노래합니다.",
+      "extraVocab": [
+        {
+          "korean": "노래하다",
+          "meaning": "hát"
+        }
+      ],
+      "explanation": "Động từ 노래하다 chia đuôi trần thuật trang trọng thành 노래합니다.",
+      "alternatives": [],
+      "id": "td_027"
+    },
+    {
       "grammarIds": [
         "ch1_s_mnikka"
       ],
       "minVocabOrder": 1,
       "hasExtraVocab": true,
-      "vietnamese": "Bạn uống phải không?",
-      "korean": "마십니까?",
+      "vietnamese": "Bạn hát phải không?",
+      "korean": "노래합니까?",
       "extraVocab": [
         {
-          "korean": "마시다",
-          "meaning": "uống"
+          "korean": "노래하다",
+          "meaning": "hát"
         }
       ],
-      "explanation": "마시다 không có patchim nên gắn -ㅂ니까? thành 마십니까?.",
-      "alternatives": []
+      "explanation": "Động từ 노래하다 chia đuôi câu hỏi trang trọng thành 노래합니까?.",
+      "alternatives": [],
+      "id": "td_028"
     },
     {
-      "id": "td_057",
+      "grammarIds": [
+        "ch1_s_mnida"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi bơi.",
+      "korean": "수영합니다.",
+      "extraVocab": [],
+      "explanation": "Động từ 수영하다 chia đuôi trần thuật trang trọng thành 수영합니다.",
+      "alternatives": [],
+      "id": "td_029"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn bơi phải không?",
+      "korean": "수영합니까?",
+      "extraVocab": [],
+      "explanation": "Động từ 수영하다 chia đuôi câu hỏi trang trọng thành 수영합니까?.",
+      "alternatives": [],
+      "id": "td_030"
+    },
+    {
       "grammarIds": [
         "ch1_imnida"
       ],
@@ -1231,11 +571,193 @@
       "vietnamese": "Là học sinh.",
       "korean": "학생입니다.",
       "extraVocab": [],
-      "explanation": "Danh từ 학생 gắn trực tiếp với 입니다.",
-      "alternatives": []
+      "explanation": "Danh từ 학생 gắn trực tiếp với 입니다 để khẳng định.",
+      "alternatives": [],
+      "id": "td_031"
     },
     {
-      "id": "td_058",
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Là học sinh phải không?",
+      "korean": "학생입니까?",
+      "extraVocab": [],
+      "explanation": "Danh từ 학생 gắn trực tiếp với 입니까? để hỏi.",
+      "alternatives": [],
+      "id": "td_032"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Là giáo viên.",
+      "korean": "선생님입니다.",
+      "extraVocab": [],
+      "explanation": "Danh từ 선생님 gắn trực tiếp với 입니다 để khẳng định.",
+      "alternatives": [],
+      "id": "td_033"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Là giáo viên phải không?",
+      "korean": "선생님입니까?",
+      "extraVocab": [],
+      "explanation": "Danh từ 선생님 gắn trực tiếp với 입니까? để hỏi.",
+      "alternatives": [],
+      "id": "td_034"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Là bác sĩ.",
+      "korean": "의사입니다.",
+      "extraVocab": [],
+      "explanation": "Danh từ 의사 gắn trực tiếp với 입니다 để khẳng định.",
+      "alternatives": [],
+      "id": "td_035"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Là bác sĩ phải không?",
+      "korean": "의사입니까?",
+      "extraVocab": [],
+      "explanation": "Danh từ 의사 gắn trực tiếp với 입니까? để hỏi.",
+      "alternatives": [],
+      "id": "td_036"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Là nhân viên công ty.",
+      "korean": "회사원입니다.",
+      "extraVocab": [],
+      "explanation": "Danh từ 회사원 gắn trực tiếp với 입니다 để khẳng định.",
+      "alternatives": [],
+      "id": "td_037"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Là nhân viên công ty phải không?",
+      "korean": "회사원입니까?",
+      "extraVocab": [],
+      "explanation": "Danh từ 회사원 gắn trực tiếp với 입니까? để hỏi.",
+      "alternatives": [],
+      "id": "td_038"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Là đầu bếp.",
+      "korean": "요리사입니다.",
+      "extraVocab": [],
+      "explanation": "Danh từ 요리사 gắn trực tiếp với 입니다 để khẳng định.",
+      "alternatives": [],
+      "id": "td_039"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Là đầu bếp phải không?",
+      "korean": "요리사입니까?",
+      "extraVocab": [],
+      "explanation": "Danh từ 요리사 gắn trực tiếp với 입니까? để hỏi.",
+      "alternatives": [],
+      "id": "td_040"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Là sách.",
+      "korean": "책입니다.",
+      "extraVocab": [],
+      "explanation": "Danh từ 책 gắn trực tiếp với 입니다 để khẳng định.",
+      "alternatives": [],
+      "id": "td_041"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Là sách phải không?",
+      "korean": "책입니까?",
+      "extraVocab": [],
+      "explanation": "Danh từ 책 gắn trực tiếp với 입니까? để hỏi.",
+      "alternatives": [],
+      "id": "td_042"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Là cặp sách.",
+      "korean": "가방입니다.",
+      "extraVocab": [],
+      "explanation": "Danh từ 가방 gắn trực tiếp với 입니다 để khẳng định.",
+      "alternatives": [],
+      "id": "td_043"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Là cặp sách phải không?",
+      "korean": "가방입니까?",
+      "extraVocab": [],
+      "explanation": "Danh từ 가방 gắn trực tiếp với 입니까? để hỏi.",
+      "alternatives": [],
+      "id": "td_044"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Là từ điển.",
+      "korean": "사전입니다.",
+      "extraVocab": [],
+      "explanation": "Danh từ 사전 gắn trực tiếp với 입니다 để khẳng định.",
+      "alternatives": [],
+      "id": "td_045"
+    },
+    {
       "grammarIds": [
         "ch1_imnida"
       ],
@@ -1245,40 +767,4952 @@
       "korean": "사전입니까?",
       "extraVocab": [],
       "explanation": "Danh từ 사전 gắn trực tiếp với 입니까? để hỏi.",
-      "alternatives": []
+      "alternatives": [],
+      "id": "td_046"
     },
     {
-      "id": "td_059",
       "grammarIds": [
         "ch1_imnida"
       ],
-      "minVocabOrder": 2,
+      "minVocabOrder": 1,
       "hasExtraVocab": false,
-      "vietnamese": "Là người Hàn Quốc phải không?",
-      "korean": "한국 사람입니까?",
+      "vietnamese": "Là ghế.",
+      "korean": "의자입니다.",
       "extraVocab": [],
-      "explanation": "한국 사람 (người Hàn Quốc) gắn với 입니까?.",
-      "alternatives": []
+      "explanation": "Danh từ 의자 gắn trực tiếp với 입니다 để khẳng định.",
+      "alternatives": [],
+      "id": "td_047"
     },
     {
-      "id": "td_060",
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Là ghế phải không?",
+      "korean": "의자입니까?",
+      "extraVocab": [],
+      "explanation": "Danh từ 의자 gắn trực tiếp với 입니까? để hỏi.",
+      "alternatives": [],
+      "id": "td_048"
+    },
+    {
       "grammarIds": [
         "ch1_imnida"
       ],
       "minVocabOrder": 1,
       "hasExtraVocab": true,
-      "vietnamese": "Là điện thoại di động.",
-      "korean": "휴대폰입니다.",
+      "vietnamese": "Là điện thoại thông minh.",
+      "korean": "스마트폰입니다.",
       "extraVocab": [
         {
-          "korean": "휴대폰",
-          "meaning": "điện thoại di động"
+          "korean": "스마트폰",
+          "meaning": "điện thoại thông minh"
         }
       ],
-      "explanation": "Danh từ 휴대폰 gắn trực tiếp với 입니다.",
+      "explanation": "Danh từ 스마트폰 gắn trực tiếp với 입니다 để khẳng định.",
+      "alternatives": [],
+      "id": "td_049"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Là điện thoại thông minh phải không?",
+      "korean": "스마트폰입니까?",
+      "extraVocab": [
+        {
+          "korean": "스마트폰",
+          "meaning": "điện thoại thông minh"
+        }
+      ],
+      "explanation": "Danh từ 스마트폰 gắn trực tiếp với 입니까? để hỏi.",
+      "alternatives": [],
+      "id": "td_050"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Là xe đạp.",
+      "korean": "자전거입니다.",
+      "extraVocab": [
+        {
+          "korean": "자전거",
+          "meaning": "xe đạp"
+        }
+      ],
+      "explanation": "Danh từ 자전거 gắn trực tiếp với 입니다 để khẳng định.",
+      "alternatives": [],
+      "id": "td_051"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Là xe đạp phải không?",
+      "korean": "자전거입니까?",
+      "extraVocab": [
+        {
+          "korean": "자전거",
+          "meaning": "xe đạp"
+        }
+      ],
+      "explanation": "Danh từ 자전거 gắn trực tiếp với 입니까? để hỏi.",
+      "alternatives": [],
+      "id": "td_052"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi là học sinh.",
+      "korean": "저는 학생입니다.",
+      "extraVocab": [],
+      "explanation": "Chủ đề 저 gắn 는, nghề nghiệp 학생 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_053"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi không phải là học sinh.",
+      "korean": "저는 학생이 아닙니다.",
+      "extraVocab": [],
+      "explanation": "Phủ định danh từ dùng 학생이 아닙니다.",
+      "alternatives": [],
+      "id": "td_054"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi là giáo viên.",
+      "korean": "저는 선생님입니다.",
+      "extraVocab": [],
+      "explanation": "Chủ đề 저 gắn 는, nghề nghiệp 선생님 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_055"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi không phải là giáo viên.",
+      "korean": "저는 선생님이 아닙니다.",
+      "extraVocab": [],
+      "explanation": "Phủ định danh từ dùng 선생님이 아닙니다.",
+      "alternatives": [],
+      "id": "td_056"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi là bác sĩ.",
+      "korean": "저는 의사입니다.",
+      "extraVocab": [],
+      "explanation": "Chủ đề 저 gắn 는, nghề nghiệp 의사 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_057"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi không phải là bác sĩ.",
+      "korean": "저는 의사가 아닙니다.",
+      "extraVocab": [],
+      "explanation": "Phủ định danh từ dùng 의사가 아닙니다.",
+      "alternatives": [],
+      "id": "td_058"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi là nhân viên công ty.",
+      "korean": "저는 회사원입니다.",
+      "extraVocab": [],
+      "explanation": "Chủ đề 저 gắn 는, nghề nghiệp 회사원 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_059"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi không phải là nhân viên công ty.",
+      "korean": "저는 회사원이 아닙니다.",
+      "extraVocab": [],
+      "explanation": "Phủ định danh từ dùng 회사원이 아닙니다.",
+      "alternatives": [],
+      "id": "td_060"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi là đầu bếp.",
+      "korean": "저는 요리사입니다.",
+      "extraVocab": [],
+      "explanation": "Chủ đề 저 gắn 는, nghề nghiệp 요리사 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_061"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi không phải là đầu bếp.",
+      "korean": "저는 요리사가 아닙니다.",
+      "extraVocab": [],
+      "explanation": "Phủ định danh từ dùng 요리사가 아닙니다.",
+      "alternatives": [],
+      "id": "td_062"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi là học sinh.",
+      "korean": "친구는 학생입니다.",
+      "extraVocab": [],
+      "explanation": "Chủ đề 친구 gắn 는, nghề nghiệp 학생 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_063"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi không phải là học sinh.",
+      "korean": "친구는 학생이 아닙니다.",
+      "extraVocab": [],
+      "explanation": "Phủ định danh từ dùng 학생이 아닙니다.",
+      "alternatives": [],
+      "id": "td_064"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi là giáo viên.",
+      "korean": "친구는 선생님입니다.",
+      "extraVocab": [],
+      "explanation": "Chủ đề 친구 gắn 는, nghề nghiệp 선생님 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_065"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi không phải là giáo viên.",
+      "korean": "친구는 선생님이 아닙니다.",
+      "extraVocab": [],
+      "explanation": "Phủ định danh từ dùng 선생님이 아닙니다.",
+      "alternatives": [],
+      "id": "td_066"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi là bác sĩ.",
+      "korean": "친구는 의사입니다.",
+      "extraVocab": [],
+      "explanation": "Chủ đề 친구 gắn 는, nghề nghiệp 의사 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_067"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi không phải là bác sĩ.",
+      "korean": "친구는 의사가 아닙니다.",
+      "extraVocab": [],
+      "explanation": "Phủ định danh từ dùng 의사가 아닙니다.",
+      "alternatives": [],
+      "id": "td_068"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi là nhân viên công ty.",
+      "korean": "친구는 회사원입니다.",
+      "extraVocab": [],
+      "explanation": "Chủ đề 친구 gắn 는, nghề nghiệp 회사원 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_069"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi không phải là nhân viên công ty.",
+      "korean": "친구는 회사원이 아닙니다.",
+      "extraVocab": [],
+      "explanation": "Phủ định danh từ dùng 회사원이 아닙니다.",
+      "alternatives": [],
+      "id": "td_070"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi là đầu bếp.",
+      "korean": "친구는 요리사입니다.",
+      "extraVocab": [],
+      "explanation": "Chủ đề 친구 gắn 는, nghề nghiệp 요리사 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_071"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi không phải là đầu bếp.",
+      "korean": "친구는 요리사가 아닙니다.",
+      "extraVocab": [],
+      "explanation": "Phủ định danh từ dùng 요리사가 아닙니다.",
+      "alternatives": [],
+      "id": "td_072"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi là học sinh.",
+      "korean": "동생은 학생입니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "Chủ đề 동생 gắn 은, nghề nghiệp 학생 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_073"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi không phải là học sinh.",
+      "korean": "동생은 학생이 아닙니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "Phủ định danh từ dùng 학생이 아닙니다.",
+      "alternatives": [],
+      "id": "td_074"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi là giáo viên.",
+      "korean": "동생은 선생님입니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "Chủ đề 동생 gắn 은, nghề nghiệp 선생님 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_075"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi không phải là giáo viên.",
+      "korean": "동생은 선생님이 아닙니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "Phủ định danh từ dùng 선생님이 아닙니다.",
+      "alternatives": [],
+      "id": "td_076"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi là bác sĩ.",
+      "korean": "동생은 의사입니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "Chủ đề 동생 gắn 은, nghề nghiệp 의사 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_077"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi không phải là bác sĩ.",
+      "korean": "동생은 의사가 아닙니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "Phủ định danh từ dùng 의사가 아닙니다.",
+      "alternatives": [],
+      "id": "td_078"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi là nhân viên công ty.",
+      "korean": "동생은 회사원입니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "Chủ đề 동생 gắn 은, nghề nghiệp 회사원 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_079"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi không phải là nhân viên công ty.",
+      "korean": "동생은 회사원이 아닙니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "Phủ định danh từ dùng 회사원이 아닙니다.",
+      "alternatives": [],
+      "id": "td_080"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi là đầu bếp.",
+      "korean": "동생은 요리사입니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "Chủ đề 동생 gắn 은, nghề nghiệp 요리사 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_081"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi không phải là đầu bếp.",
+      "korean": "동생은 요리사가 아닙니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "Phủ định danh từ dùng 요리사가 아닙니다.",
+      "alternatives": [],
+      "id": "td_082"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Anh trai tôi là học sinh.",
+      "korean": "형은 학생입니다.",
+      "extraVocab": [],
+      "explanation": "Chủ đề 형 gắn 은, nghề nghiệp 학생 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_083"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Anh trai tôi không phải là học sinh.",
+      "korean": "형은 학생이 아닙니다.",
+      "extraVocab": [],
+      "explanation": "Phủ định danh từ dùng 학생이 아닙니다.",
+      "alternatives": [],
+      "id": "td_084"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Anh trai tôi là giáo viên.",
+      "korean": "형은 선생님입니다.",
+      "extraVocab": [],
+      "explanation": "Chủ đề 형 gắn 은, nghề nghiệp 선생님 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_085"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Anh trai tôi không phải là giáo viên.",
+      "korean": "형은 선생님이 아닙니다.",
+      "extraVocab": [],
+      "explanation": "Phủ định danh từ dùng 선생님이 아닙니다.",
+      "alternatives": [],
+      "id": "td_086"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Anh trai tôi là bác sĩ.",
+      "korean": "형은 의사입니다.",
+      "extraVocab": [],
+      "explanation": "Chủ đề 형 gắn 은, nghề nghiệp 의사 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_087"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Anh trai tôi không phải là bác sĩ.",
+      "korean": "형은 의사가 아닙니다.",
+      "extraVocab": [],
+      "explanation": "Phủ định danh từ dùng 의사가 아닙니다.",
+      "alternatives": [],
+      "id": "td_088"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Anh trai tôi là nhân viên công ty.",
+      "korean": "형은 회사원입니다.",
+      "extraVocab": [],
+      "explanation": "Chủ đề 형 gắn 은, nghề nghiệp 회사원 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_089"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Anh trai tôi không phải là nhân viên công ty.",
+      "korean": "형은 회사원이 아닙니다.",
+      "extraVocab": [],
+      "explanation": "Phủ định danh từ dùng 회사원이 아닙니다.",
+      "alternatives": [],
+      "id": "td_090"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Anh trai tôi là đầu bếp.",
+      "korean": "형은 요리사입니다.",
+      "extraVocab": [],
+      "explanation": "Chủ đề 형 gắn 은, nghề nghiệp 요리사 đi với 입니다.",
+      "alternatives": [],
+      "id": "td_091"
+    },
+    {
+      "grammarIds": [
+        "ch2_eun_neun",
+        "ext_animnida"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Anh trai tôi không phải là đầu bếp.",
+      "korean": "형은 요리사가 아닙니다.",
+      "extraVocab": [],
+      "explanation": "Phủ định danh từ dùng 요리사가 아닙니다.",
+      "alternatives": [],
+      "id": "td_092"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Giáo viên đi.",
+      "korean": "선생님은 가십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 선생님: 가다 → 가십니다.",
+      "alternatives": [],
+      "id": "td_093"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Giáo viên có đi không?",
+      "korean": "선생님은 가십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 선생님: 가다 → 가십니까?.",
+      "alternatives": [],
+      "id": "td_094"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Giáo viên đến.",
+      "korean": "선생님은 오십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 선생님: 오다 → 오십니다.",
+      "alternatives": [],
+      "id": "td_095"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Giáo viên có đến không?",
+      "korean": "선생님은 오십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 선생님: 오다 → 오십니까?.",
+      "alternatives": [],
+      "id": "td_096"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Giáo viên đọc.",
+      "korean": "선생님은 읽으십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 선생님: 읽다 → 읽으십니다.",
+      "alternatives": [],
+      "id": "td_097"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Giáo viên có đọc không?",
+      "korean": "선생님은 읽으십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 선생님: 읽다 → 읽으십니까?.",
+      "alternatives": [],
+      "id": "td_098"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Giáo viên xem.",
+      "korean": "선생님은 보십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 선생님: 보다 → 보십니다.",
+      "alternatives": [],
+      "id": "td_099"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Giáo viên có xem không?",
+      "korean": "선생님은 보십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 선생님: 보다 → 보십니까?.",
+      "alternatives": [],
+      "id": "td_100"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Giáo viên học bài.",
+      "korean": "선생님은 공부하십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 선생님: 공부하다 → 공부하십니다.",
+      "alternatives": [],
+      "id": "td_101"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Giáo viên có học bài không?",
+      "korean": "선생님은 공부하십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 선생님: 공부하다 → 공부하십니까?.",
+      "alternatives": [],
+      "id": "td_102"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bố đi.",
+      "korean": "아버지는 가십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 아버지: 가다 → 가십니다.",
+      "alternatives": [],
+      "id": "td_103"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bố có đi không?",
+      "korean": "아버지는 가십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 아버지: 가다 → 가십니까?.",
+      "alternatives": [],
+      "id": "td_104"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bố đến.",
+      "korean": "아버지는 오십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 아버지: 오다 → 오십니다.",
+      "alternatives": [],
+      "id": "td_105"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bố có đến không?",
+      "korean": "아버지는 오십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 아버지: 오다 → 오십니까?.",
+      "alternatives": [],
+      "id": "td_106"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bố đọc.",
+      "korean": "아버지는 읽으십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 아버지: 읽다 → 읽으십니다.",
+      "alternatives": [],
+      "id": "td_107"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bố có đọc không?",
+      "korean": "아버지는 읽으십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 아버지: 읽다 → 읽으십니까?.",
+      "alternatives": [],
+      "id": "td_108"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bố xem.",
+      "korean": "아버지는 보십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 아버지: 보다 → 보십니다.",
+      "alternatives": [],
+      "id": "td_109"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bố có xem không?",
+      "korean": "아버지는 보십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 아버지: 보다 → 보십니까?.",
+      "alternatives": [],
+      "id": "td_110"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bố học bài.",
+      "korean": "아버지는 공부하십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 아버지: 공부하다 → 공부하십니다.",
+      "alternatives": [],
+      "id": "td_111"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bố có học bài không?",
+      "korean": "아버지는 공부하십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 아버지: 공부하다 → 공부하십니까?.",
+      "alternatives": [],
+      "id": "td_112"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Mẹ đi.",
+      "korean": "어머니는 가십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 어머니: 가다 → 가십니다.",
+      "alternatives": [],
+      "id": "td_113"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Mẹ có đi không?",
+      "korean": "어머니는 가십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 어머니: 가다 → 가십니까?.",
+      "alternatives": [],
+      "id": "td_114"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Mẹ đến.",
+      "korean": "어머니는 오십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 어머니: 오다 → 오십니다.",
+      "alternatives": [],
+      "id": "td_115"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Mẹ có đến không?",
+      "korean": "어머니는 오십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 어머니: 오다 → 오십니까?.",
+      "alternatives": [],
+      "id": "td_116"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Mẹ đọc.",
+      "korean": "어머니는 읽으십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 어머니: 읽다 → 읽으십니다.",
+      "alternatives": [],
+      "id": "td_117"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Mẹ có đọc không?",
+      "korean": "어머니는 읽으십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 어머니: 읽다 → 읽으십니까?.",
+      "alternatives": [],
+      "id": "td_118"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Mẹ xem.",
+      "korean": "어머니는 보십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 어머니: 보다 → 보십니다.",
+      "alternatives": [],
+      "id": "td_119"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Mẹ có xem không?",
+      "korean": "어머니는 보십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 어머니: 보다 → 보십니까?.",
+      "alternatives": [],
+      "id": "td_120"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Mẹ học bài.",
+      "korean": "어머니는 공부하십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 어머니: 공부하다 → 공부하십니다.",
+      "alternatives": [],
+      "id": "td_121"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Mẹ có học bài không?",
+      "korean": "어머니는 공부하십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 어머니: 공부하다 → 공부하십니까?.",
+      "alternatives": [],
+      "id": "td_122"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Ông đi.",
+      "korean": "할아버지는 가십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 할아버지: 가다 → 가십니다.",
+      "alternatives": [],
+      "id": "td_123"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Ông có đi không?",
+      "korean": "할아버지는 가십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 할아버지: 가다 → 가십니까?.",
+      "alternatives": [],
+      "id": "td_124"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Ông đến.",
+      "korean": "할아버지는 오십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 할아버지: 오다 → 오십니다.",
+      "alternatives": [],
+      "id": "td_125"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Ông có đến không?",
+      "korean": "할아버지는 오십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 할아버지: 오다 → 오십니까?.",
+      "alternatives": [],
+      "id": "td_126"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Ông đọc.",
+      "korean": "할아버지는 읽으십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 할아버지: 읽다 → 읽으십니다.",
+      "alternatives": [],
+      "id": "td_127"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Ông có đọc không?",
+      "korean": "할아버지는 읽으십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 할아버지: 읽다 → 읽으십니까?.",
+      "alternatives": [],
+      "id": "td_128"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Ông xem.",
+      "korean": "할아버지는 보십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 할아버지: 보다 → 보십니다.",
+      "alternatives": [],
+      "id": "td_129"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Ông có xem không?",
+      "korean": "할아버지는 보십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 할아버지: 보다 → 보십니까?.",
+      "alternatives": [],
+      "id": "td_130"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Ông học bài.",
+      "korean": "할아버지는 공부하십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 할아버지: 공부하다 → 공부하십니다.",
+      "alternatives": [],
+      "id": "td_131"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Ông có học bài không?",
+      "korean": "할아버지는 공부하십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 할아버지: 공부하다 → 공부하십니까?.",
+      "alternatives": [],
+      "id": "td_132"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bà đi.",
+      "korean": "할머니는 가십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 할머니: 가다 → 가십니다.",
+      "alternatives": [],
+      "id": "td_133"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bà có đi không?",
+      "korean": "할머니는 가십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 할머니: 가다 → 가십니까?.",
+      "alternatives": [],
+      "id": "td_134"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bà đến.",
+      "korean": "할머니는 오십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 할머니: 오다 → 오십니다.",
+      "alternatives": [],
+      "id": "td_135"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bà có đến không?",
+      "korean": "할머니는 오십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 할머니: 오다 → 오십니까?.",
+      "alternatives": [],
+      "id": "td_136"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bà đọc.",
+      "korean": "할머니는 읽으십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 할머니: 읽다 → 읽으십니다.",
+      "alternatives": [],
+      "id": "td_137"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bà có đọc không?",
+      "korean": "할머니는 읽으십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 할머니: 읽다 → 읽으십니까?.",
+      "alternatives": [],
+      "id": "td_138"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bà xem.",
+      "korean": "할머니는 보십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 할머니: 보다 → 보십니다.",
+      "alternatives": [],
+      "id": "td_139"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bà có xem không?",
+      "korean": "할머니는 보십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 할머니: 보다 → 보십니까?.",
+      "alternatives": [],
+      "id": "td_140"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bà học bài.",
+      "korean": "할머니는 공부하십니다.",
+      "extraVocab": [],
+      "explanation": "Dùng kính ngữ -(으)시- cho 할머니: 공부하다 → 공부하십니다.",
+      "alternatives": [],
+      "id": "td_141"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch2_eun_neun",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bà có học bài không?",
+      "korean": "할머니는 공부하십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi kính ngữ cho 할머니: 공부하다 → 공부하십니까?.",
+      "alternatives": [],
+      "id": "td_142"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Thầy/bố mẹ dùng bữa.",
+      "korean": "드십니다.",
+      "extraVocab": [],
+      "explanation": "Kính ngữ của 먹다 chia trang trọng thành 드십니다.",
+      "alternatives": [],
+      "id": "td_143"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Thầy/bố mẹ ngủ.",
+      "korean": "주무십니다.",
+      "extraVocab": [],
+      "explanation": "Kính ngữ của 자다 chia trang trọng thành 주무십니다.",
+      "alternatives": [],
+      "id": "td_144"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eusi"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Thầy/bố mẹ nghỉ ngơi.",
+      "korean": "쉬십니다.",
+      "extraVocab": [],
+      "explanation": "Kính ngữ của 쉬다 chia trang trọng thành 쉬십니다.",
+      "alternatives": [],
+      "id": "td_145"
+    },
+    {
+      "grammarIds": [
+        "ch2_eusipsio"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Xin mời đi.",
+      "korean": "가십시오.",
+      "extraVocab": [],
+      "explanation": "Động từ 가다 gắn -십시오 thành 가십시오.",
+      "alternatives": [],
+      "id": "td_146"
+    },
+    {
+      "grammarIds": [
+        "ch2_eusipsio"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Xin mời đến.",
+      "korean": "오십시오.",
+      "extraVocab": [],
+      "explanation": "Động từ 오다 gắn -십시오 thành 오십시오.",
+      "alternatives": [],
+      "id": "td_147"
+    },
+    {
+      "grammarIds": [
+        "ch2_eusipsio"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Xin mời đọc.",
+      "korean": "읽으십시오.",
+      "extraVocab": [],
+      "explanation": "Động từ 읽다 gắn -으십시오 thành 읽으십시오.",
+      "alternatives": [],
+      "id": "td_148"
+    },
+    {
+      "grammarIds": [
+        "ch2_eusipsio"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Xin mời viết.",
+      "korean": "쓰십시오.",
+      "extraVocab": [],
+      "explanation": "Động từ 쓰다 gắn -십시오 thành 쓰십시오.",
+      "alternatives": [],
+      "id": "td_149"
+    },
+    {
+      "grammarIds": [
+        "ch2_eusipsio"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Xin mời xem.",
+      "korean": "보십시오.",
+      "extraVocab": [],
+      "explanation": "Động từ 보다 gắn -십시오 thành 보십시오.",
+      "alternatives": [],
+      "id": "td_150"
+    },
+    {
+      "grammarIds": [
+        "ch2_eusipsio"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Xin mời ngồi xuống.",
+      "korean": "앉으십시오.",
+      "extraVocab": [],
+      "explanation": "Động từ 앉다 gắn -으십시오 thành 앉으십시오.",
+      "alternatives": [],
+      "id": "td_151"
+    },
+    {
+      "grammarIds": [
+        "ch2_eusipsio"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Xin mời đợi một chút.",
+      "korean": "기다리십시오.",
+      "extraVocab": [],
+      "explanation": "Động từ 기다리다 gắn -십시오 thành 기다리십시오.",
+      "alternatives": [],
+      "id": "td_152"
+    },
+    {
+      "grammarIds": [
+        "ch2_eusipsio"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Xin mời nghỉ ngơi.",
+      "korean": "쉬십시오.",
+      "extraVocab": [],
+      "explanation": "Động từ 쉬다 gắn -십시오 thành 쉬십시오.",
+      "alternatives": [],
+      "id": "td_153"
+    },
+    {
+      "grammarIds": [
+        "ch2_eusipsio",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Xin hãy đọc sách.",
+      "korean": "책을 읽으십시오.",
+      "extraVocab": [],
+      "explanation": "읽다 có patchim nên gắn -으십시오 → 읽으십시오; 책 đi với tân ngữ 을.",
+      "alternatives": [],
+      "id": "td_154"
+    },
+    {
+      "grammarIds": [
+        "ch2_eusipsio",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Xin hãy đọc từ điển.",
+      "korean": "사전을 읽으십시오.",
+      "extraVocab": [],
+      "explanation": "읽다 có patchim nên gắn -으십시오 → 읽으십시오; 사전 đi với tân ngữ 을.",
+      "alternatives": [],
+      "id": "td_155"
+    },
+    {
+      "grammarIds": [
+        "ch2_eusipsio",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Xin hãy đọc báo.",
+      "korean": "신문을 읽으십시오.",
+      "extraVocab": [],
+      "explanation": "읽다 có patchim nên gắn -으십시오 → 읽으십시오; 신문 đi với tân ngữ 을.",
+      "alternatives": [],
+      "id": "td_156"
+    },
+    {
+      "grammarIds": [
+        "ch2_eusipsio",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Xin hãy đọc tạp chí.",
+      "korean": "잡지를 읽으십시오.",
+      "extraVocab": [
+        {
+          "korean": "잡지",
+          "meaning": "tạp chí"
+        }
+      ],
+      "explanation": "읽다 có patchim nên gắn -으십시오 → 읽으십시오; 잡지 đi với tân ngữ 를.",
+      "alternatives": [],
+      "id": "td_157"
+    },
+    {
+      "grammarIds": [
+        "ch2_eusipsio",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Xin mời ăn cơm.",
+      "korean": "밥을 드십시오.",
+      "extraVocab": [],
+      "explanation": "Lời mời lịch sự ăn cơm dùng kính ngữ 드십시오.",
       "alternatives": [
-        "핸드폰입니다."
-      ]
+        "밥을 먹으십시오."
+      ],
+      "id": "td_158"
+    },
+    {
+      "grammarIds": [
+        "ch2_eusipsio",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": false,
+      "vietnamese": "Xin mời ăn bánh mì.",
+      "korean": "빵을 드십시오.",
+      "extraVocab": [],
+      "explanation": "Lời mời lịch sự ăn bánh mì dùng kính ngữ 드십시오.",
+      "alternatives": [
+        "빵을 먹으십시오."
+      ],
+      "id": "td_159"
+    },
+    {
+      "grammarIds": [
+        "ch2_eusipsio",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Xin mời ăn táo.",
+      "korean": "사과를 드십시오.",
+      "extraVocab": [
+        {
+          "korean": "사과",
+          "meaning": "quả táo"
+        }
+      ],
+      "explanation": "Lời mời lịch sự ăn táo dùng kính ngữ 드십시오.",
+      "alternatives": [
+        "사과를 먹으십시오."
+      ],
+      "id": "td_160"
+    },
+    {
+      "grammarIds": [
+        "ch3_eupsida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Chúng ta cùng đi nhé.",
+      "korean": "같이 갑시다.",
+      "extraVocab": [],
+      "explanation": "Động từ 가다 chia rủ rê thành 갑시다.",
+      "alternatives": [
+        "우리 같이 갑시다."
+      ],
+      "id": "td_161"
+    },
+    {
+      "grammarIds": [
+        "ch3_eupsida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Chúng ta cùng học bài nhé.",
+      "korean": "같이 공부합시다.",
+      "extraVocab": [],
+      "explanation": "Động từ 공부하다 chia rủ rê thành 공부합시다.",
+      "alternatives": [
+        "우리 같이 공부합시다."
+      ],
+      "id": "td_162"
+    },
+    {
+      "grammarIds": [
+        "ch3_eupsida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Chúng ta cùng tập thể dục nhé.",
+      "korean": "같이 운동합시다.",
+      "extraVocab": [],
+      "explanation": "Động từ 운동하다 chia rủ rê thành 운동합시다.",
+      "alternatives": [
+        "우리 같이 운동합시다."
+      ],
+      "id": "td_163"
+    },
+    {
+      "grammarIds": [
+        "ch3_eupsida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Chúng ta cùng gặp nhau nhé.",
+      "korean": "같이 만납시다.",
+      "extraVocab": [],
+      "explanation": "Động từ 만나다 chia rủ rê thành 만납시다.",
+      "alternatives": [
+        "우리 같이 만납시다."
+      ],
+      "id": "td_164"
+    },
+    {
+      "grammarIds": [
+        "ch3_eupsida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Chúng ta cùng ăn nhé.",
+      "korean": "같이 먹읍시다.",
+      "extraVocab": [],
+      "explanation": "Động từ 먹다 chia rủ rê thành 먹읍시다.",
+      "alternatives": [
+        "우리 같이 먹읍시다."
+      ],
+      "id": "td_165"
+    },
+    {
+      "grammarIds": [
+        "ch3_eupsida"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Chúng ta cùng đọc nhé.",
+      "korean": "같이 읽읍시다.",
+      "extraVocab": [],
+      "explanation": "Động từ 읽다 chia rủ rê thành 읽읍시다.",
+      "alternatives": [
+        "우리 같이 읽읍시다."
+      ],
+      "id": "td_166"
+    },
+    {
+      "grammarIds": [
+        "ch3_eupsida"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Chúng ta cùng nghỉ ngơi nhé.",
+      "korean": "같이 쉽시다.",
+      "extraVocab": [],
+      "explanation": "Động từ 쉬다 chia rủ rê thành 쉽시다.",
+      "alternatives": [
+        "우리 같이 쉽시다."
+      ],
+      "id": "td_167"
+    },
+    {
+      "grammarIds": [
+        "ch3_eupsida",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": false,
+      "vietnamese": "Chúng ta cùng uống cà phê nhé.",
+      "korean": "커피를 마십시다.",
+      "extraVocab": [],
+      "explanation": "마시다 không có patchim nên gắn -ㅂ시다 → 마십시다.",
+      "alternatives": [
+        "같이 커피를 마십시다."
+      ],
+      "id": "td_168"
+    },
+    {
+      "grammarIds": [
+        "ch3_eupsida",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Chúng ta cùng uống trà nhé.",
+      "korean": "차를 마십시다.",
+      "extraVocab": [
+        {
+          "korean": "차",
+          "meaning": "trà"
+        }
+      ],
+      "explanation": "마시다 không có patchim nên gắn -ㅂ시다 → 마십시다.",
+      "alternatives": [
+        "같이 차를 마십시다."
+      ],
+      "id": "td_169"
+    },
+    {
+      "grammarIds": [
+        "ch3_eupsida",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Chúng ta cùng uống sữa nhé.",
+      "korean": "우유를 마십시다.",
+      "extraVocab": [
+        {
+          "korean": "우유",
+          "meaning": "sữa"
+        }
+      ],
+      "explanation": "마시다 không có patchim nên gắn -ㅂ시다 → 마십시다.",
+      "alternatives": [
+        "같이 우유를 마십시다."
+      ],
+      "id": "td_170"
+    },
+    {
+      "grammarIds": [
+        "ch3_eupsida",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Chúng ta cùng uống nước nhé.",
+      "korean": "물을 마십시다.",
+      "extraVocab": [],
+      "explanation": "마시다 không có patchim nên gắn -ㅂ시다 → 마십시다.",
+      "alternatives": [
+        "같이 물을 마십시다."
+      ],
+      "id": "td_171"
+    },
+    {
+      "grammarIds": [
+        "ch3_eupsida",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Chúng ta cùng ăn cơm nhé.",
+      "korean": "밥을 먹읍시다.",
+      "extraVocab": [],
+      "explanation": "먹다 có patchim ㄱ nên gắn -읍시다 → 먹읍시다.",
+      "alternatives": [],
+      "id": "td_172"
+    },
+    {
+      "grammarIds": [
+        "ch3_eupsida",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": false,
+      "vietnamese": "Chúng ta cùng ăn bánh mì nhé.",
+      "korean": "빵을 먹읍시다.",
+      "extraVocab": [],
+      "explanation": "먹다 có patchim ㄱ nên gắn -읍시다 → 먹읍시다.",
+      "alternatives": [],
+      "id": "td_173"
+    },
+    {
+      "grammarIds": [
+        "ch3_eupsida",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Chúng ta cùng ăn táo nhé.",
+      "korean": "사과를 먹읍시다.",
+      "extraVocab": [
+        {
+          "korean": "사과",
+          "meaning": "quả táo"
+        }
+      ],
+      "explanation": "먹다 có patchim ㄱ nên gắn -읍시다 → 먹읍시다.",
+      "alternatives": [],
+      "id": "td_174"
+    },
+    {
+      "grammarIds": [
+        "ch3_eupsida",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Chúng ta cùng ăn kimchi nhé.",
+      "korean": "김치를 먹읍시다.",
+      "extraVocab": [
+        {
+          "korean": "김치",
+          "meaning": "kimchi"
+        }
+      ],
+      "explanation": "먹다 có patchim ㄱ nên gắn -읍시다 → 먹읍시다.",
+      "alternatives": [],
+      "id": "td_175"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở thư viện có sách.",
+      "korean": "도서관에 책이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 도서관 gắn 에, chủ ngữ 책 gắn 이 + 있습니다.",
+      "alternatives": [],
+      "id": "td_176"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở thư viện không có sách.",
+      "korean": "도서관에 책이 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 도서관에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_177"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở thư viện có cặp sách.",
+      "korean": "도서관에 가방이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 도서관 gắn 에, chủ ngữ 가방 gắn 이 + 있습니다.",
+      "alternatives": [],
+      "id": "td_178"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở thư viện không có cặp sách.",
+      "korean": "도서관에 가방이 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 도서관에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_179"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở thư viện có từ điển.",
+      "korean": "도서관에 사전이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 도서관 gắn 에, chủ ngữ 사전 gắn 이 + 있습니다.",
+      "alternatives": [],
+      "id": "td_180"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở thư viện không có từ điển.",
+      "korean": "도서관에 사전이 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 도서관에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_181"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở thư viện có ghế.",
+      "korean": "도서관에 의자가 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 도서관 gắn 에, chủ ngữ 의자 gắn 가 + 있습니다.",
+      "alternatives": [],
+      "id": "td_182"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở thư viện không có ghế.",
+      "korean": "도서관에 의자가 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 도서관에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_183"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở ngân hàng có sách.",
+      "korean": "은행에 책이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 은행 gắn 에, chủ ngữ 책 gắn 이 + 있습니다.",
+      "alternatives": [],
+      "id": "td_184"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở ngân hàng không có sách.",
+      "korean": "은행에 책이 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 은행에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_185"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở ngân hàng có cặp sách.",
+      "korean": "은행에 가방이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 은행 gắn 에, chủ ngữ 가방 gắn 이 + 있습니다.",
+      "alternatives": [],
+      "id": "td_186"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở ngân hàng không có cặp sách.",
+      "korean": "은행에 가방이 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 은행에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_187"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở ngân hàng có từ điển.",
+      "korean": "은행에 사전이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 은행 gắn 에, chủ ngữ 사전 gắn 이 + 있습니다.",
+      "alternatives": [],
+      "id": "td_188"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở ngân hàng không có từ điển.",
+      "korean": "은행에 사전이 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 은행에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_189"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở ngân hàng có ghế.",
+      "korean": "은행에 의자가 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 은행 gắn 에, chủ ngữ 의자 gắn 가 + 있습니다.",
+      "alternatives": [],
+      "id": "td_190"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở ngân hàng không có ghế.",
+      "korean": "은행에 의자가 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 은행에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_191"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bệnh viện có sách.",
+      "korean": "병원에 책이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 병원 gắn 에, chủ ngữ 책 gắn 이 + 있습니다.",
+      "alternatives": [],
+      "id": "td_192"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bệnh viện không có sách.",
+      "korean": "병원에 책이 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 병원에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_193"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bệnh viện có cặp sách.",
+      "korean": "병원에 가방이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 병원 gắn 에, chủ ngữ 가방 gắn 이 + 있습니다.",
+      "alternatives": [],
+      "id": "td_194"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bệnh viện không có cặp sách.",
+      "korean": "병원에 가방이 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 병원에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_195"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bệnh viện có từ điển.",
+      "korean": "병원에 사전이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 병원 gắn 에, chủ ngữ 사전 gắn 이 + 있습니다.",
+      "alternatives": [],
+      "id": "td_196"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bệnh viện không có từ điển.",
+      "korean": "병원에 사전이 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 병원에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_197"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bệnh viện có ghế.",
+      "korean": "병원에 의자가 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 병원 gắn 에, chủ ngữ 의자 gắn 가 + 있습니다.",
+      "alternatives": [],
+      "id": "td_198"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bệnh viện không có ghế.",
+      "korean": "병원에 의자가 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 병원에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_199"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bưu điện có sách.",
+      "korean": "우체국에 책이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 우체국 gắn 에, chủ ngữ 책 gắn 이 + 있습니다.",
+      "alternatives": [],
+      "id": "td_200"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bưu điện không có sách.",
+      "korean": "우체국에 책이 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 우체국에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_201"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bưu điện có cặp sách.",
+      "korean": "우체국에 가방이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 우체국 gắn 에, chủ ngữ 가방 gắn 이 + 있습니다.",
+      "alternatives": [],
+      "id": "td_202"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bưu điện không có cặp sách.",
+      "korean": "우체국에 가방이 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 우체국에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_203"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bưu điện có từ điển.",
+      "korean": "우체국에 사전이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 우체국 gắn 에, chủ ngữ 사전 gắn 이 + 있습니다.",
+      "alternatives": [],
+      "id": "td_204"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bưu điện không có từ điển.",
+      "korean": "우체국에 사전이 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 우체국에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_205"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bưu điện có ghế.",
+      "korean": "우체국에 의자가 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 우체국 gắn 에, chủ ngữ 의자 gắn 가 + 있습니다.",
+      "alternatives": [],
+      "id": "td_206"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở bưu điện không có ghế.",
+      "korean": "우체국에 의자가 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 우체국에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_207"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở hiệu sách có sách.",
+      "korean": "서점에 책이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 서점 gắn 에, chủ ngữ 책 gắn 이 + 있습니다.",
+      "alternatives": [],
+      "id": "td_208"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở hiệu sách không có sách.",
+      "korean": "서점에 책이 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 서점에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_209"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở hiệu sách có cặp sách.",
+      "korean": "서점에 가방이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 서점 gắn 에, chủ ngữ 가방 gắn 이 + 있습니다.",
+      "alternatives": [],
+      "id": "td_210"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở hiệu sách không có cặp sách.",
+      "korean": "서점에 가방이 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 서점에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_211"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở hiệu sách có từ điển.",
+      "korean": "서점에 사전이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 서점 gắn 에, chủ ngữ 사전 gắn 이 + 있습니다.",
+      "alternatives": [],
+      "id": "td_212"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở hiệu sách không có từ điển.",
+      "korean": "서점에 사전이 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 서점에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_213"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở hiệu sách có ghế.",
+      "korean": "서점에 의자가 있습니다.",
+      "extraVocab": [],
+      "explanation": "Nơi chốn 서점 gắn 에, chủ ngữ 의자 gắn 가 + 있습니다.",
+      "alternatives": [],
+      "id": "td_214"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ở hiệu sách không có ghế.",
+      "korean": "서점에 의자가 없습니다.",
+      "extraVocab": [],
+      "explanation": "Không tồn tại ở địa điểm dùng 서점에 ... 없습니다.",
+      "alternatives": [],
+      "id": "td_215"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Có sách ở trên bàn học.",
+      "korean": "책상 위에 책이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Vị trí 책상 위 (phía trên bàn) gắn 에 + 있습니다.",
+      "alternatives": [],
+      "id": "td_216"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Có cặp sách ở trên bàn học.",
+      "korean": "책상 위에 가방이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Vị trí 책상 위 (phía trên bàn) gắn 에 + 있습니다.",
+      "alternatives": [],
+      "id": "td_217"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Có từ điển ở trên bàn học.",
+      "korean": "책상 위에 사전이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Vị trí 책상 위 (phía trên bàn) gắn 에 + 있습니다.",
+      "alternatives": [],
+      "id": "td_218"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Có sách ở dưới bàn học.",
+      "korean": "책상 아래에 책이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Vị trí 책상 아래 (phía dưới bàn) gắn 에 + 있습니다.",
+      "alternatives": [],
+      "id": "td_219"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Có cặp sách ở dưới bàn học.",
+      "korean": "책상 아래에 가방이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Vị trí 책상 아래 (phía dưới bàn) gắn 에 + 있습니다.",
+      "alternatives": [],
+      "id": "td_220"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Có từ điển ở dưới bàn học.",
+      "korean": "책상 아래에 사전이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Vị trí 책상 아래 (phía dưới bàn) gắn 에 + 있습니다.",
+      "alternatives": [],
+      "id": "td_221"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Có sách ở trước bàn học.",
+      "korean": "책상 앞에 책이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Vị trí 책상 앞 (phía trước bàn) gắn 에 + 있습니다.",
+      "alternatives": [],
+      "id": "td_222"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Có cặp sách ở trước bàn học.",
+      "korean": "책상 앞에 가방이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Vị trí 책상 앞 (phía trước bàn) gắn 에 + 있습니다.",
+      "alternatives": [],
+      "id": "td_223"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Có từ điển ở trước bàn học.",
+      "korean": "책상 앞에 사전이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Vị trí 책상 앞 (phía trước bàn) gắn 에 + 있습니다.",
+      "alternatives": [],
+      "id": "td_224"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Có sách ở sau bàn học.",
+      "korean": "책상 뒤에 책이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Vị trí 책상 뒤 (phía sau bàn) gắn 에 + 있습니다.",
+      "alternatives": [],
+      "id": "td_225"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Có cặp sách ở sau bàn học.",
+      "korean": "책상 뒤에 가방이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Vị trí 책상 뒤 (phía sau bàn) gắn 에 + 있습니다.",
+      "alternatives": [],
+      "id": "td_226"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Có từ điển ở sau bàn học.",
+      "korean": "책상 뒤에 사전이 있습니다.",
+      "extraVocab": [],
+      "explanation": "Vị trí 책상 뒤 (phía sau bàn) gắn 에 + 있습니다.",
+      "alternatives": [],
+      "id": "td_227"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Thư viện ở đây.",
+      "korean": "도서관이 여기에 있습니다.",
+      "extraVocab": [],
+      "explanation": "도서관 gắn 이, vị trí 여기 gắn 에 있습니다.",
+      "alternatives": [],
+      "id": "td_228"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Ngân hàng ở đây.",
+      "korean": "은행이 여기에 있습니다.",
+      "extraVocab": [],
+      "explanation": "은행 gắn 이, vị trí 여기 gắn 에 있습니다.",
+      "alternatives": [],
+      "id": "td_229"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Bệnh viện ở đây.",
+      "korean": "병원이 여기에 있습니다.",
+      "extraVocab": [],
+      "explanation": "병원 gắn 이, vị trí 여기 gắn 에 있습니다.",
+      "alternatives": [],
+      "id": "td_230"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Bưu điện ở đây.",
+      "korean": "우체국이 여기에 있습니다.",
+      "extraVocab": [],
+      "explanation": "우체국 gắn 이, vị trí 여기 gắn 에 있습니다.",
+      "alternatives": [],
+      "id": "td_231"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Hiệu sách ở đây.",
+      "korean": "서점이 여기에 있습니다.",
+      "extraVocab": [],
+      "explanation": "서점 gắn 이, vị trí 여기 gắn 에 있습니다.",
+      "alternatives": [],
+      "id": "td_232"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Trường học ở đây.",
+      "korean": "학교가 여기에 있습니다.",
+      "extraVocab": [],
+      "explanation": "학교 gắn 가, vị trí 여기 gắn 에 있습니다.",
+      "alternatives": [],
+      "id": "td_233"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Nhà hàng ở đây.",
+      "korean": "식당이 여기에 있습니다.",
+      "extraVocab": [],
+      "explanation": "식당 gắn 이, vị trí 여기 gắn 에 있습니다.",
+      "alternatives": [],
+      "id": "td_234"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi đọc sách.",
+      "korean": "저는 책을 읽습니다.",
+      "extraVocab": [],
+      "explanation": "Tân ngữ 책 gắn 을, động từ 읽다 chia 읽습니다.",
+      "alternatives": [],
+      "id": "td_235"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi đọc từ điển.",
+      "korean": "저는 사전을 읽습니다.",
+      "extraVocab": [],
+      "explanation": "Tân ngữ 사전 gắn 을, động từ 읽다 chia 읽습니다.",
+      "alternatives": [],
+      "id": "td_236"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi đọc báo.",
+      "korean": "저는 신문을 읽습니다.",
+      "extraVocab": [],
+      "explanation": "Tân ngữ 신문 gắn 을, động từ 읽다 chia 읽습니다.",
+      "alternatives": [],
+      "id": "td_237"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Tôi đọc tạp chí.",
+      "korean": "저는 잡지를 읽습니다.",
+      "extraVocab": [
+        {
+          "korean": "잡지",
+          "meaning": "tạp chí"
+        }
+      ],
+      "explanation": "Tân ngữ 잡지 gắn 를, động từ 읽다 chia 읽습니다.",
+      "alternatives": [],
+      "id": "td_238"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi uống cà phê.",
+      "korean": "저는 커피를 마십니다.",
+      "extraVocab": [],
+      "explanation": "Tân ngữ 커피 gắn 를, 마시다 chia 마십니다.",
+      "alternatives": [],
+      "id": "td_239"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Tôi uống trà.",
+      "korean": "저는 차를 마십니다.",
+      "extraVocab": [
+        {
+          "korean": "차",
+          "meaning": "trà"
+        }
+      ],
+      "explanation": "Tân ngữ 차 gắn 를, 마시다 chia 마십니다.",
+      "alternatives": [],
+      "id": "td_240"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Tôi uống sữa.",
+      "korean": "저는 우유를 마십니다.",
+      "extraVocab": [
+        {
+          "korean": "우유",
+          "meaning": "sữa"
+        }
+      ],
+      "explanation": "Tân ngữ 우유 gắn 를, 마시다 chia 마십니다.",
+      "alternatives": [],
+      "id": "td_241"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi uống nước.",
+      "korean": "저는 물을 마십니다.",
+      "extraVocab": [],
+      "explanation": "Tân ngữ 물 gắn 을, 마시다 chia 마십니다.",
+      "alternatives": [],
+      "id": "td_242"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi đọc sách.",
+      "korean": "친구는 책을 읽습니다.",
+      "extraVocab": [],
+      "explanation": "Tân ngữ 책 gắn 을, động từ 읽다 chia 읽습니다.",
+      "alternatives": [],
+      "id": "td_243"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi đọc từ điển.",
+      "korean": "친구는 사전을 읽습니다.",
+      "extraVocab": [],
+      "explanation": "Tân ngữ 사전 gắn 을, động từ 읽다 chia 읽습니다.",
+      "alternatives": [],
+      "id": "td_244"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi đọc báo.",
+      "korean": "친구는 신문을 읽습니다.",
+      "extraVocab": [],
+      "explanation": "Tân ngữ 신문 gắn 을, động từ 읽다 chia 읽습니다.",
+      "alternatives": [],
+      "id": "td_245"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Bạn tôi đọc tạp chí.",
+      "korean": "친구는 잡지를 읽습니다.",
+      "extraVocab": [
+        {
+          "korean": "잡지",
+          "meaning": "tạp chí"
+        }
+      ],
+      "explanation": "Tân ngữ 잡지 gắn 를, động từ 읽다 chia 읽습니다.",
+      "alternatives": [],
+      "id": "td_246"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi uống cà phê.",
+      "korean": "친구는 커피를 마십니다.",
+      "extraVocab": [],
+      "explanation": "Tân ngữ 커피 gắn 를, 마시다 chia 마십니다.",
+      "alternatives": [],
+      "id": "td_247"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Bạn tôi uống trà.",
+      "korean": "친구는 차를 마십니다.",
+      "extraVocab": [
+        {
+          "korean": "차",
+          "meaning": "trà"
+        }
+      ],
+      "explanation": "Tân ngữ 차 gắn 를, 마시다 chia 마십니다.",
+      "alternatives": [],
+      "id": "td_248"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Bạn tôi uống sữa.",
+      "korean": "친구는 우유를 마십니다.",
+      "extraVocab": [
+        {
+          "korean": "우유",
+          "meaning": "sữa"
+        }
+      ],
+      "explanation": "Tân ngữ 우유 gắn 를, 마시다 chia 마십니다.",
+      "alternatives": [],
+      "id": "td_249"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi uống nước.",
+      "korean": "친구는 물을 마십니다.",
+      "extraVocab": [],
+      "explanation": "Tân ngữ 물 gắn 을, 마시다 chia 마십니다.",
+      "alternatives": [],
+      "id": "td_250"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi đọc sách.",
+      "korean": "동생은 책을 읽습니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "Tân ngữ 책 gắn 을, động từ 읽다 chia 읽습니다.",
+      "alternatives": [],
+      "id": "td_251"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi đọc từ điển.",
+      "korean": "동생은 사전을 읽습니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "Tân ngữ 사전 gắn 을, động từ 읽다 chia 읽습니다.",
+      "alternatives": [],
+      "id": "td_252"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi đọc báo.",
+      "korean": "동생은 신문을 읽습니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "Tân ngữ 신문 gắn 을, động từ 읽다 chia 읽습니다.",
+      "alternatives": [],
+      "id": "td_253"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi đọc tạp chí.",
+      "korean": "동생은 잡지를 읽습니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        },
+        {
+          "korean": "잡지",
+          "meaning": "tạp chí"
+        }
+      ],
+      "explanation": "Tân ngữ 잡지 gắn 를, động từ 읽다 chia 읽습니다.",
+      "alternatives": [],
+      "id": "td_254"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi uống cà phê.",
+      "korean": "동생은 커피를 마십니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "Tân ngữ 커피 gắn 를, 마시다 chia 마십니다.",
+      "alternatives": [],
+      "id": "td_255"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi uống trà.",
+      "korean": "동생은 차를 마십니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        },
+        {
+          "korean": "차",
+          "meaning": "trà"
+        }
+      ],
+      "explanation": "Tân ngữ 차 gắn 를, 마시다 chia 마십니다.",
+      "alternatives": [],
+      "id": "td_256"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi uống sữa.",
+      "korean": "동생은 우유를 마십니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        },
+        {
+          "korean": "우유",
+          "meaning": "sữa"
+        }
+      ],
+      "explanation": "Tân ngữ 우유 gắn 를, 마시다 chia 마십니다.",
+      "alternatives": [],
+      "id": "td_257"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi uống nước.",
+      "korean": "동생은 물을 마십니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "Tân ngữ 물 gắn 을, 마시다 chia 마십니다.",
+      "alternatives": [],
+      "id": "td_258"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Đọc sách ở thư viện.",
+      "korean": "도서관에서 책을 읽습니다.",
+      "extraVocab": [],
+      "explanation": "Địa điểm diễn ra hành động đọc sách phải dùng 도서관에서.",
+      "alternatives": [],
+      "id": "td_259"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Đọc từ điển ở thư viện.",
+      "korean": "도서관에서 사전을 읽습니다.",
+      "extraVocab": [],
+      "explanation": "Địa điểm diễn ra hành động đọc từ điển phải dùng 도서관에서.",
+      "alternatives": [],
+      "id": "td_260"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Đọc sách ở trường học.",
+      "korean": "학교에서 책을 읽습니다.",
+      "extraVocab": [],
+      "explanation": "Địa điểm diễn ra hành động đọc sách phải dùng 학교에서.",
+      "alternatives": [],
+      "id": "td_261"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Đọc từ điển ở trường học.",
+      "korean": "학교에서 사전을 읽습니다.",
+      "extraVocab": [],
+      "explanation": "Địa điểm diễn ra hành động đọc từ điển phải dùng 학교에서.",
+      "alternatives": [],
+      "id": "td_262"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Đọc sách ở phòng học.",
+      "korean": "교실에서 책을 읽습니다.",
+      "extraVocab": [],
+      "explanation": "Địa điểm diễn ra hành động đọc sách phải dùng 교실에서.",
+      "alternatives": [],
+      "id": "td_263"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Đọc từ điển ở phòng học.",
+      "korean": "교실에서 사전을 읽습니다.",
+      "extraVocab": [],
+      "explanation": "Địa điểm diễn ra hành động đọc từ điển phải dùng 교실에서.",
+      "alternatives": [],
+      "id": "td_264"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": false,
+      "vietnamese": "Đọc sách ở nhà.",
+      "korean": "집에서 책을 읽습니다.",
+      "extraVocab": [],
+      "explanation": "Địa điểm diễn ra hành động đọc sách phải dùng 집에서.",
+      "alternatives": [],
+      "id": "td_265"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": false,
+      "vietnamese": "Đọc từ điển ở nhà.",
+      "korean": "집에서 사전을 읽습니다.",
+      "extraVocab": [],
+      "explanation": "Địa điểm diễn ra hành động đọc từ điển phải dùng 집에서.",
+      "alternatives": [],
+      "id": "td_266"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi mua sách ở quán cà phê.",
+      "korean": "저는 카페에서 책을 삽니다.",
+      "extraVocab": [],
+      "explanation": "카페 là nơi diễn ra hành động mua nên dùng 에서.",
+      "alternatives": [],
+      "id": "td_267"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi mua từ điển ở quán cà phê.",
+      "korean": "저는 카페에서 사전을 삽니다.",
+      "extraVocab": [],
+      "explanation": "카페 là nơi diễn ra hành động mua nên dùng 에서.",
+      "alternatives": [],
+      "id": "td_268"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi mua cơm ở quán cà phê.",
+      "korean": "저는 카페에서 밥을 삽니다.",
+      "extraVocab": [],
+      "explanation": "카페 là nơi diễn ra hành động mua nên dùng 에서.",
+      "alternatives": [],
+      "id": "td_269"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi mua bánh mì ở quán cà phê.",
+      "korean": "저는 카페에서 빵을 삽니다.",
+      "extraVocab": [],
+      "explanation": "카페 là nơi diễn ra hành động mua nên dùng 에서.",
+      "alternatives": [],
+      "id": "td_270"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi mua sách ở nhà hàng.",
+      "korean": "저는 식당에서 책을 삽니다.",
+      "extraVocab": [],
+      "explanation": "식당 là nơi diễn ra hành động mua nên dùng 에서.",
+      "alternatives": [],
+      "id": "td_271"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi mua từ điển ở nhà hàng.",
+      "korean": "저는 식당에서 사전을 삽니다.",
+      "extraVocab": [],
+      "explanation": "식당 là nơi diễn ra hành động mua nên dùng 에서.",
+      "alternatives": [],
+      "id": "td_272"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi mua cơm ở nhà hàng.",
+      "korean": "저는 식당에서 밥을 삽니다.",
+      "extraVocab": [],
+      "explanation": "식당 là nơi diễn ra hành động mua nên dùng 에서.",
+      "alternatives": [],
+      "id": "td_273"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi mua bánh mì ở nhà hàng.",
+      "korean": "저는 식당에서 빵을 삽니다.",
+      "extraVocab": [],
+      "explanation": "식당 là nơi diễn ra hành động mua nên dùng 에서.",
+      "alternatives": [],
+      "id": "td_274"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Tôi mua sách ở siêu thị.",
+      "korean": "저는 마트에서 책을 삽니다.",
+      "extraVocab": [
+        {
+          "korean": "마트",
+          "meaning": "siêu thị"
+        }
+      ],
+      "explanation": "마트 là nơi diễn ra hành động mua nên dùng 에서.",
+      "alternatives": [],
+      "id": "td_275"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Tôi mua từ điển ở siêu thị.",
+      "korean": "저는 마트에서 사전을 삽니다.",
+      "extraVocab": [
+        {
+          "korean": "마트",
+          "meaning": "siêu thị"
+        }
+      ],
+      "explanation": "마트 là nơi diễn ra hành động mua nên dùng 에서.",
+      "alternatives": [],
+      "id": "td_276"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Tôi mua cơm ở siêu thị.",
+      "korean": "저는 마트에서 밥을 삽니다.",
+      "extraVocab": [
+        {
+          "korean": "마트",
+          "meaning": "siêu thị"
+        }
+      ],
+      "explanation": "마트 là nơi diễn ra hành động mua nên dùng 에서.",
+      "alternatives": [],
+      "id": "td_277"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eseo",
+        "ch4_eul_reul"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": true,
+      "vietnamese": "Tôi mua bánh mì ở siêu thị.",
+      "korean": "저는 마트에서 빵을 삽니다.",
+      "extraVocab": [
+        {
+          "korean": "마트",
+          "meaning": "siêu thị"
+        }
+      ],
+      "explanation": "마트 là nơi diễn ra hành động mua nên dùng 에서.",
+      "alternatives": [],
+      "id": "td_278"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch3_i_ga",
+        "ch4_wh"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Vị này là ai vậy?",
+      "korean": "이분이 누구입니까?",
+      "extraVocab": [
+        {
+          "korean": "이분",
+          "meaning": "vị này"
+        },
+        {
+          "korean": "누구",
+          "meaning": "ai"
+        }
+      ],
+      "explanation": "Hỏi người một cách kính trọng dùng 이분이 누구입니까?.",
+      "alternatives": [],
+      "id": "td_279"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ch4_wh"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Người đó là ai vậy?",
+      "korean": "그 사람은 누구입니까?",
+      "extraVocab": [
+        {
+          "korean": "그 사람",
+          "meaning": "người đó"
+        },
+        {
+          "korean": "누구",
+          "meaning": "ai"
+        }
+      ],
+      "explanation": "누구 + 입니까? dùng để hỏi 'là ai?'.",
+      "alternatives": [],
+      "id": "td_280"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch4_eul_reul",
+        "ch4_wh"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Bạn gặp ai vậy?",
+      "korean": "누구를 만납니까?",
+      "extraVocab": [
+        {
+          "korean": "누구",
+          "meaning": "ai"
+        }
+      ],
+      "explanation": "누구 là tân ngữ nên gắn 를 → 누구를 만납니까?.",
+      "alternatives": [],
+      "id": "td_281"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch4_wh"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn đi đâu vậy?",
+      "korean": "어디에 갑니까?",
+      "extraVocab": [],
+      "explanation": "어디 (ở đâu) + 에 갑니까?.",
+      "alternatives": [
+        "어디 갑니까?"
+      ],
+      "id": "td_282"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga",
+        "ch4_wh"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Thư viện ở đâu vậy?",
+      "korean": "도서관이 어디에 있습니까?",
+      "extraVocab": [],
+      "explanation": "Hỏi vị trí địa điểm dùng 어디에 있습니까?.",
+      "alternatives": [],
+      "id": "td_283"
+    },
+    {
+      "grammarIds": [
+        "ch3_e_itda",
+        "ch3_i_ga",
+        "ch4_wh"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Nhà vệ sinh ở đâu vậy?",
+      "korean": "화장실이 어디에 있습니까?",
+      "extraVocab": [],
+      "explanation": "화장실 có patchim nên gắn 이 + 어디에 있습니까?.",
+      "alternatives": [],
+      "id": "td_284"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch4_eul_reul",
+        "ch4_wh"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn đọc cái gì vậy?",
+      "korean": "무엇을 읽습니까?",
+      "extraVocab": [],
+      "explanation": "무엇 có patchim ㅅ nên gắn 을 → 무엇을 읽습니까?.",
+      "alternatives": [
+        "뭐 읽습니까?"
+      ],
+      "id": "td_285"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch4_eul_reul",
+        "ch4_wh"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn uống gì vậy?",
+      "korean": "무엇을 마십니까?",
+      "extraVocab": [],
+      "explanation": "무엇을 + 마십니까? để hỏi uống món gì.",
+      "alternatives": [
+        "뭐 마십니까?"
+      ],
+      "id": "td_286"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ch4_wh"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Cái này là cái gì vậy?",
+      "korean": "이것은 무엇입니까?",
+      "extraVocab": [],
+      "explanation": "Hỏi tên đồ vật dùng 이것은 무엇입니까?.",
+      "alternatives": [],
+      "id": "td_287"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ext_an"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi không đi.",
+      "korean": "안 갑니다.",
+      "extraVocab": [],
+      "explanation": "Đặt 안 ngay trước động từ ngắn 가다 → 안 갑니다.",
+      "alternatives": [
+        "저는 안 갑니다."
+      ],
+      "id": "td_288"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ext_an"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn không đi à?",
+      "korean": "안 갑니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi phủ định ngắn dùng 안 + 갑니까?.",
+      "alternatives": [],
+      "id": "td_289"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ext_an"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi không đến.",
+      "korean": "안 옵니다.",
+      "extraVocab": [],
+      "explanation": "Đặt 안 ngay trước động từ ngắn 오다 → 안 옵니다.",
+      "alternatives": [
+        "저는 안 옵니다."
+      ],
+      "id": "td_290"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ext_an"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn không đến à?",
+      "korean": "안 옵니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi phủ định ngắn dùng 안 + 옵니까?.",
+      "alternatives": [],
+      "id": "td_291"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ext_an"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi không ăn.",
+      "korean": "안 먹습니다.",
+      "extraVocab": [],
+      "explanation": "Đặt 안 ngay trước động từ ngắn 먹다 → 안 먹습니다.",
+      "alternatives": [
+        "저는 안 먹습니다."
+      ],
+      "id": "td_292"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ext_an"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn không ăn à?",
+      "korean": "안 먹습니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi phủ định ngắn dùng 안 + 먹습니까?.",
+      "alternatives": [],
+      "id": "td_293"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ext_an"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi không đọc.",
+      "korean": "안 읽습니다.",
+      "extraVocab": [],
+      "explanation": "Đặt 안 ngay trước động từ ngắn 읽다 → 안 읽습니다.",
+      "alternatives": [
+        "저는 안 읽습니다."
+      ],
+      "id": "td_294"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ext_an"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn không đọc à?",
+      "korean": "안 읽습니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi phủ định ngắn dùng 안 + 읽습니까?.",
+      "alternatives": [],
+      "id": "td_295"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ext_an"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi không xem.",
+      "korean": "안 봅니다.",
+      "extraVocab": [],
+      "explanation": "Đặt 안 ngay trước động từ ngắn 보다 → 안 봅니다.",
+      "alternatives": [
+        "저는 안 봅니다."
+      ],
+      "id": "td_296"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ext_an"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn không xem à?",
+      "korean": "안 봅니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi phủ định ngắn dùng 안 + 봅니까?.",
+      "alternatives": [],
+      "id": "td_297"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ext_an"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi không uống.",
+      "korean": "안 마십니다.",
+      "extraVocab": [],
+      "explanation": "Đặt 안 ngay trước động từ ngắn 마시다 → 안 마십니다.",
+      "alternatives": [
+        "저는 안 마십니다."
+      ],
+      "id": "td_298"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ext_an"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn không uống à?",
+      "korean": "안 마십니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi phủ định ngắn dùng 안 + 마십니까?.",
+      "alternatives": [],
+      "id": "td_299"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ext_an"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi không ngủ.",
+      "korean": "안 잡니다.",
+      "extraVocab": [],
+      "explanation": "Đặt 안 ngay trước động từ ngắn 자다 → 안 잡니다.",
+      "alternatives": [
+        "저는 안 잡니다."
+      ],
+      "id": "td_300"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ext_an"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn không ngủ à?",
+      "korean": "안 잡니까?",
+      "extraVocab": [],
+      "explanation": "Câu hỏi phủ định ngắn dùng 안 + 잡니까?.",
+      "alternatives": [],
+      "id": "td_301"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul",
+        "ext_an"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi không học bài.",
+      "korean": "저는 공부를 안 합니다.",
+      "extraVocab": [],
+      "explanation": "Với động từ dạng N+하다 (공부하다), đặt 안 vào giữa 공부 và 합니다.",
+      "alternatives": [
+        "공부 안 합니다."
+      ],
+      "id": "td_302"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul",
+        "ext_an"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi không tập thể dục.",
+      "korean": "저는 운동을 안 합니다.",
+      "extraVocab": [],
+      "explanation": "Với động từ dạng N+하다 (운동하다), đặt 안 vào giữa 운동 và 합니다.",
+      "alternatives": [
+        "운동 안 합니다."
+      ],
+      "id": "td_303"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul",
+        "ext_an"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi không làm việc.",
+      "korean": "저는 일을 안 합니다.",
+      "extraVocab": [],
+      "explanation": "Với động từ dạng N+하다 (일하다), đặt 안 vào giữa 일 và 합니다.",
+      "alternatives": [
+        "일 안 합니다."
+      ],
+      "id": "td_304"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch3_i_ga",
+        "ext_wagwa"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Có sách và từ điển.",
+      "korean": "책과 사전이 있습니다.",
+      "extraVocab": [],
+      "explanation": "책 có patchim nên nối bằng 과.",
+      "alternatives": [],
+      "id": "td_305"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch3_i_ga",
+        "ext_wagwa"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Có cặp sách và hộp bút.",
+      "korean": "가방과 필통이 있습니다.",
+      "extraVocab": [],
+      "explanation": "가방 có patchim nên nối bằng 과.",
+      "alternatives": [],
+      "id": "td_306"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch3_i_ga",
+        "ext_wagwa"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": true,
+      "vietnamese": "Có cà phê và sữa.",
+      "korean": "커피와 우유가 있습니다.",
+      "extraVocab": [
+        {
+          "korean": "우유",
+          "meaning": "sữa"
+        }
+      ],
+      "explanation": "커피 không có patchim nên nối bằng 와.",
+      "alternatives": [],
+      "id": "td_307"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch3_i_ga",
+        "ext_wagwa"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": true,
+      "vietnamese": "Có bánh mì và táo.",
+      "korean": "빵과 사과가 있습니다.",
+      "extraVocab": [
+        {
+          "korean": "사과",
+          "meaning": "quả táo"
+        }
+      ],
+      "explanation": "빵 có patchim nên nối bằng 과.",
+      "alternatives": [],
+      "id": "td_308"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch3_i_ga",
+        "ext_wagwa"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": true,
+      "vietnamese": "Có bạn bè và em.",
+      "korean": "친구와 동생이 있습니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "친구 không có patchim nên nối bằng 와.",
+      "alternatives": [],
+      "id": "td_309"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch3_i_ga",
+        "ext_wagwa"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": false,
+      "vietnamese": "Có tiếng Hàn và tiếng Việt.",
+      "korean": "한국어와 베트남어가 있습니다.",
+      "extraVocab": [],
+      "explanation": "한국어 không có patchim nên nối bằng 와.",
+      "alternatives": [],
+      "id": "td_310"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul",
+        "ext_wagwa"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": true,
+      "vietnamese": "Tôi mua cà phê và sữa.",
+      "korean": "저는 커피와 우유를 삽니다.",
+      "extraVocab": [
+        {
+          "korean": "우유",
+          "meaning": "sữa"
+        }
+      ],
+      "explanation": "Nối hai danh từ bằng 와.",
+      "alternatives": [],
+      "id": "td_311"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul",
+        "ext_wagwa"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": true,
+      "vietnamese": "Tôi mua bánh mì và táo.",
+      "korean": "저는 빵과 사과를 삽니다.",
+      "extraVocab": [
+        {
+          "korean": "사과",
+          "meaning": "quả táo"
+        }
+      ],
+      "explanation": "Nối hai danh từ bằng 과.",
+      "alternatives": [],
+      "id": "td_312"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ext_do"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi cũng là học sinh.",
+      "korean": "저도 학생입니다.",
+      "extraVocab": [],
+      "explanation": "Trợ từ 도 (cũng) gắn trực tiếp sau 저 thay cho 는.",
+      "alternatives": [],
+      "id": "td_313"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ext_do"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi cũng là giáo viên.",
+      "korean": "저도 선생님입니다.",
+      "extraVocab": [],
+      "explanation": "Trợ từ 도 (cũng) gắn trực tiếp sau 저 thay cho 는.",
+      "alternatives": [],
+      "id": "td_314"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ext_do"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi cũng là bác sĩ.",
+      "korean": "저도 의사입니다.",
+      "extraVocab": [],
+      "explanation": "Trợ từ 도 (cũng) gắn trực tiếp sau 저 thay cho 는.",
+      "alternatives": [],
+      "id": "td_315"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ext_do"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi cũng là nhân viên công ty.",
+      "korean": "저도 회사원입니다.",
+      "extraVocab": [],
+      "explanation": "Trợ từ 도 (cũng) gắn trực tiếp sau 저 thay cho 는.",
+      "alternatives": [],
+      "id": "td_316"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch4_eul_reul",
+        "ext_do"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn tôi cũng uống cà phê.",
+      "korean": "친구도 커피를 마십니다.",
+      "extraVocab": [],
+      "explanation": "도 (cũng) thay thế cho trợ từ chủ ngữ 이/가 hoặc 은/는.",
+      "alternatives": [],
+      "id": "td_317"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch4_eul_reul",
+        "ext_do"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Bạn tôi cũng uống trà.",
+      "korean": "친구도 차를 마십니다.",
+      "extraVocab": [
+        {
+          "korean": "차",
+          "meaning": "trà"
+        }
+      ],
+      "explanation": "도 (cũng) thay thế cho trợ từ chủ ngữ 이/가 hoặc 은/는.",
+      "alternatives": [],
+      "id": "td_318"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch4_eul_reul",
+        "ext_do"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi cũng uống cà phê.",
+      "korean": "동생도 커피를 마십니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        }
+      ],
+      "explanation": "도 (cũng) thay thế cho trợ từ chủ ngữ 이/가 hoặc 은/는.",
+      "alternatives": [],
+      "id": "td_319"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch4_eul_reul",
+        "ext_do"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Em tôi cũng uống trà.",
+      "korean": "동생도 차를 마십니다.",
+      "extraVocab": [
+        {
+          "korean": "동생",
+          "meaning": "em"
+        },
+        {
+          "korean": "차",
+          "meaning": "trà"
+        }
+      ],
+      "explanation": "도 (cũng) thay thế cho trợ từ chủ ngữ 이/가 hoặc 은/는.",
+      "alternatives": [],
+      "id": "td_320"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch4_eul_reul",
+        "ext_do"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": false,
+      "vietnamese": "Anh trai tôi cũng uống cà phê.",
+      "korean": "형도 커피를 마십니다.",
+      "extraVocab": [],
+      "explanation": "도 (cũng) thay thế cho trợ từ chủ ngữ 이/가 hoặc 은/는.",
+      "alternatives": [],
+      "id": "td_321"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch4_eul_reul",
+        "ext_do"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Anh trai tôi cũng uống trà.",
+      "korean": "형도 차를 마십니다.",
+      "extraVocab": [
+        {
+          "korean": "차",
+          "meaning": "trà"
+        }
+      ],
+      "explanation": "도 (cũng) thay thế cho trợ từ chủ ngữ 이/가 hoặc 은/는.",
+      "alternatives": [],
+      "id": "td_322"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là sách của bạn bè.",
+      "korean": "이것은 친구의 책입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 친구 + 의 + 책 (sách của bạn bè).",
+      "alternatives": [],
+      "id": "td_323"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là cặp sách của bạn bè.",
+      "korean": "이것은 친구의 가방입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 친구 + 의 + 가방 (cặp sách của bạn bè).",
+      "alternatives": [],
+      "id": "td_324"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là từ điển của bạn bè.",
+      "korean": "이것은 친구의 사전입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 친구 + 의 + 사전 (từ điển của bạn bè).",
+      "alternatives": [],
+      "id": "td_325"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là ghế của bạn bè.",
+      "korean": "이것은 친구의 의자입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 친구 + 의 + 의자 (ghế của bạn bè).",
+      "alternatives": [],
+      "id": "td_326"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là sách của giáo viên.",
+      "korean": "이것은 선생님의 책입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 선생님 + 의 + 책 (sách của giáo viên).",
+      "alternatives": [],
+      "id": "td_327"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là cặp sách của giáo viên.",
+      "korean": "이것은 선생님의 가방입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 선생님 + 의 + 가방 (cặp sách của giáo viên).",
+      "alternatives": [],
+      "id": "td_328"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là từ điển của giáo viên.",
+      "korean": "이것은 선생님의 사전입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 선생님 + 의 + 사전 (từ điển của giáo viên).",
+      "alternatives": [],
+      "id": "td_329"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là ghế của giáo viên.",
+      "korean": "이것은 선생님의 의자입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 선생님 + 의 + 의자 (ghế của giáo viên).",
+      "alternatives": [],
+      "id": "td_330"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là sách của em trai.",
+      "korean": "이것은 남동생의 책입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 남동생 + 의 + 책 (sách của em trai).",
+      "alternatives": [],
+      "id": "td_331"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là cặp sách của em trai.",
+      "korean": "이것은 남동생의 가방입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 남동생 + 의 + 가방 (cặp sách của em trai).",
+      "alternatives": [],
+      "id": "td_332"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là từ điển của em trai.",
+      "korean": "이것은 남동생의 사전입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 남동생 + 의 + 사전 (từ điển của em trai).",
+      "alternatives": [],
+      "id": "td_333"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là ghế của em trai.",
+      "korean": "이것은 남동생의 의자입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 남동생 + 의 + 의자 (ghế của em trai).",
+      "alternatives": [],
+      "id": "td_334"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là sách của chị gái.",
+      "korean": "이것은 언니의 책입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 언니 + 의 + 책 (sách của chị gái).",
+      "alternatives": [],
+      "id": "td_335"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là cặp sách của chị gái.",
+      "korean": "이것은 언니의 가방입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 언니 + 의 + 가방 (cặp sách của chị gái).",
+      "alternatives": [],
+      "id": "td_336"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là từ điển của chị gái.",
+      "korean": "이것은 언니의 사전입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 언니 + 의 + 사전 (từ điển của chị gái).",
+      "alternatives": [],
+      "id": "td_337"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_ui"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": false,
+      "vietnamese": "Đây là ghế của chị gái.",
+      "korean": "이것은 언니의 의자입니다.",
+      "extraVocab": [],
+      "explanation": "Sở hữu cách: 언니 + 의 + 의자 (ghế của chị gái).",
+      "alternatives": [],
+      "id": "td_338"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_nugu_n"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": true,
+      "vietnamese": "Đây là sách của ai vậy?",
+      "korean": "이것은 누구 책입니까?",
+      "extraVocab": [
+        {
+          "korean": "누구",
+          "meaning": "ai"
+        }
+      ],
+      "explanation": "누구 + 책 dùng để hỏi trực tiếp 'sách của ai'.",
+      "alternatives": [
+        "이것은 누구의 책입니까?"
+      ],
+      "id": "td_339"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_nugu_n"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": true,
+      "vietnamese": "Đây là cặp sách của ai vậy?",
+      "korean": "이것은 누구 가방입니까?",
+      "extraVocab": [
+        {
+          "korean": "누구",
+          "meaning": "ai"
+        }
+      ],
+      "explanation": "누구 + 가방 dùng để hỏi trực tiếp 'cặp sách của ai'.",
+      "alternatives": [
+        "이것은 누구의 가방입니까?"
+      ],
+      "id": "td_340"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_nugu_n"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": true,
+      "vietnamese": "Đây là từ điển của ai vậy?",
+      "korean": "이것은 누구 사전입니까?",
+      "extraVocab": [
+        {
+          "korean": "누구",
+          "meaning": "ai"
+        }
+      ],
+      "explanation": "누구 + 사전 dùng để hỏi trực tiếp 'từ điển của ai'.",
+      "alternatives": [
+        "이것은 누구의 사전입니까?"
+      ],
+      "id": "td_341"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_nugu_n"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": true,
+      "vietnamese": "Đây là ghế của ai vậy?",
+      "korean": "이것은 누구 의자입니까?",
+      "extraVocab": [
+        {
+          "korean": "누구",
+          "meaning": "ai"
+        }
+      ],
+      "explanation": "누구 + 의자 dùng để hỏi trực tiếp 'ghế của ai'.",
+      "alternatives": [
+        "이것은 누구의 의자입니까?"
+      ],
+      "id": "td_342"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_nugu_n"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": true,
+      "vietnamese": "Đây là máy tính của ai vậy?",
+      "korean": "이것은 누구 컴퓨터입니까?",
+      "extraVocab": [
+        {
+          "korean": "누구",
+          "meaning": "ai"
+        }
+      ],
+      "explanation": "누구 + 컴퓨터 dùng để hỏi trực tiếp 'máy tính của ai'.",
+      "alternatives": [
+        "이것은 누구의 컴퓨터입니까?"
+      ],
+      "id": "td_343"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul",
+        "ext_geurigo_hajiman"
+      ],
+      "minVocabOrder": 4,
+      "hasExtraVocab": true,
+      "vietnamese": "Tôi ăn cơm. Và tôi uống trà.",
+      "korean": "저는 밥을 먹습니다. 그리고 차를 마십니다.",
+      "extraVocab": [
+        {
+          "korean": "차",
+          "meaning": "trà"
+        }
+      ],
+      "explanation": "그리고 nối hai hành động tiếp nối nhau.",
+      "alternatives": [],
+      "id": "td_344"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul",
+        "ext_geurigo_hajiman"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi đọc sách. Và tôi học bài.",
+      "korean": "저는 책을 읽습니다. 그리고 공부합니다.",
+      "extraVocab": [],
+      "explanation": "그리고 nghĩa là 'Và / Sau đó'.",
+      "alternatives": [],
+      "id": "td_345"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch3_i_ga",
+        "ext_geurigo_hajiman"
+      ],
+      "minVocabOrder": 3,
+      "hasExtraVocab": false,
+      "vietnamese": "Trường học rộng. Nhưng thư viện nhỏ.",
+      "korean": "학교가 넓습니다. 하지만 도서관이 작습니다.",
+      "extraVocab": [],
+      "explanation": "하지만 dùng để nối hai vế tương phản (rộng – nhỏ).",
+      "alternatives": [],
+      "id": "td_346"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul",
+        "ext_an",
+        "ext_geurigo_hajiman"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi thích cà phê. Nhưng tôi không uống cà phê.",
+      "korean": "저는 커피를 좋아합니다. 하지만 커피를 안 마십니다.",
+      "extraVocab": [],
+      "explanation": "하지만 (nhưng) nối hai ý trái ngược.",
+      "alternatives": [],
+      "id": "td_347"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_do",
+        "ext_geurigo_hajiman"
+      ],
+      "minVocabOrder": 1,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi là học sinh. Và bạn tôi cũng là học sinh.",
+      "korean": "저는 학생입니다. 그리고 제 친구도 학생입니다.",
+      "extraVocab": [],
+      "explanation": "그리고 nối hai câu giới thiệu bổ sung cho nhau.",
+      "alternatives": [],
+      "id": "td_348"
+    },
+    {
+      "grammarIds": [
+        "ch1_imnida",
+        "ch2_eun_neun",
+        "ext_animnida",
+        "ext_geurigo_hajiman"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi là người Việt Nam. Nhưng giáo viên là người Hàn Quốc.",
+      "korean": "저는 베트남 사람입니다. 하지만 선생님은 한국 사람입니다.",
+      "extraVocab": [],
+      "explanation": "하지만 (nhưng) tạo đối chiếu giữa hai chủ ngữ.",
+      "alternatives": [],
+      "id": "td_349"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul",
+        "ext_lang"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi học tiếng Hàn.",
+      "korean": "저는 한국어를 배웁니다.",
+      "extraVocab": [],
+      "explanation": "Tên nước + 어 tạo thành tên ngôn ngữ: 한국어 (tiếng Hàn).",
+      "alternatives": [],
+      "id": "td_350"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch4_eul_reul",
+        "ext_lang"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn học tiếng Hàn phải không?",
+      "korean": "한국어를 공부합니까?",
+      "extraVocab": [],
+      "explanation": "한국어 không có patchim nên dùng tân ngữ 를.",
+      "alternatives": [],
+      "id": "td_351"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul",
+        "ext_lang"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi học tiếng Việt.",
+      "korean": "저는 베트남어를 배웁니다.",
+      "extraVocab": [],
+      "explanation": "Tên nước + 어 tạo thành tên ngôn ngữ: 베트남어 (tiếng Việt).",
+      "alternatives": [],
+      "id": "td_352"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch4_eul_reul",
+        "ext_lang"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn học tiếng Việt phải không?",
+      "korean": "베트남어를 공부합니까?",
+      "extraVocab": [],
+      "explanation": "베트남어 không có patchim nên dùng tân ngữ 를.",
+      "alternatives": [],
+      "id": "td_353"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul",
+        "ext_lang"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi học tiếng Anh.",
+      "korean": "저는 영어를 배웁니다.",
+      "extraVocab": [],
+      "explanation": "Tên nước + 어 tạo thành tên ngôn ngữ: 영어 (tiếng Anh).",
+      "alternatives": [],
+      "id": "td_354"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch4_eul_reul",
+        "ext_lang"
+      ],
+      "minVocabOrder": 5,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn học tiếng Anh phải không?",
+      "korean": "영어를 공부합니까?",
+      "extraVocab": [],
+      "explanation": "영어 không có patchim nên dùng tân ngữ 를.",
+      "alternatives": [],
+      "id": "td_355"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul",
+        "ext_lang"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi học tiếng Nhật.",
+      "korean": "저는 일본어를 배웁니다.",
+      "extraVocab": [],
+      "explanation": "Tên nước + 어 tạo thành tên ngôn ngữ: 일본어 (tiếng Nhật).",
+      "alternatives": [],
+      "id": "td_356"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch4_eul_reul",
+        "ext_lang"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn học tiếng Nhật phải không?",
+      "korean": "일본어를 공부합니까?",
+      "extraVocab": [],
+      "explanation": "일본어 không có patchim nên dùng tân ngữ 를.",
+      "alternatives": [],
+      "id": "td_357"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul",
+        "ext_lang"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi học tiếng Trung.",
+      "korean": "저는 중국어를 배웁니다.",
+      "extraVocab": [],
+      "explanation": "Tên nước + 어 tạo thành tên ngôn ngữ: 중국어 (tiếng Trung).",
+      "alternatives": [],
+      "id": "td_358"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch4_eul_reul",
+        "ext_lang"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn học tiếng Trung phải không?",
+      "korean": "중국어를 공부합니까?",
+      "extraVocab": [],
+      "explanation": "중국어 không có patchim nên dùng tân ngữ 를.",
+      "alternatives": [],
+      "id": "td_359"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnida",
+        "ch2_eun_neun",
+        "ch4_eul_reul",
+        "ext_lang"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Tôi học tiếng Pháp.",
+      "korean": "저는 프랑스어를 배웁니다.",
+      "extraVocab": [],
+      "explanation": "Tên nước + 어 tạo thành tên ngôn ngữ: 프랑스어 (tiếng Pháp).",
+      "alternatives": [],
+      "id": "td_360"
+    },
+    {
+      "grammarIds": [
+        "ch1_s_mnikka",
+        "ch4_eul_reul",
+        "ext_lang"
+      ],
+      "minVocabOrder": 2,
+      "hasExtraVocab": false,
+      "vietnamese": "Bạn học tiếng Pháp phải không?",
+      "korean": "프랑스어를 공부합니까?",
+      "extraVocab": [],
+      "explanation": "프랑스어 không có patchim nên dùng tân ngữ 를.",
+      "alternatives": [],
+      "id": "td_361"
     }
   ]
 }
